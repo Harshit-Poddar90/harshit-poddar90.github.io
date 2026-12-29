@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Popravlja kod',
   'English to SQL': 'S engleskog u SQL',
   'Car paths': 'Putanje auta',
-  'Guesses driving': 'Predviđa vožnju',
+  'Guesses car routes': 'Predviđa vožnju',
   'Dance or tempo': 'Ples ili tempo',
   'Tests a music model': 'Testira glazbeni model',
   'Finds tumours': 'Pronalazi tumore',
@@ -114,7 +114,7 @@ export const words = {
   'Machine learning in Sweden, electronics in India.': 'Strojno učenje u Švedskoj, elektronika u Indiji.',
   'M.Sc. Machine Learning': 'M.Sc. strojno učenje',
   'B.Tech. Electronics and Communication': 'B.Tech. elektronika i komunikacije',
-  'Vellore Institute of Technology, India': 'Vellore Institute of Technology, Indija',
+  'Vellore Institute of Technology (VIT), India': 'Vellore Institute of Technology (VIT), Indija',
   'Signal processing, embedded systems and antennas. Ran events for the IEEE Student Chapter.':
     'Obrada signala, ugradbeni sustavi i antene. Organizirao sam događaje za studentski ogranak udruge IEEE.',
   'International Student Ambassador': 'Međunarodni studentski ambasador',
@@ -125,8 +125,8 @@ export const words = {
   'Machine learning': 'Strojno učenje',
   Engineering: 'Inženjerstvo',
   Languages: 'Jezici',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 radova i poglavlja u knjigama, na osam kao prvi autor. Citirani 188 puta.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 radova i poglavlja u knjigama, na osam kao prvi autor. Citirani 190 puta.',
   'Raman Award, twice': 'Nagrada Raman Award, dvaput',
   'For research and innovation at VIT': 'Za istraživanje i inovacije na VIT-u',
   'Full list on Google Scholar': 'Cijeli popis na Google Scholaru',
@@ -146,9 +146,9 @@ export const words = {
   '2% faster': '2 % brže',
   '5% faster': '5 % brže',
   '10% faster': '10 % brže',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Prepoznaje pad s visine i sam aktivira zaštitu. Registriran dizajn.',
-  'Own project': 'Vlastiti projekt',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Zamišljen je da prepozna pad s visine i sam aktivira zaštitu. Registriran dizajn.',
+  'Personal project': 'Vlastiti projekt',
   'Research intern': 'Istraživački praktikant',
   'Jun 2026 to now': 'Od lipnja 2026. do danas',
   'Simulation engineer in a student rocket team': 'Inženjer za simulacije u studentskom raketnom timu',
@@ -200,10 +200,10 @@ export const words = {
   '24 of 65, 37%': '24 od 65, 37 %',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Jedna crtica je jedno testno pitanje. S AI modelom sustav je također odbio svih 5 pitanja na koja se iz podataka ne može odgovoriti. Ovo je jedno pokretanje, od 24. prosinca 2026., pa je stvarni rezultat vjerojatno između 76 % i 93 %. U ovom testu provjera nije morala blokirati nijedan upit.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Test uspoređuje stvarne rezultate s očekivanima. AI model radio je kao agent unutar ovog sustava, umjesto izravnog poziva API-ja, i nije mogao vidjeti primjere preslične testnom pitanju. Većina promašaja imala je točne činjenice u drugom obliku, primjerice s dodatnim stupcem. Zadani model, Gemini, nije ocijenjen. Prva tri odgovora prikazana ovdje spremljena su iz verzije temeljene na pravilima.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Rezultat je mAP@0.5, standardna mjera za detektore, običnog modela YOLOv11s. Testni presjeci obuhvaćaju tri od četiri vrste raka i možda uključuju pacijente iz podataka za treniranje. Hibridni model iz rada, naknadno ponovno izrađen, postiže manje: 75 % na validacijskim presjecima.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Test uspoređuje stvarne rezultate s očekivanima. AI model radio je kao agent unutar ovog sustava, umjesto izravnog poziva API-ja, i nije mogao vidjeti primjere preslične testnom pitanju. Većina promašaja imala je točne činjenice u drugom obliku, primjerice s dodatnim stupcem. Zadani model, Gemini, nije ocijenjen.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Rezultat je mAP@0.5, standardna mjera za detektore, običnog modela YOLOv11s. Testni presjeci obuhvaćaju tri od četiri vrste raka i možda uključuju pacijente iz podataka za treniranje. Hibridni model iz rada, naknadno ponovno izrađen, postiže manje: 75 % na validacijskim presjecima. Pokrivaju dvije od četiri vrste raka.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Ovo je Harshit. Studira na KTH-u i bavi se istraživanjem na institutu Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -248,7 +248,7 @@ export const words = {
   'Here is the CV.': 'Evo životopisa.',
   'Here is LinkedIn.': 'Evo LinkedIna.',
   'Here is GitHub, with the code of the projects.': 'Evo GitHuba s kodom projekata.',
-  'Here is Google Scholar, with all papers.': 'Evo Google Scholara sa svim radovima.',
+  'Here is Google Scholar, with all his papers.': 'Evo Google Scholara sa svim radovima.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Gledajte: piše upit, a provjera ga čita. Izvršava se samo siguran upit.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -361,11 +361,11 @@ export const words = {
   'Agentic systems engineer': 'Inženjer agentskih sustava',
   'Applied scientist': 'Applied Scientist',
   'In Stockholm or anywhere in Europe.': 'U Stockholmu ili bilo gdje u Europi.',
-  Publications: 'Publikacije',
-  '188 citations, first author on eight': '188 citata, na osam kao prvi autor',
+  Publications: 'Publikacija',
+  '190 citations, first author on eight': '190 citata, na osam kao prvi autor',
   Inventions: 'Izumi',
   '1 design patent registered, 1 patent filed': '1 registriran dizajn, 1 prijavljen patent',
-  Roles: 'pozicija',
+  Roles: 'Pozicija',
   'Research, industry and a rocket team, in Sweden and India':
     'Istraživanje, industrija i raketni tim, u Švedskoj i Indiji',
   'Studying now': 'Trenutačni studij',
@@ -384,12 +384,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Naše oči sićušno se miču čak i kad gledamo u jednu točku. Dobre snimke su rijetke, pa nema dovoljno podataka za treniranje modela.',
   How: 'Kako',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Simulirao pokrete očiju, zatim u PyTorchu trenirao model prostora stanja metodom flow matching. Usporedio ga s dvije druge vrste generativnih modela: difuzijskim i GAN modelom.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Treniram u PyTorchu model prostora stanja metodom flow matching, na stvarnim snimkama praćenja pogleda. Usporedio ga s dvije druge vrste generativnih modela: difuzijskim i GAN modelom.',
   Outcome: 'Rezultat',
-  'simulated sequences': 'simuliranih nizova',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Jedan cjelovit postupak, od simulacije do istreniranog modela i usporedbe. Rad se nastavlja, pa javnih rezultata još nema.',
+  'In progress': 'U tijeku',
+  'The work is still in progress, so there are no results to show yet.':
+    'Rad je još u tijeku, pa rezultata za pokazati još nema.',
   'What it was about, and how': 'O čemu je bila riječ i kako',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Sigurnosne politike izrađivale su se ručno, korak po korak. S malim timom izradio AI za dva proizvoda za kibernetičku sigurnost: O-⁠LISTIC i KIOKU.',
@@ -418,9 +418,9 @@ export const words = {
     'Liječnici proučavaju stanične jezgre u tkivu kako bi procijenili tumor. Koji ih model najbolje ocrtava?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Usporedio U-Net i YOLOv8 na 37 preparata tkiva iz sedam organa. Pomoću Grad-CAM-a i SHAP-a pokazao liječnicima što modeli gledaju.',
-  'recall: the share of nuclei that U-Net found': 'odziv: udio jezgri koje je U-Net pronašao',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net je crtao čišće obrise, uz odziv 0,82 i IoU 0,63. YOLOv8 bio je oko 24 % brži uz sličnu preciznost.',
+  'recall: how much of the nuclei U-Net found': 'odziv: udio jezgri koje je U-Net pronašao',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net je crtao čišće obrise, uz odziv 0,82 i IoU 0,63 (koliko se obrisi preklapaju). YOLOv8 trebao je oko 24 % manje vremena uz sličnu preciznost.',
   'India’s space agency': 'Indijska svemirska agencija',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Spasilački sateliti primaju pozive u pomoć. Njihovi su signali vrlo slabi kad stignu do tla.',
@@ -493,13 +493,13 @@ export const words = {
   'Team project at VIT': 'Timski projekt na VIT-u',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Kad se netko ozlijedi sam na opasnom gradilištu, pomoć može stići prekasno.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Nosivi uređaj koji šalje podatke o plinu, lokaciji i pulsu te uređaj koji primijeti pad i reagira.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Nosivi uređaj koji šalje podatke o plinu, lokaciji i pulsu te dizajn uređaja koji primijeti pad i reagira.',
   '1 patent filed': '1 prijavljen patent',
   'and one design patent registered, with teams at VIT.': 'i jedan registriran dizajn, s timovima na VIT-u.',
   'Switch between the two devices.': 'Prebacujte se između dvaju uređaja.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Jednostavan crtež ideje. Stvarni dizajni nalaze se pod „Istraživanje”.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Jednostavan crtež ideje. Više o oba uređaja nalazi se pod „Istraživanje”.',
   'Next project:': 'Sljedeći projekt:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Odaberite vještinu i pogledajte gdje sam je koristio. Svaka mala oznaka jedno je mjesto.',
@@ -519,14 +519,12 @@ export const words = {
   Swedish: 'Švedski',
   'Beginner, learning now': 'Početnik, još učim',
   citations: 'citata',
-  'Co-author. Scientific Reports, 2024': 'Koautor. Scientific Reports, 2024.',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Koautor. Biomedical Physics & Engineering Express, 2024.',
+  'Co-author': 'Koautor',
   'First author': 'Prvi autor',
   'Design patent registered': 'Registriran dizajn',
   'Fall protection device': 'Uređaj za zaštitu od pada',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Kutija ispod balkona. Njezine kamere primijete osobu koja pada i iz nje izleti čvrsta mreža. Radio sam na modelu koji vidi pad.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Kutija ispod svakog balkona. Kamera primijeti osobu koja pada, a kutija niže izbaci čvrstu mrežu. Radio sam na modelu koji vidi pad.',
   'Design number': 'Broj dizajna',
   Registered: 'Registrirano',
   '28 October 2024': '28. listopada 2024.',
@@ -553,8 +551,8 @@ export const words = {
     'Harshit traži posao na puno radno vrijeme u strojnom učenju ili agentskim sustavima od ljeta 2027., u Stockholmu ili bilo gdje u Europi.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit je istraživački praktikant na institutu Karolinska Institutet u Stockholmu. Do prosinca 2026. radio je i kao AI inženjer na nepuno radno vrijeme u tvrtki Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit završava diplomski studij u lipnju 2027. Od lipnja 2026. istraživački je praktikant na institutu Karolinska, od srpnja do prosinca 2026. radio je kao AI inženjer na nepuno radno vrijeme, a prije toga odradio je četiri kratke prakse.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit završava diplomski studij u lipnju 2027. Od lipnja 2026. istraživački je praktikant na institutu Karolinska, od srpnja do prosinca 2026. radio je kao AI inženjer na nepuno radno vrijeme, a prije toga odradio je tri kratke prakse.',
   'What kind of job is he looking for?': 'Kakav posao traži?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'U tvrtki Massive Dynamic Sweden Harshit je s malim timom izradio AI za dva prava proizvoda za kibernetičku sigurnost. Pitajte ga dokle je svaki stigao.',
@@ -566,6 +564,8 @@ export const words = {
     'Svaka crta vodi od vještine do mjesta na kojem ju je Harshit koristio. Odaberite jednu i pogledajte.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Uređaj za zaštitu od pada registriran je kao dizajn u Indijskom uredu za patente. Kamere primijete osobu koja pada i izleti mreža. Harshit je radio na modelu koji vidi pad.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit je registrirao jedan dizajn i prijavio jedan patent. Uređaj za zaštitu od pada registriran je kao dizajn u Indijskom uredu za patente. Kamere primijete osobu koja pada i izleti mreža. Harshit je radio na modelu koji vidi pad.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Za agente Harshit koristi LangGraph, pozivanje alata, RAG s hibridnim pretraživanjem, text-to-SQL, guardrails i evaluaciju.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -580,8 +580,8 @@ export const words = {
     'Tijekom 2026. Harshit je izrađivao i AI agente u tvrtki Massive Dynamic Sweden koji sastavljaju i pregledavaju sigurnosne politike, a svaku promjenu odobrava čovjek. U njegovim vlastitim projektima jedan agent popravlja kod, a drugi sustav odgovara na pitanja iz baze podataka s milijun redaka.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Prije toga Harshit je radio na slikovnoj dijagnostici raka u bolnici Tata Memorial Hospital te na antenama i radarima u indijskim agencijama za svemirska i obrambena istraživanja. Ondje je radio s preparatima tkiva i simulacijama antena.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshit ima 16 radova i poglavlja u knjigama, a na osam je prvi autor. Citirani su 188 puta.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshit ima 16 radova i poglavlja u knjigama, a na osam je prvi autor. Citirani su 190 puta.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshit je radio na sedam pozicija u istraživanju, industriji i studentskom raketnom timu, u Švedskoj i Indiji.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -612,6 +612,33 @@ export const words = {
   '5,000+': '5.000+',
   0.82: '0,82',
   '99.9%': '99,9 %',
+  Citations: 'Citati',
+  'Papers and chapters': 'Radovi i poglavlja',
+  'h-index': 'h-indeks',
+  'i10-index': 'i10-indeks',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Svaka je točka jedan citat: drugi rad koji se poziva na moj.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Svaki je krug rad ili poglavlje u knjizi. Što je veći, to je citiraniji.',
+  'I am the first author of these eight.': 'Na ovih osam prvi sam autor.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Šest radova ima svaki najmanje šest citata. To daje h-indeks 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Pet radova ima svaki najmanje deset citata. To daje i10-indeks 5.',
+  'By topic': 'Po temi',
+  'By year': 'Po godini',
+  'Medical imaging': 'Medicinsko oslikavanje',
+  'Internet of Things': 'Internet stvari',
+  'Materials and electronics': 'Materijali i elektronika',
+  'Book chapter': 'Poglavlje u knjizi',
+  Preprint: 'Preprint',
+  'Show all 17': 'Prikaži svih 17',
+  'Show fewer': 'Prikaži manje',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Svaka je točka jedan citat. Harshitov h-indeks je 6: šest radova ima svaki najmanje šest citata. Njegov i10-indeks je 5.',
+  'Done. The page speaks your language now.': 'Gotovo. Stranica sada govori Vašim jezikom.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit studira na KTH-u od kolovoza 2025. Prije toga studirao je na VIT-u u Indiji, od 2021. do 2025.',
 };
 
 export const drawnWords = {

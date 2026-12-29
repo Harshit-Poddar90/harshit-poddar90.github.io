@@ -2,9 +2,9 @@
 import { byId, saveChoice, savedChoice } from '../core/helpers.js';
 import { Translator } from '../core/translator.js';
 
-export async function startPreferences({ onLanguage }) {
+export function startPreferences() {
   startTheme();
-  await startLanguage(onLanguage);
+  return startLanguage();
 }
 
 function startTheme() {
@@ -23,14 +23,17 @@ function startTheme() {
   });
 }
 
-async function startLanguage(onLanguage) {
+function startLanguage() {
   const translator = new Translator(document.body);
   const menu = byId('language');
+  const followers = [];
+  let list = null;
   const show = async (language) => {
     menu.value = language;
     byId('language-code').textContent = language.toUpperCase();
     try {
-      onLanguage(await translator.use(language));
+      list = await translator.use(language);
+      followers.forEach((follower) => follower(list));
     } catch (problem) {
       console.error('This language could not be loaded, so the page stays in English', problem);
     }
@@ -41,5 +44,11 @@ async function startLanguage(onLanguage) {
   });
   const saved = savedChoice('language');
   const isKnown = [...menu.options].some((option) => option.value === saved);
-  await show(isKnown ? saved : 'en');
+  return {
+    ready: show(isKnown ? saved : 'en'),
+    follow(follower) {
+      followers.push(follower);
+      follower(list);
+    },
+  };
 }

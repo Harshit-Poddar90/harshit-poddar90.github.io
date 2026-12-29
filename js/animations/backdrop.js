@@ -8,7 +8,7 @@ const PARALLAX = 0.06;
 const TASK_EVERY = 7;
 const HOP = 1.1;
 const HOPS = 5;
-const READING_WIDTH = 1240;
+export const READING_WIDTH = 1240;
 const EDGE = 90;
 const COLOURS = {
   dark: { line: '190,212,246', message: '255,210,63' },

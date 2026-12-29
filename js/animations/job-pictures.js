@@ -1,4 +1,5 @@
 // Job pictures: a real photo for each job, with a small animation drawn on top
+import { showPhoto, whenNear } from '../core/helpers.js';
 import { clamp, ease, mix, noise } from '../core/maths.js';
 import { NUCLEI } from '../data/nuclei.js';
 import { radar, radarWords, satellite, satelliteWords } from './antennas.js';
@@ -35,15 +36,10 @@ export class JobPicture {
     this.drawing = drawing;
     this.words = WORDS[name];
     this.model = null;
-    this.photos = photos.map((photo) => {
-      const image = new Image();
-      image.src = `images/jobs/${photo}.webp`;
-      image.decode().then(
-        () => this.draw(),
-        () => {},
-      );
-      return image;
-    });
+    this.photos = photos.map(() => new Image());
+    whenNear(canvas, () =>
+      photos.forEach((photo, i) => showPhoto(this.photos[i], `images/jobs/${photo}.webp`, () => this.draw())),
+    );
     this.clock = 4.6;
     this.resize();
   }

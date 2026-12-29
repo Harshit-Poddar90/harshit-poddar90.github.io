@@ -10,7 +10,7 @@ export function logoOf(name) {
   box.className = 'logo-sign';
   box.ariaHidden = 'true';
   if (file) {
-    box.append(Object.assign(new Image(), { src: `images/logos/${file}`, alt: '' }));
+    box.append(Object.assign(new Image(), { loading: 'lazy', src: `images/logos/${file}`, alt: '' }));
     return box;
   }
   const [sheet, shape] = SIGNS[sign];

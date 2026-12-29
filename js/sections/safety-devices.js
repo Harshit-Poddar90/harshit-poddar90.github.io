@@ -1,14 +1,14 @@
 // Safety devices: two drawings, one of them shown at a time
 import { FloorRescue, STEPS_FROM, STILL } from '../animations/floor-rescue.js';
 import { WorkSite } from '../animations/work-site.js';
-import { byId, calm, press } from '../core/helpers.js';
+import { bringIntoView, byId, calm, press } from '../core/helpers.js';
 import { add3D } from '../core/three-d.js';
 import { letCameraFollow, loadRescueModel } from './patents.js';
 
 const DEVICES = {
   fall: {
     canvas: 'floor-rescue',
-    text: 'It detects a fall from height and triggers protection on its own. Registered design patent.',
+    text: 'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.',
   },
   wearable: {
     canvas: 'work-site',
@@ -38,7 +38,12 @@ export function startSafetyDevices(stage) {
     if (name === 'fall' && !calm()) rescue?.play();
   }
 
-  buttons.forEach((button) => button.addEventListener('click', () => show(button.dataset.device)));
+  buttons.forEach((button) =>
+    button.addEventListener('click', () => {
+      show(button.dataset.device);
+      bringIntoView(byId(DEVICES[button.dataset.device].canvas));
+    }),
+  );
   show('fall');
 }
 
@@ -59,7 +64,7 @@ function startRescue(stage) {
   };
   if (calm()) scene.hold(STILL);
   canvas.addEventListener('click', () => !calm() && scene.play());
-  add3D(canvas, scene, loadRescueModel);
+  add3D(canvas, scene, loadRescueModel).then(() => !calm() && scene.play());
   letCameraFollow(canvas, canvas, scene);
   return scene;
 }

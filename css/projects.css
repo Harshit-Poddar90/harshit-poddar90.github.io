@@ -517,6 +517,7 @@
   }
   .dance-scores {
     gap: 10px;
+    font-size: 14px;
   }
   .tabs button {
     column-gap: 10px;
@@ -548,7 +549,7 @@
     top: 4px;
   }
   .method-captions div:nth-child(2) {
-    top: 176px;
+    top: 162px;
   }
   .method-captions div:nth-child(3) {
     top: 410px;

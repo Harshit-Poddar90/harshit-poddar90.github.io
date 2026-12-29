@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Reparerer kode',
   'English to SQL': 'Engelsk til SQL',
   'Car paths': 'Bilruter',
-  'Guesses driving': 'Gætter kørsel',
+  'Guesses car routes': 'Gætter kørsel',
   'Dance or tempo': 'Dans eller tempo',
   'Tests a music model': 'Tester en musikmodel',
   'Finds tumours': 'Finder tumorer',
@@ -114,7 +114,7 @@ export const words = {
   'Machine learning in Sweden, electronics in India.': 'Maskinlæring i Sverige, elektronik i Indien.',
   'M.Sc. Machine Learning': 'Kandidat i maskinlæring',
   'B.Tech. Electronics and Communication': 'B.Tech. i elektronik og kommunikation',
-  'Vellore Institute of Technology, India': 'Vellore Institute of Technology, Indien',
+  'Vellore Institute of Technology (VIT), India': 'Vellore Institute of Technology (VIT), Indien',
   'Signal processing, embedded systems and antennas. Ran events for the IEEE Student Chapter.':
     "Signalbehandling, indlejrede systemer og antenner. Holdt arrangementer for IEEE's studenterafdeling.",
   "I help future international students get to know KTH's Machine Learning programme.":
@@ -124,8 +124,8 @@ export const words = {
   'Machine learning': 'Maskinlæring',
   Engineering: 'Udvikling',
   Languages: 'Sprog',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 artikler og bogkapitler, førsteforfatter på otte. Citeret 188 gange.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 artikler og bogkapitler, førsteforfatter på otte. Citeret 190 gange.',
   'Raman Award, twice': 'Raman Award, to gange',
   'For research and innovation at VIT': 'For forskning og innovation på VIT',
   'Full list on Google Scholar': 'Hele listen på Google Scholar',
@@ -146,9 +146,9 @@ export const words = {
   '2% faster': '2 % hurtigere',
   '5% faster': '5 % hurtigere',
   '10% faster': '10 % hurtigere',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Den opdager et fald fra højden og udløser selv beskyttelsen. Registreret design.',
-  'Own project': 'Eget projekt',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Den er tænkt til at opdage et fald fra højden og selv udløse beskyttelsen. Registreret design.',
+  'Personal project': 'Eget projekt',
   'Research intern': 'Forskningspraktikant',
   'Jun 2026 to now': 'juni 2026 til nu',
   'Simulation engineer in a student rocket team': 'Simuleringsingeniør på et studenterhold for raketter',
@@ -201,10 +201,10 @@ export const words = {
   '24 of 65, 37%': '24 af 65, 37 %',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Én streg er ét testspørgsmål. Med AI-modellen afviste den også alle 5 spørgsmål, som dataene ikke kan besvare. Det er én kørsel fra den 24. december 2026, så den sande score ligger nok mellem 76 % og 93 %. I testen behøvede kontrollen ikke at blokere nogen forespørgsel.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Testen sammenligner rigtige resultater med de forventede. AI-modellen kørte som en agent i denne pipeline i stedet for via et direkte API-kald og kunne ikke se eksempler, der lå for tæt på et testspørgsmål. De fleste fejl havde de rigtige fakta i en anden form, for eksempel en ekstra kolonne. Standardmodellen Gemini har ikke fået en score. De første tre svar her er gemt fra den regelbaserede version.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Tallet er mAP@0.5, et standardmål for detektorer, fra en almindelig YOLOv11s-model. Testbillederne dækker tre af de fire kræfttyper og kan indeholde patienter fra træningsdataene. Artiklens hybridmodel, som blev bygget igen senere, scorer lavere: 75 % på valideringsbilleder.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Testen sammenligner rigtige resultater med de forventede. AI-modellen kørte som en agent i denne pipeline i stedet for via et direkte API-kald og kunne ikke se eksempler, der lå for tæt på et testspørgsmål. De fleste fejl havde de rigtige fakta i en anden form, for eksempel en ekstra kolonne. Standardmodellen Gemini har ikke fået en score.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Tallet er mAP@0.5, et standardmål for detektorer, fra en almindelig YOLOv11s-model. Testbillederne dækker tre af de fire kræfttyper og kan indeholde patienter fra træningsdataene. Artiklens hybridmodel, som blev bygget igen senere, scorer lavere: 75 % på valideringsbilleder. De dækker to af de fire kræfttyper.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Det er Harshit. Han læser på KTH og forsker på Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -249,7 +249,7 @@ export const words = {
   'Here is the CV.': "Her er CV'et.",
   'Here is LinkedIn.': 'Her er LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Her er GitHub med koden til projekterne.',
-  'Here is Google Scholar, with all papers.': 'Her er Google Scholar med alle artikler.',
+  'Here is Google Scholar, with all his papers.': 'Her er Google Scholar med alle artikler.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Se: den skriver forespørgslen, og en kontrol læser den. Kun en sikker forespørgsel kører.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -362,7 +362,7 @@ export const words = {
   'Agentic systems engineer': 'Ingeniør i agentiske systemer',
   'In Stockholm or anywhere in Europe.': 'I Stockholm eller hvor som helst i Europa.',
   Publications: 'Publikationer',
-  '188 citations, first author on eight': '188 citationer, førsteforfatter på otte',
+  '190 citations, first author on eight': '190 citationer, førsteforfatter på otte',
   Inventions: 'Opfindelser',
   '1 design patent registered, 1 patent filed': '1 design registreret, 1 patent ansøgt',
   Roles: 'Roller',
@@ -376,7 +376,7 @@ export const words = {
   'B.Tech. Electronics and Communication Engineering': 'B.Tech. i elektronik og kommunikationsteknik',
   'Active now': 'Aktiv nu',
   'What it was about, how I did it, and what came out. Newest first.':
-    'Hvad det handlede om, hvordan jeg gjorde, og hvad der kom ud af det. Nyeste først.',
+    'Hvad det handlede om, hvordan jeg gjorde det, og hvad der kom ud af det. Nyeste først.',
   'Next: your team?': 'Næste: jeres team?',
   'Full-time from summer 2027.': 'Fuldtid fra sommeren 2027.',
   'Working there now': 'Arbejder der nu',
@@ -384,12 +384,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Vores øjne laver bittesmå bevægelser, selv når vi ser på ét punkt. Gode optagelser er sjældne, så der er for lidt data til at træne modeller.',
   How: 'Hvordan',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Simulerede øjenbevægelser og trænede derefter en state-space-model med flow matching i PyTorch. Sammenlignede den med to andre typer generative modeller: diffusion og GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Træner en state-space-model med flow matching i PyTorch på rigtige eye tracking-optagelser. Sammenlignede den med to andre typer generative modeller: diffusion og GAN.',
   Outcome: 'Resultat',
-  'simulated sequences': 'simulerede sekvenser',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Én pipeline, fra simuleringen til den trænede model og sammenligningen. Arbejdet fortsætter, så der er ingen offentlige resultater endnu.',
+  'In progress': 'I gang',
+  'The work is still in progress, so there are no results to show yet.':
+    'Arbejdet er stadig i gang, så der er ingen resultater at vise endnu.',
   'What it was about, and how': 'Hvad det handlede om, og hvordan',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     "It-sikkerhedspolitikker blev lavet i hånden, trin for trin. Byggede med et lille team AI'en til to cybersikkerhedsprodukter: O-⁠LISTIC og KIOKU.",
@@ -418,9 +418,9 @@ export const words = {
     'Læger undersøger cellekerner i væv for at vurdere en tumor. Hvilken model tegner dem bedst op?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Sammenlignede U-Net med YOLOv8 på 37 vævssnit fra syv organer. Brugte Grad-CAM og SHAP til at vise lægerne, hvad modellerne ser på.',
-  'recall: the share of nuclei that U-Net found': 'recall: andelen af cellekerner, som U-Net fandt',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net tegnede de reneste omrids, med 0,82 i recall og 0,63 i IoU. YOLOv8 var omkring 24 % hurtigere ved tilsvarende præcision.',
+  'recall: how much of the nuclei U-Net found': 'recall: andelen af cellekerner, som U-Net fandt',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net tegnede de reneste omrids, med 0,82 i recall og 0,63 i IoU (hvor godt omridsene overlapper). YOLOv8 brugte omkring 24 % mindre tid ved tilsvarende præcision.',
   'India’s space agency': 'Indiens rumagentur',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Redningssatellitter opfanger nødsignaler. Signalerne er meget svage, når de når jorden.',
@@ -464,7 +464,7 @@ export const words = {
   'What we built': 'Det, vi byggede',
   'A test that plays the same music a little faster or slower, at the same pitch.':
     'En test, der afspiller den samme musik lidt hurtigere eller langsommere, i samme tonehøjde.',
-  '82% to 18%': '82 % til 18 %',
+  '82% to 18%': 'Fra 82 % til 18 %',
   'is how far the score falls when the music plays 10% faster.':
     'så meget falder scoren, når musikken spiller 10 % hurtigere.',
   'Drag the tempo and watch the red number.': 'Træk i tempoet, og hold øje med det røde tal.',
@@ -492,13 +492,13 @@ export const words = {
   'Team project at VIT': 'Gruppeprojekt på VIT',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Når nogen kommer til skade alene på en farlig arbejdsplads, kan hjælpen komme for sent.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'En bærbar sensor, der sender målinger af gas, position og puls, og en enhed, der opdager et fald og reagerer.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'En bærbar sensor, der sender målinger af gas, position og puls, og et design til en enhed, der opdager et fald og reagerer.',
   '1 patent filed': '1 patent ansøgt',
   'and one design patent registered, with teams at VIT.': 'og ét design registreret, i grupper på VIT.',
   'Switch between the two devices.': 'Skift mellem de to enheder.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'En enkel tegning af ideen. De rigtige konstruktioner står under Forskning.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'En enkel tegning af ideen. Der står mere om begge enheder under Forskning.',
   'Next project:': 'Næste projekt:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Vælg en kompetence for at se, hvor jeg har brugt den. Hvert lille mærke er ét sted.',
@@ -514,14 +514,12 @@ export const words = {
   Swedish: 'Svensk',
   'Beginner, learning now': 'Begynder, lærer det nu',
   citations: 'citationer',
-  'Co-author. Scientific Reports, 2024': 'Medforfatter. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Medforfatter. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Medforfatter',
   'First author': 'Førsteforfatter',
   'Design patent registered': 'Registreret design',
   'Fall protection device': 'Faldsikringsenhed',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'En kasse under en altan. Dens kameraer opdager en person, der falder, og et stærkt net skydes ud. Jeg arbejdede på modellen, der ser faldet.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'En kasse under hver altan. Et kamera opdager en person, der falder, og en kasse længere nede skyder et stærkt net ud. Jeg arbejdede på modellen, der ser faldet.',
   'Design number': 'Designnummer',
   Registered: 'Registreret',
   '28 October 2024': '28. oktober 2024',
@@ -548,8 +546,8 @@ export const words = {
     'Harshit søger et fuldtidsjob inden for maskinlæring eller agentiske systemer fra sommeren 2027, i Stockholm eller et andet sted i Europa.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit er forskningspraktikant på Karolinska Institutet i Stockholm. Til december 2026 var han også AI-ingeniør på deltid hos Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit bliver færdig med sin kandidat i juni 2027. Han har været forskningspraktikant på Karolinska siden juni 2026, var AI-ingeniør på deltid fra juli til december 2026 og var i fire korte praktikforløb før det.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit bliver færdig med sin kandidat i juni 2027. Han har været forskningspraktikant på Karolinska siden juni 2026, var AI-ingeniør på deltid fra juli til december 2026 og var i tre korte praktikforløb før det.',
   'What kind of job is he looking for?': 'Hvilken slags job søger han?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     "Hos Massive Dynamic Sweden byggede Harshit og et lille team AI'en til to rigtige cybersikkerhedsprodukter. Spørg ham, hvor langt hvert af dem nåede.",
@@ -561,6 +559,8 @@ export const words = {
     'Hver streg går fra en kompetence til det sted, hvor Harshit har brugt den. Vælg en, og se.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Faldsikringsenheden er et registreret design hos Indiens patentkontor. Kameraer opdager en person, der falder, og et net skydes ud. Harshit arbejdede på modellen, der ser faldet.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit har registreret et design og søgt om et patent. Faldsikringsenheden er et registreret design hos Indiens patentkontor. Kameraer opdager en person, der falder, og et net skydes ud. Harshit arbejdede på modellen, der ser faldet.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Til agenter bruger Harshit LangGraph, tool calling, RAG med hybrid søgning, text-to-SQL, guardrails og evaluering.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -575,8 +575,8 @@ export const words = {
     'I 2026 byggede Harshit også AI-agenter hos Massive Dynamic Sweden, der laver udkast til og gennemgår it-sikkerhedspolitikker, og et menneske godkender hver ændring. I hans egne projekter reparerer en agent kode, og et andet system svarer på spørgsmål ud fra en database med en million rækker.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Før det arbejdede Harshit med billedanalyse af kræft på Tata Memorial Hospital og med antenner og radar hos Indiens rum- og forsvarsforskning. Der arbejdede han med vævssnit og antennesimuleringer.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshit har 16 artikler og bogkapitler og er førsteforfatter på otte. De er blevet citeret 188 gange.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshit har 16 artikler og bogkapitler og er førsteforfatter på otte. De er blevet citeret 190 gange.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshit har haft syv roller inden for forskning, erhvervsliv og et studenterhold for raketter, i Sverige og Indien.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -589,7 +589,7 @@ export const words = {
   'The camera on the 4th floor sees somebody fall.': 'Kameraet på etage 4 ser, at nogen falder.',
   'A signal runs down to the 2nd floor.': 'Et signal løber ned til etage 2.',
   'There, the box pushes out two collapsible poles and opens a net.':
-    'Her skyder boksen to teleskopstænger ud og åbner et net.',
+    'Her skyder kassen to teleskopstænger ud og åbner et net.',
   'The net catches the person.': 'Nettet griber personen.',
   'They answer questions from your data, draft documents and repair code. Nothing changes until a person approves.':
     'De svarer på spørgsmål ud fra dine data, laver udkast til dokumenter og reparerer kode. Intet bliver ændret, før et menneske godkender det.',
@@ -606,6 +606,33 @@ export const words = {
   '5,000+': '5.000+',
   0.82: '0,82',
   '99.9%': '99,9 %',
+  Citations: 'Citationer',
+  'Papers and chapters': 'Artikler og kapitler',
+  'h-index': 'h-indeks',
+  'i10-index': 'i10-indeks',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Hver prik er en citation: en anden artikel, der henviser til mit arbejde.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Hver cirkel er en artikel eller et bogkapitel. Jo større den er, jo mere er den citeret.',
+  'I am the first author of these eight.': 'Jeg er førsteforfatter på disse otte.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Seks artikler har mindst seks citationer hver. Det giver et h-indeks på 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Fem artikler har mindst ti citationer hver. Det giver et i10-indeks på 5.',
+  'By topic': 'Efter emne',
+  'By year': 'Efter år',
+  'Medical imaging': 'Medicinsk billeddannelse',
+  'Internet of Things': 'Tingenes internet',
+  'Materials and electronics': 'Materialer og elektronik',
+  'Book chapter': 'Bogkapitel',
+  Preprint: 'Preprint',
+  'Show all 17': 'Vis alle 17',
+  'Show fewer': 'Vis færre',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Hver prik er en citation. Harshits h-indeks er 6: seks artikler har mindst seks citationer hver. Hans i10-indeks er 5.',
+  'Done. The page speaks your language now.': 'Færdig. Nu taler siden dit sprog.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit har studeret på KTH siden august 2025. Før det studerede han på VIT i Indien, fra 2021 til 2025.',
 };
 
 export const drawnWords = {

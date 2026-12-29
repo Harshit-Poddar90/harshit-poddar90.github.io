@@ -11,6 +11,11 @@ export function startContact() {
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
+    if (!form.elements.message.value.trim()) {
+      form.elements.message.value = '';
+      form.reportValidity();
+      return;
+    }
     button.disabled = true;
     button.textContent = 'Sending';
     result.textContent = '';

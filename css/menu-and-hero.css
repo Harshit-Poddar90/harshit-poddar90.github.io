@@ -166,7 +166,7 @@
   }
   .dots span {
     position: absolute;
-    right: calc(100% + 8px);
+    right: calc(100% + 16px);
     padding: 0 10px;
     font-size: 15px;
     font-weight: 600;
@@ -174,6 +174,7 @@
     white-space: nowrap;
     color: var(--night);
     background: var(--yellow);
+    border: 2px solid var(--night);
     border-radius: 4px;
     opacity: 0;
     pointer-events: none;
@@ -185,8 +186,9 @@
 }
 /* first screen */
 .hero {
+  scroll-margin-top: var(--menu-height);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  grid-template-columns: max(0px, (100% - var(--page-width)) / 2) minmax(0, 1fr) 52.83%;
   align-items: center;
   overflow: hidden;
   color: #ffffff;
@@ -196,7 +198,8 @@
   display: flex;
   flex-direction: column;
   gap: 18px;
-  padding: 40px 32px 56px calc(max(0px, (100vw - var(--page-width))/2) + var(--gutter));
+  grid-column: 2;
+  padding: 40px 32px 56px var(--gutter);
 }
 .hero h1 {
   font-size: clamp(40px, min(3.6vw, 7.5vh), 60px);
@@ -327,6 +330,7 @@
   transform: translate(-50%, 0);
 }
 .hero-earth {
+  grid-column: 3;
   justify-self: end;
   width: min(100%, 880px);
   padding-top: 16px;
@@ -355,7 +359,7 @@
 .opening-soon .opening {
   display: block;
   background: #0b1322;
-  animation: give-up 0s 6s forwards;
+  animation: give-up 0s 0.7s forwards;
 }
 @keyframes give-up {
   to {
@@ -445,6 +449,9 @@
 @media (max-width: 1000px) {
   .hero {
     grid-template-columns: 1fr;
+  }
+  .hero > * {
+    grid-column: 1;
   }
   .hero h1 {
     font-size: clamp(40px, 6vw, 56px);

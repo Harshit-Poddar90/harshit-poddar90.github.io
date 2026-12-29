@@ -24,6 +24,7 @@ export function startProjectStories(stage) {
       picture.play();
     };
     play();
+    new IntersectionObserver(([{ boundingClientRect }]) => boundingClientRect.bottom < 0 && mark(3)).observe(canvas);
 
     const scrub = ({ clientX, pointerType }) => {
       if (pointerType !== 'mouse' || !picture || picture.reached < 3) return;

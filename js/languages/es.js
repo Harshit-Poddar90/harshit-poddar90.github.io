@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Repara código',
   'English to SQL': 'De inglés a SQL',
   'Car paths': 'Trayectorias',
-  'Guesses driving': 'Predice recorridos',
+  'Guesses car routes': 'Predice recorridos',
   'Dance or tempo': '¿Baile o tempo?',
   'Tests a music model': 'Pone a prueba un modelo musical',
   'Finds tumours': 'Detecta tumores',
@@ -122,8 +122,8 @@ export const words = {
   'Agents and LLMs': 'Agentes y LLM',
   Engineering: 'Ingeniería',
   Languages: 'Idiomas',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 artículos y capítulos de libro, primer autor en ocho. Citados 188 veces.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 artículos y capítulos de libro, primer autor en ocho. Citados 190 veces.',
   'Raman Award, twice': 'Raman Award, dos veces',
   'For research and innovation at VIT': 'Por investigación e innovación en VIT',
   'Full list on Google Scholar': 'Lista completa en Google Scholar',
@@ -143,9 +143,9 @@ export const words = {
   '2% faster': '2 % más rápido',
   '5% faster': '5 % más rápido',
   '10% faster': '10 % más rápido',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Detecta una caída desde altura y activa la protección por sí solo. Diseño registrado.',
-  'Own project': 'Proyecto propio',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Está diseñado para detectar una caída desde altura y activar la protección por sí solo. Diseño registrado.',
+  'Personal project': 'Proyecto propio',
   'Research intern': 'Investigador en prácticas',
   'Jun 2026 to now': 'Desde junio de 2026',
   'Simulation engineer in a student rocket team': 'Ingeniero de simulación en un equipo estudiantil de cohetes',
@@ -199,12 +199,12 @@ export const words = {
   '24 of 65, 37%': '24 de 65, 37 %',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Cada línea es una pregunta de prueba. Con el modelo de IA, además rechazó las 5 preguntas que no se pueden responder con los datos. Es una sola ejecución, del 24 de diciembre de 2026, así que la puntuación real probablemente esté entre el 76 % y el 93 %. En esta prueba, el verificador no tuvo que bloquear ninguna consulta.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'La prueba compara los resultados reales con los esperados. El modelo de IA funcionó como un agente dentro de este pipeline, en lugar de una llamada directa a la API, y no podía ver ejemplos demasiado parecidos a una pregunta de prueba. La mayoría de los fallos tenían los datos correctos con otra forma, como una columna de más. El modelo predeterminado, Gemini, no se ha evaluado. Las tres primeras respuestas que se muestran aquí están guardadas de la versión basada en reglas.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'La puntuación es mAP@0.5, una medida estándar para detectores, de un modelo YOLOv11s sin modificaciones. Los cortes de prueba cubren tres de los cuatro tipos de cáncer y pueden incluir pacientes de los datos de entrenamiento. El diseño híbrido del artículo, reconstruido más tarde, obtiene menos: 75 % en los cortes de validación.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'La prueba compara los resultados reales con los esperados. El modelo de IA funcionó como un agente dentro de este pipeline, en lugar de una llamada directa a la API, y no podía ver ejemplos demasiado parecidos a una pregunta de prueba. La mayoría de los fallos tenían los datos correctos con otra forma, como una columna de más. El modelo predeterminado, Gemini, no se ha evaluado.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'La puntuación es mAP@0.5, una medida estándar para detectores, de un modelo YOLOv11s sin modificaciones. Los cortes de prueba cubren tres de los cuatro tipos de cáncer y pueden incluir pacientes de los datos de entrenamiento. El diseño híbrido del artículo, reconstruido más tarde, obtiene menos: 75 % en los cortes de validación. Cubren dos de los cuatro tipos de cáncer.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
-    'Este es Harshit. Estudia en KTH e investiga en Karolinska Institutet.',
+    'Este es Harshit. Estudia en KTH e investiga en el Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
     'PatchPilot repara código Python que falla, pero pregunta a una persona antes de cambiar nada.',
   'Ask a question in English, and Ask the Bank turns it into a database query you can check.':
@@ -248,7 +248,7 @@ export const words = {
   'Here is the CV.': 'Aquí tienes el CV.',
   'Here is LinkedIn.': 'Aquí tienes LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Aquí tienes GitHub, con el código de los proyectos.',
-  'Here is Google Scholar, with all papers.': 'Aquí tienes Google Scholar, con todos los artículos.',
+  'Here is Google Scholar, with all his papers.': 'Aquí tienes Google Scholar, con todos los artículos.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Mira: escribe la consulta y un verificador la lee. Solo se ejecuta una consulta segura.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -280,7 +280,7 @@ export const words = {
   'Start with Ask the Bank. It has a real test behind it: 56 of 65 questions right, against 24 with simple rules.':
     'Empieza por Ask the Bank. Lo respalda una prueba real: 56 de 65 preguntas acertadas, frente a 24 con reglas sencillas.',
   'Harshit expects to graduate from KTH in June 2027. Alongside his studies, he does research at Karolinska Institutet.':
-    'Harshit prevé terminar el máster en KTH en junio de 2027. Además de estudiar, investiga en Karolinska Institutet.',
+    'Harshit prevé terminar el máster en KTH en junio de 2027. Además de estudiar, investiga en el Karolinska Institutet.',
   'You are welcome!': '¡De nada!',
   'Hello! Ask me about Harshit, or tell me where to go.': '¡Hola! Pregúntame por Harshit o dime adónde ir.',
   "Hi! I am Harshit's assistant. Ask me about him, or tell me where to go.":
@@ -347,7 +347,7 @@ export const words = {
   'What is his best project?': '¿Cuál es su mejor proyecto?',
   'When does he graduate?': '¿Cuándo termina la carrera?',
   'M.Sc. Machine Learning student at KTH in Stockholm, and research intern at Karolinska Institutet. Worked as a part-time AI engineer at Massive Dynamic Sweden.':
-    'Estudiante del máster en Machine Learning en KTH, en Estocolmo, e investigador en prácticas en Karolinska Institutet. Trabajé como ingeniero de IA a media jornada en Massive Dynamic Sweden.',
+    'Estudiante del máster en Machine Learning en KTH, en Estocolmo, e investigador en prácticas en el Karolinska Institutet. Trabajé como ingeniero de IA a media jornada en Massive Dynamic Sweden.',
   'in machine learning or agentic systems, from summer 2027, anywhere in Europe':
     'en machine learning o sistemas agénticos, a partir del verano de 2027, en cualquier lugar de Europa',
   'I train models, build agents, and measure where they go wrong.':
@@ -357,13 +357,13 @@ export const words = {
   'In 2026 I also built AI agents at Massive Dynamic Sweden that draft and review security policies, and a person approves every change. In my own projects, an agent repairs code, and another system answers questions from a database with a million rows.':
     'En 2026 también creé en Massive Dynamic Sweden agentes de IA que redactan y revisan políticas de seguridad, y una persona aprueba cada cambio. En mis propios proyectos, un agente repara código y otro sistema responde preguntas a partir de una base de datos con un millón de filas.',
   "Before that I worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There I worked with tissue slides and antenna simulations.":
-    'Antes trabajé en imagen oncológica en Tata Memorial Hospital, y en antenas y radar en las agencias de investigación espacial y de defensa de la India. Allí trabajé con preparaciones de tejido y simulaciones de antenas.',
+    'Antes trabajé en imagen oncológica en el Tata Memorial Hospital, y en antenas y radar en las agencias de investigación espacial y de defensa de la India. Allí trabajé con preparaciones de tejido y simulaciones de antenas.',
   'Looking for a full-time role from summer 2027': 'Busco un puesto a jornada completa desde el verano de 2027',
   'Agentic systems engineer': 'Ingeniero de sistemas agénticos',
   'Applied scientist': 'Científico aplicado',
   'In Stockholm or anywhere in Europe.': 'En Estocolmo o en cualquier lugar de Europa.',
   Publications: 'Publicaciones',
-  '188 citations, first author on eight': '188 citas, primer autor en ocho',
+  '190 citations, first author on eight': '190 citas, primer autor en ocho',
   Inventions: 'Invenciones',
   '1 design patent registered, 1 patent filed': '1 diseño registrado, 1 patente solicitada',
   Roles: 'Puestos',
@@ -386,12 +386,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Nuestros ojos hacen movimientos diminutos incluso cuando miramos un punto fijo. Las buenas grabaciones escasean, así que hay muy pocos datos para entrenar modelos.',
   How: 'Cómo',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Simulé movimientos oculares y después entrené un modelo de espacio de estados con flow matching en PyTorch. Lo comparé con otros dos tipos de modelo generativo: de difusión y GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Entreno un modelo de espacio de estados con flow matching en PyTorch, con grabaciones reales de seguimiento ocular. Lo comparé con otros dos tipos de modelo generativo: de difusión y GAN.',
   Outcome: 'Resultado',
-  'simulated sequences': 'secuencias simuladas',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Un único pipeline, desde la simulación hasta el modelo entrenado y la comparación. El trabajo continúa, así que aún no hay resultados públicos.',
+  'In progress': 'En curso',
+  'The work is still in progress, so there are no results to show yet.':
+    'El trabajo sigue en curso, así que aún no hay resultados que mostrar.',
   'What it was about, and how': 'De qué trataba y cómo',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Las políticas de seguridad se hacían a mano, paso a paso. Con un equipo pequeño, desarrollé la IA de dos productos de ciberseguridad: O-⁠LISTIC y KIOKU.',
@@ -420,9 +420,9 @@ export const words = {
     'Los médicos estudian los núcleos celulares en el tejido para valorar un tumor. ¿Qué modelo los delimita mejor?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Comparé U-Net con YOLOv8 en 37 preparaciones de tejido de siete órganos. Usé Grad-CAM y SHAP para mostrar al personal clínico en qué se fijan los modelos.',
-  'recall: the share of nuclei that U-Net found': 'recall: la proporción de núcleos que encontró U-Net',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net trazó los contornos más limpios, con un recall de 0,82 y un IoU de 0,63. YOLOv8 fue un 24 % más rápido aproximadamente, con una precisión similar.',
+  'recall: how much of the nuclei U-Net found': 'recall: la proporción de núcleos que encontró U-Net',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net trazó los contornos más limpios, con un recall de 0,82 y un IoU de 0,63 (cuánto se solapan los contornos). YOLOv8 necesitó un 24 % menos de tiempo aproximadamente, con una precisión similar.',
   'India’s space agency': 'Agencia espacial de la India',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Los satélites de rescate captan llamadas de socorro. Sus señales son muy débiles cuando llegan a tierra.',
@@ -491,19 +491,19 @@ export const words = {
   'Where would you look for the tumour? Click on the scan.': '¿Dónde buscarías el tumor? Haz clic en la TC.',
   'You first, then the model.': 'Primero tú, luego el modelo.',
   Type: 'Tipo',
-  'How sure it is': 'Nivel de seguridad',
+  'How sure it is': 'Grado de certeza',
   'Real scans from a public collection, with the answers of the hybrid version. It may have seen some of them in training. Not a medical tool.':
     'TC reales de una colección pública, con las respuestas de la versión híbrida. Puede que haya visto algunas durante el entrenamiento. No es una herramienta médica.',
   'Team project at VIT': 'Proyecto en equipo en VIT',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Cuando alguien se lesiona estando solo en un lugar peligroso, la ayuda puede llegar demasiado tarde.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Un wearable que envía datos de gas, ubicación y pulso, y un dispositivo que detecta una caída y reacciona.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Un wearable que envía datos de gas, ubicación y pulso, y el diseño de un dispositivo que detecta una caída y reacciona.',
   '1 patent filed': '1 patente solicitada',
   'and one design patent registered, with teams at VIT.': 'y un diseño registrado, con equipos en VIT.',
   'Switch between the two devices.': 'Cambia entre los dos dispositivos.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Un dibujo sencillo de la idea. Los diseños reales están en la sección Investigación.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Un dibujo sencillo de la idea. Hay más sobre ambos dispositivos en la sección Investigación.',
   'Next project:': 'Siguiente proyecto:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Elige una competencia para ver dónde la he usado. Cada pequeña marca es un lugar.',
@@ -520,14 +520,12 @@ export const words = {
   Swedish: 'Sueco',
   'Beginner, learning now': 'Nivel inicial, aprendiendo',
   citations: 'citas',
-  'Co-author. Scientific Reports, 2024': 'Coautor. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Coautor. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Coautor',
   'First author': 'Primer autor',
   'Design patent registered': 'Diseño registrado',
   'Fall protection device': 'Dispositivo anticaídas',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Una caja bajo un balcón. Sus cámaras detectan a una persona que cae y sale disparada una red resistente. Trabajé en el modelo que ve la caída.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Una caja bajo cada balcón. Una cámara detecta a una persona que cae y una caja situada más abajo dispara una red resistente. Trabajé en el modelo que ve la caída.',
   'Design number': 'Número de diseño',
   Registered: 'Registrado el',
   '28 October 2024': '28 de octubre de 2024',
@@ -552,9 +550,9 @@ export const words = {
   'Harshit is looking for a full-time role in machine learning or agentic systems from summer 2027, in Stockholm or anywhere in Europe.':
     'Harshit busca un puesto a jornada completa en machine learning o sistemas agénticos a partir del verano de 2027, en Estocolmo o en cualquier lugar de Europa.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
-    'Harshit es investigador en prácticas en Karolinska Institutet, en Estocolmo. Hasta diciembre de 2026 también fue ingeniero de IA a media jornada en Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit termina el máster en junio de 2027. Es investigador en prácticas en Karolinska desde junio de 2026, fue ingeniero de IA a media jornada de julio a diciembre de 2026 y antes hizo cuatro prácticas cortas.',
+    'Harshit es investigador en prácticas en el Karolinska Institutet, en Estocolmo. Hasta diciembre de 2026 también fue ingeniero de IA a media jornada en Massive Dynamic Sweden.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit termina el máster en junio de 2027. Es investigador en prácticas en Karolinska desde junio de 2026, fue ingeniero de IA a media jornada de julio a diciembre de 2026 y antes hizo tres prácticas cortas.',
   'What kind of job is he looking for?': '¿Qué tipo de trabajo busca?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'En Massive Dynamic Sweden, Harshit y un equipo pequeño desarrollaron la IA de dos productos reales de ciberseguridad. Pregúntale hasta dónde llegó cada uno.',
@@ -566,6 +564,8 @@ export const words = {
     'Cada línea va de una competencia al lugar donde Harshit la usó. Elige una y lo verás.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'El dispositivo anticaídas es un diseño registrado en la Oficina de Patentes de la India. Las cámaras detectan a una persona que cae y sale disparada una red. Harshit trabajó en el modelo que ve la caída.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit registró un diseño y solicitó una patente. El dispositivo anticaídas es un diseño registrado en la Oficina de Patentes de la India. Las cámaras detectan a una persona que cae y sale disparada una red. Harshit trabajó en el modelo que ve la caída.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Para agentes, Harshit usa LangGraph, tool calling, RAG con búsqueda híbrida, text-to-SQL, guardrails y evaluación.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -579,9 +579,9 @@ export const words = {
   'In 2026 Harshit also built AI agents at Massive Dynamic Sweden that draft and review security policies, and a person approves every change. In his own projects, an agent repairs code, and another system answers questions from a database with a million rows.':
     'En 2026 Harshit también creó en Massive Dynamic Sweden agentes de IA que redactan y revisan políticas de seguridad, y una persona aprueba cada cambio. En sus propios proyectos, un agente repara código y otro sistema responde preguntas a partir de una base de datos con un millón de filas.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
-    'Antes, Harshit trabajó en imagen oncológica en Tata Memorial Hospital, y en antenas y radar en las agencias de investigación espacial y de defensa de la India. Allí trabajó con preparaciones de tejido y simulaciones de antenas.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshit tiene 16 artículos y capítulos de libro, y es el primer autor en ocho. Se han citado 188 veces.',
+    'Antes, Harshit trabajó en imagen oncológica en el Tata Memorial Hospital, y en antenas y radar en las agencias de investigación espacial y de defensa de la India. Allí trabajó con preparaciones de tejido y simulaciones de antenas.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshit tiene 16 artículos y capítulos de libro, y es el primer autor en ocho. Se han citado 190 veces.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshit ha tenido siete puestos en investigación, industria y un equipo estudiantil de cohetes, en Suecia y en la India.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -611,6 +611,33 @@ export const words = {
   '5,000+': '5.000+',
   0.82: '0,82',
   '99.9%': '99,9 %',
+  Citations: 'Citas',
+  'Papers and chapters': 'Artículos y capítulos',
+  'h-index': 'Índice h',
+  'i10-index': 'Índice i10',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Cada punto es una cita: otro artículo que remite a mi trabajo.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Cada círculo es un artículo o un capítulo de libro. Cuanto más grande, más citado.',
+  'I am the first author of these eight.': 'Soy el primer autor de estos ocho.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Seis artículos tienen al menos seis citas cada uno. Eso da un índice h de 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Cinco artículos tienen al menos diez citas cada uno. Eso da un índice i10 de 5.',
+  'By topic': 'Por tema',
+  'By year': 'Por año',
+  'Medical imaging': 'Imagen médica',
+  'Internet of Things': 'Internet de las cosas',
+  'Materials and electronics': 'Materiales y electrónica',
+  'Book chapter': 'Capítulo de libro',
+  Preprint: 'Preprint',
+  'Show all 17': 'Ver los 17',
+  'Show fewer': 'Ver menos',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Cada punto es una cita. El índice h de Harshit es 6: seis artículos tienen al menos seis citas cada uno. Su índice i10 es 5.',
+  'Done. The page speaks your language now.': 'Listo. La página ya habla tu idioma.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit estudia en KTH desde agosto de 2025. Antes estudió en VIT, en la India, de 2021 a 2025.',
 };
 
 export const drawnWords = {

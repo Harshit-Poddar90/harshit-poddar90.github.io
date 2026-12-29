@@ -3,12 +3,12 @@ import { AgentGlobe } from '../animations/earth.js';
 import { playOpening } from '../animations/opening.js';
 import { byId } from '../core/helpers.js';
 
-const LONGEST_OPENING = 4000;
+const LATEST_OPENING = 900;
 
-export function startHero(stage, onOpen) {
+export function startEarth(stage) {
   const earth = stage.add(byId('earth'), (canvas) => new AgentGlobe(canvas));
   if (earth) connectEarth(stage, earth);
-  runOpening(earth, onOpen);
+  return earth;
 }
 
 function connectEarth(stage, earth) {
@@ -39,30 +39,33 @@ function connectEarth(stage, earth) {
   });
 }
 
-function runOpening(earth, onOpen) {
+export const showPage = () => document.documentElement.classList.remove('opening-soon');
+
+export function startOpening(earth) {
   const cover = byId('opening');
-  const page = document.documentElement;
-  let stop = () => {};
-  let isOver = false;
-  const end = () => {
-    stop();
-    page.classList.remove('opening-soon');
-    if (!isOver) onOpen();
-    isOver = true;
-  };
-  if (!earth || !page.classList.contains('opening-soon') || window.scrollY > 100) {
-    end();
-    return;
-  }
-  cover.addEventListener('click', end);
-  ['keydown', 'wheel', 'touchmove'].forEach((name) =>
-    window.addEventListener(name, end, { once: true, passive: true }),
-  );
-  setTimeout(end, LONGEST_OPENING);
-  try {
-    stop = playOpening(cover, earth, end);
-  } catch (problem) {
-    console.error('The opening could not start', problem);
-    end();
-  }
+  const isHidden = getComputedStyle(cover).visibility === 'hidden';
+  const isTooLate = isHidden || performance.now() > LATEST_OPENING || window.scrollY > 100;
+  return new Promise((open) => {
+    let stop = () => {};
+    const end = () => {
+      stop();
+      showPage();
+      open();
+    };
+    if (!earth || isTooLate || !document.documentElement.classList.contains('opening-soon')) {
+      end();
+      return;
+    }
+    cover.addEventListener('click', end);
+    ['keydown', 'wheel', 'touchmove'].forEach((name) =>
+      window.addEventListener(name, end, { once: true, passive: true }),
+    );
+    try {
+      cover.style.animation = 'none';
+      stop = playOpening(cover, earth, end);
+    } catch (problem) {
+      console.error('The opening could not start', problem);
+      end();
+    }
+  });
 }

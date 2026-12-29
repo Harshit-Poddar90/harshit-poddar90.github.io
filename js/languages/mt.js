@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Isewwi l-kodiċi',
   'English to SQL': 'Mill-Ingliż għall-SQL',
   'Car paths': 'Rotot tal-karozzi',
-  'Guesses driving': 'Ibassar is-sewqan',
+  'Guesses car routes': 'Ibassar is-sewqan',
   'Dance or tempo': 'Żfin jew tempo',
   'Tests a music model': 'Jittestja mudell tal-mużika',
   'Finds tumours': 'Isib it-tumuri',
@@ -115,7 +115,7 @@ export const words = {
   'M.Sc. Machine Learning': 'M.Sc. fit-Tagħlim Awtomatiku',
   'KTH Royal Institute of Technology, Stockholm': 'KTH Royal Institute of Technology, Stokkolma',
   'B.Tech. Electronics and Communication': 'B.Tech. fl-Elettronika u l-Komunikazzjoni',
-  'Vellore Institute of Technology, India': 'Vellore Institute of Technology, l-Indja',
+  'Vellore Institute of Technology (VIT), India': 'Vellore Institute of Technology (VIT), l-Indja',
   'Signal processing, embedded systems and antennas. Ran events for the IEEE Student Chapter.':
     'Ipproċessar tas-sinjali, sistemi inkorporati u antenni. Organizzajt avvenimenti għall-grupp tal-istudenti tal-IEEE.',
   'International Student Ambassador': 'Ambaxxatur tal-Istudenti Internazzjonali',
@@ -126,8 +126,8 @@ export const words = {
   'Machine learning': 'Tagħlim awtomatiku',
   Engineering: 'Inġinerija',
   Languages: 'Lingwi',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16-il pubblikazzjoni, bejn artikli u kapitli ta’ kotba. Jien l-ewwel awtur ta’ tmienja minnhom. Iċċitati 188 darba.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16-il pubblikazzjoni, bejn artikli u kapitli ta’ kotba. Jien l-ewwel awtur ta’ tmienja minnhom. Iċċitati 190 darba.',
   'Raman Award, twice': 'Raman Award, darbtejn',
   'For research and innovation at VIT': 'Għar-riċerka u l-innovazzjoni fil-VIT',
   'Full list on Google Scholar': 'Il-lista sħiħa fuq Google Scholar',
@@ -147,9 +147,9 @@ export const words = {
   '2% faster': '2% aktar malajr',
   '5% faster': '5% aktar malajr',
   '10% faster': '10% aktar malajr',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Jinduna b’waqgħa mill-għoli u jattiva l-protezzjoni waħdu. Disinn irreġistrat.',
-  'Own project': 'Proġett personali',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Huwa maħsub biex jinduna b’waqgħa mill-għoli u jattiva l-protezzjoni waħdu. Disinn irreġistrat.',
+  'Personal project': 'Proġett personali',
   'Research intern': 'Intern fir-riċerka',
   'Jun 2026 to now': 'Ġunju 2026 sal-lum',
   'Simulation engineer in a student rocket team': 'Inġinier tas-simulazzjoni f’tim tar-rokits tal-istudenti',
@@ -204,10 +204,10 @@ export const words = {
   '24 of 65, 37%': '24 minn 65, 37%',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Kull linja turi mistoqsija waħda tat-test. Bil-mudell tal-IA, irrifjuta wkoll il-5 mistoqsijiet kollha li d-data ma tistax twieġeb. Din hija prova waħda, mill-24 ta’ Diċembru 2026, għalhekk il-punteġġ veru x’aktarx ikun bejn 76% u 93%. F’dan it-test, il-verifikatur ma kellux għalfejn jimblokka l-ebda query.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'It-test iqabbel ir-riżultati veri ma’ dawk mistennija. Il-mudell tal-IA ħadem bħala aġent ġewwa din il-pipeline, minflok sejħa diretta lill-API, u ma setax jara eżempji li kienu qrib wisq ta’ mistoqsija tat-test. Fil-biċċa l-kbira tal-iżbalji, il-fatti kienu tajbin iżda f’forma oħra, pereżempju b’kolonna żejda. Il-mudell predefinit, Gemini, ma ngħatax punteġġ. L-ewwel tliet risposti murija hawn inħażnu minn qabel, mill-verżjoni bbażata fuq ir-regoli.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Il-punteġġ huwa mAP@0.5, kejl standard għad-ditekters, minn mudell sempliċi YOLOv11s. Is-sezzjonijiet tat-test ikopru tlieta mill-erba’ tipi ta’ kanċer u jistgħu jinkludu pazjenti mid-data tat-taħriġ. Id-disinn ibridu tal-artiklu, li reġa’ nbena aktar tard, iġib inqas: 75% fuq is-sezzjonijiet ta’ validazzjoni.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'It-test iqabbel ir-riżultati veri ma’ dawk mistennija. Il-mudell tal-IA ħadem bħala aġent ġewwa din il-pipeline, minflok sejħa diretta lill-API, u ma setax jara eżempji li kienu qrib wisq ta’ mistoqsija tat-test. Fil-biċċa l-kbira tal-iżbalji, il-fatti kienu tajbin iżda f’forma oħra, pereżempju b’kolonna żejda. Il-mudell predefinit, Gemini, ma ngħatax punteġġ.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Il-punteġġ huwa mAP@0.5, kejl standard għad-ditekters, minn mudell sempliċi YOLOv11s. Is-sezzjonijiet tat-test ikopru tlieta mill-erba’ tipi ta’ kanċer u jistgħu jinkludu pazjenti mid-data tat-taħriġ. Id-disinn ibridu tal-artiklu, li reġa’ nbena aktar tard, iġib inqas: 75% fuq is-sezzjonijiet ta’ validazzjoni. Ikopru tnejn mill-erba’ tipi ta’ kanċer.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Dan hu Harshit. Jistudja fil-KTH u jagħmel riċerka fil-Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -254,7 +254,7 @@ export const words = {
   'Here is the CV.': 'Hawn hu s-CV.',
   'Here is LinkedIn.': 'Hawn hu LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Hawn hu GitHub, bil-kodiċi tal-proġetti.',
-  'Here is Google Scholar, with all papers.': 'Hawn hu Google Scholar, bl-artikli kollha.',
+  'Here is Google Scholar, with all his papers.': 'Hawn hu Google Scholar, bl-artikli kollha.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Ara: huwa jikteb il-query u verifikatur jaqraha. Titħaddem biss query sikura.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -369,9 +369,9 @@ export const words = {
   'Applied scientist': 'Xjenzat applikat',
   'In Stockholm or anywhere in Europe.': 'Fi Stokkolma jew kullimkien fl-Ewropa.',
   Publications: 'Pubblikazzjonijiet',
-  '188 citations, first author on eight': '188 ċitazzjoni, l-ewwel awtur fi tmienja',
+  '190 citations, first author on eight': '190 ċitazzjoni, l-ewwel awtur fi tmienja',
   Inventions: 'Invenzjonijiet',
-  '1 design patent registered, 1 patent filed': '1 disinn irreġistrat, Applikazzjoni 1 għal privattiva',
+  '1 design patent registered, 1 patent filed': '1 disinn irreġistrat, applikazzjoni 1 għal privattiva',
   Roles: 'Irwoli',
   'Research, industry and a rocket team, in Sweden and India':
     'Riċerka, industrija u tim tar-rokits, fl-Iżvezja u fl-Indja',
@@ -392,12 +392,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Għajnejna jagħmlu movimenti ċkejknin anke meta nħarsu lejn punt wieħed. Ir-reġistrazzjonijiet tajbin huma rari, għalhekk hemm ftit wisq data biex jitħarrġu l-mudelli.',
   How: 'Kif',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Issimulajt movimenti tal-għajnejn, imbagħad ħarriġt mudell state-space bi flow matching f’PyTorch. Qabbiltu ma’ żewġ tipi oħra ta’ mudelli ġenerattivi: diffusion u GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Qed inħarreġ mudell state-space bi flow matching f’PyTorch, fuq reġistrazzjonijiet reali tal-moviment tal-għajnejn. Qabbiltu ma’ żewġ tipi oħra ta’ mudelli ġenerattivi: diffusion u GAN.',
   Outcome: 'Riżultat',
-  'simulated sequences': 'sekwenza simulata',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Pipeline waħda, mis-simulazzjoni sal-mudell imħarreġ u t-tqabbil. Ix-xogħol għadu għaddej, għalhekk għad m’hemmx riżultati pubbliċi.',
+  'In progress': 'Għaddej',
+  'The work is still in progress, so there are no results to show yet.':
+    'Ix-xogħol għadu għaddej, għalhekk għad m’hemmx riżultati x’nuru.',
   'What it was about, and how': 'Dwar xiex kien, u kif',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Il-politiki tas-sigurtà kienu jsiru bl-idejn, pass pass. Ma’ tim żgħir, bnejt l-IA għal żewġ prodotti taċ-ċibersigurtà: O-⁠LISTIC u KIOKU.',
@@ -426,9 +426,9 @@ export const words = {
     'It-tobba jistudjaw in-nuklei taċ-ċelloli fit-tessut biex jiġġudikaw tumur. Liema mudell jimmarkalhom il-kontorn l-aħjar?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Qabbilt U-Net ma’ YOLOv8 fuq 37 slajd tat-tessut minn seba’ organi. Użajt Grad-CAM u SHAP biex nuri lit-tobba x’qed iħarsu lejh il-mudelli.',
-  'recall: the share of nuclei that U-Net found': 'recall: is-sehem tan-nuklei li sab U-Net',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net għamel kontorni aktar nodfa, b’recall ta’ 0.82 u IoU ta’ 0.63. YOLOv8 kien madwar 24% aktar mgħaġġel bi preċiżjoni simili.',
+  'recall: how much of the nuclei U-Net found': 'recall: is-sehem tan-nuklei li sab U-Net',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net għamel kontorni aktar nodfa, b’recall ta’ 0.82 u IoU ta’ 0.63 (kemm il-kontorni jaqblu fuq xulxin). YOLOv8 kellu bżonn madwar 24% inqas ħin bi preċiżjoni simili.',
   'India’s space agency': 'L-aġenzija spazjali tal-Indja',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Is-satelliti tas-salvataġġ jirċievu sejħiet ta’ għajnuna. Is-sinjali tagħhom ikunu dgħajfin ħafna meta jaslu fl-art.',
@@ -501,13 +501,13 @@ export const words = {
   'Team project at VIT': 'Proġett ta’ tim fil-VIT',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Meta xi ħadd iweġġa’ waħdu f’sit perikoluż, l-għajnuna tista’ tasal tard wisq.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Apparat li jintlibes u jibgħat il-qari tal-gass, tal-post u tal-polz, u apparat li jinduna b’waqgħa u jirreaġixxi.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Apparat li jintlibes u jibgħat il-qari tal-gass, tal-post u tal-polz, u d-disinn ta’ apparat li jinduna b’waqgħa u jirreaġixxi.',
   '1 patent filed': 'Applikazzjoni 1 għal privattiva',
   'and one design patent registered, with teams at VIT.': 'u disinn irreġistrat wieħed, ma’ timijiet fil-VIT.',
   'Switch between the two devices.': 'Aqleb bejn iż-żewġ apparati.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Tpinġija sempliċi tal-idea. Id-disinji veri jinsabu taħt Riċerka.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Tpinġija sempliċi tal-idea. Hemm aktar dwar iż-żewġ apparati taħt Riċerka.',
   'Next project:': 'Il-proġett li jmiss:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Agħżel ħila biex tara fejn użajtha. Kull marka żgħira hija post wieħed.',
@@ -524,14 +524,12 @@ export const words = {
   Swedish: 'Żvediż',
   'Beginner, learning now': 'Prinċipjant, qed nitgħallem',
   citations: 'ċitazzjoni',
-  'Co-author. Scientific Reports, 2024': 'Koawtur. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Koawtur. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Koawtur',
   'First author': 'L-ewwel awtur',
   'Design patent registered': 'Disinn irreġistrat',
   'Fall protection device': 'Apparat ta’ protezzjoni mill-waqgħat',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Kaxxa taħt gallarija. Il-kameras tagħha jindunaw b’persuna li qed taqa’, u tiġi sparata xibka b’saħħitha. Ħdimt fuq il-mudell li jara l-waqgħa.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Kaxxa taħt kull gallarija. Kamera tinduna b’persuna li qed taqa’, u kaxxa iktar ’l isfel tispara xibka b’saħħitha. Ħdimt fuq il-mudell li jara l-waqgħa.',
   'Design number': 'Numru tad-disinn',
   Registered: 'Irreġistrat',
   '28 October 2024': '28 ta’ Ottubru 2024',
@@ -558,8 +556,8 @@ export const words = {
     'Harshit qed ifittex impjieg full-time fit-tagħlim awtomatiku jew fis-sistemi aġentiċi mis-sajf tal-2027, fi Stokkolma jew xi mkien ieħor fl-Ewropa.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit huwa intern fir-riċerka fil-Karolinska Institutet fi Stokkolma. Sa Diċembru 2026 kien ukoll inġinier tal-IA part-time ma’ Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit itemm il-Master tiegħu f’Ġunju 2027. Ilu intern fir-riċerka fil-Karolinska minn Ġunju 2026, kien inġinier tal-IA part-time minn Lulju sa Diċembru 2026, u qabel dan għamel erba’ internships qosra.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit itemm il-Master tiegħu f’Ġunju 2027. Ilu intern fir-riċerka fil-Karolinska minn Ġunju 2026, kien inġinier tal-IA part-time minn Lulju sa Diċembru 2026, u qabel dan għamel tliet internships qosra.',
   'What kind of job is he looking for?': 'X’tip ta’ xogħol qed ifittex?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'Ma’ Massive Dynamic Sweden, Harshit u tim żgħir bnew l-IA għal żewġ prodotti veri taċ-ċibersigurtà. Staqsih kemm wasal ’il quddiem kull wieħed minnhom.',
@@ -571,6 +569,8 @@ export const words = {
     'Kull linja tmur minn ħila sal-post fejn użaha Harshit. Agħżel waħda u ara.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'L-apparat ta’ protezzjoni mill-waqgħat huwa disinn irreġistrat mal-Uffiċċju tal-Privattivi tal-Indja. Il-kameras jindunaw b’persuna li qed taqa’, u tiġi sparata xibka. Harshit ħadem fuq il-mudell li jara l-waqgħa.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit irreġistra disinn wieħed u applika għal privattiva waħda. L-apparat ta’ protezzjoni mill-waqgħat huwa disinn irreġistrat mal-Uffiċċju tal-Privattivi tal-Indja. Il-kameras jindunaw b’persuna li qed taqa’, u tiġi sparata xibka. Harshit ħadem fuq il-mudell li jara l-waqgħa.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Għall-aġenti, Harshit juża LangGraph, tool calling, RAG bi tfittxija ibrida, text-to-SQL, guardrails u evalwazzjoni.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -585,8 +585,8 @@ export const words = {
     'Fl-2026 Harshit bena wkoll aġenti tal-IA ma’ Massive Dynamic Sweden li jabbozzaw u jirrevedu politiki tas-sigurtà, u kull bidla tiġi approvata minn persuna. Fil-proġetti tiegħu stess, aġent isewwi l-kodiċi, u sistema oħra twieġeb mistoqsijiet minn bażi tad-data b’miljun ringiela.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Qabel dan, Harshit ħadem fuq l-immaġini tal-kanċer fit-Tata Memorial Hospital, u fuq antenni u radar fl-aġenziji tal-Indja għar-riċerka spazjali u tad-difiża. Hemmhekk ħadem bi slajds tat-tessut u simulazzjonijiet ta’ antenni.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshit għandu 16-il pubblikazzjoni, bejn artikli u kapitli ta’ kotba, u huwa l-ewwel awtur ta’ tmienja minnhom. Ġew iċċitati 188 darba.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshit għandu 16-il pubblikazzjoni, bejn artikli u kapitli ta’ kotba, u huwa l-ewwel awtur ta’ tmienja minnhom. Ġew iċċitati 190 darba.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshit kellu seba’ rwoli fir-riċerka, fl-industrija u f’tim tar-rokits tal-istudenti, fl-Iżvezja u fl-Indja.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -613,6 +613,33 @@ export const words = {
   'It is a fall: open the net': 'Hija waqgħa: iftaħ ix-xibka',
   'A simulation. The design uses a YOLO model.': 'Din hija simulazzjoni. Id-disinn juża mudell YOLO.',
   'Finding this weak spot was the goal.': 'L-għan kien proprju li nsibu dan il-punt dgħajjef.',
+  Citations: 'Ċitazzjonijiet',
+  'Papers and chapters': 'Artikli u kapitoli',
+  'h-index': 'Indiċi h',
+  'i10-index': 'Indiċi i10',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Kull tikka hija ċitazzjoni waħda: artiklu ieħor li jirreferi għax-xogħol tiegħi.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Kull ċirku huwa artiklu jew kapitlu ta’ ktieb. Iktar ma jkun kbir, iktar ikun iċċitat.',
+  'I am the first author of these eight.': 'Jien l-ewwel awtur ta’ dawn it-tmienja.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Sitt artikli għandhom mill-inqas sitt ċitazzjonijiet kull wieħed. Dan jagħti indiċi h ta’ 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Ħames artikli għandhom mill-inqas għaxar ċitazzjonijiet kull wieħed. Dan jagħti indiċi i10 ta’ 5.',
+  'By topic': 'Skont it-tema',
+  'By year': 'Skont is-sena',
+  'Medical imaging': 'Immaġni medika',
+  'Internet of Things': 'Internet tal-Oġġetti',
+  'Materials and electronics': 'Materjali u elettronika',
+  'Book chapter': 'Kapitlu ta’ ktieb',
+  Preprint: 'Preprint',
+  'Show all 17': 'Uri s-17 kollha',
+  'Show fewer': 'Uri inqas',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Kull tikka hija ċitazzjoni waħda. L-indiċi h ta’ Harshit huwa 6: sitt artikli għandhom mill-inqas sitt ċitazzjonijiet kull wieħed. L-indiċi i10 tiegħu huwa 5.',
+  'Done. The page speaks your language now.': 'Lest. Il-paġna issa titkellem bil-lingwa tiegħek.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit ilu jistudja fil-KTH minn Awwissu 2025. Qabel dan, studja fil-VIT fl-Indja, mill-2021 sal-2025.',
 };
 
 export const drawnWords = {

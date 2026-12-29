@@ -29,7 +29,7 @@ function startRescue(stage) {
     showStep(story);
     if (calm()) camera?.draw();
   };
-  add3D(canvas, scene, loadRescueModel);
+  const isLoaded = add3D(canvas, scene, loadRescueModel);
 
   if (calm()) {
     scene.hold(BEST_MOMENT);
@@ -45,7 +45,7 @@ function startRescue(stage) {
     },
     { threshold: [0, 0.7] },
   );
-  watcher.observe(canvas);
+  isLoaded.then(() => watcher.observe(canvas));
   letCameraFollow(byId('patents'), canvas, scene);
 }
 

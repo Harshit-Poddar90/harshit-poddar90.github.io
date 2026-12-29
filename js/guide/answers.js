@@ -28,6 +28,12 @@ export const ANSWERS = [
   },
   {
     words:
+      /\b(start\w*|begin|began|since|join\w*)\b.*\bkth\b|\bkth\b.*\b(start\w*|begin|began|since|join\w*)\b|when.*\bstud(y|ied|ies)\b/i,
+    text: 'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.',
+    at: '#education .degrees-list',
+  },
+  {
+    words:
       /\b(start|begin|availab\w*|notice period|looking for|open to work)\b|börja|anfangen|beginnen|begynde|verfügbar|beschikbaar/i,
     asked: 'When can he start?',
     text: 'Harshit is looking for a full-time role in machine learning or agentic systems from summer 2027, in Stockholm or anywhere in Europe.',
@@ -59,9 +65,14 @@ export const ANSWERS = [
     at: '#journey .step:nth-child(2)',
   },
   {
+    words: /how many.*\b(jobs?|roles?|internships?|positions?)\b/i,
+    text: 'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.',
+    at: '#journey',
+  },
+  {
     words: /\b(senior|junior)\b|(how many|how much|years of).*(years|experience)/i,
     asked: 'How much experience does he have?',
-    text: 'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.',
+    text: 'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.',
     at: '#journey .step:nth-child(2)',
   },
   {

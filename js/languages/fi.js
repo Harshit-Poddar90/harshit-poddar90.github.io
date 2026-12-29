@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Korjaa koodia',
   'English to SQL': 'Englannista SQL:ksi',
   'Car paths': 'Autojen reitit',
-  'Guesses driving': 'Ennustaa ajoa',
+  'Guesses car routes': 'Ennustaa ajoa',
   'Dance or tempo': 'Tanssi vai tempo',
   'Tests a music model': 'Testaa musiikkimallia',
   'Finds tumours': 'Löytää kasvaimet',
@@ -114,7 +114,7 @@ export const words = {
   'Machine learning in Sweden, electronics in India.': 'Koneoppimista Ruotsissa, elektroniikkaa Intiassa.',
   'KTH Royal Institute of Technology, Stockholm': 'KTH Royal Institute of Technology, Tukholma',
   'B.Tech. Electronics and Communication': 'B.Tech. elektroniikka ja tietoliikenne',
-  'Vellore Institute of Technology, India': 'Vellore Institute of Technology, Intia',
+  'Vellore Institute of Technology (VIT), India': 'Vellore Institute of Technology (VIT), Intia',
   'Signal processing, embedded systems and antennas. Ran events for the IEEE Student Chapter.':
     'Signaalinkäsittely, sulautetut järjestelmät ja antennit. Järjestin tapahtumia IEEE:n opiskelijajaostolle.',
   "I help future international students get to know KTH's Machine Learning programme.":
@@ -124,8 +124,8 @@ export const words = {
   'Machine learning': 'Koneoppiminen',
   Engineering: 'Tekniikka',
   Languages: 'Kielet',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 artikkelia ja kirjan lukua, kahdeksassa ensimmäinen kirjoittaja. Viitattu 188 kertaa.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 artikkelia ja kirjan lukua, kahdeksassa ensimmäinen kirjoittaja. Viitattu 190 kertaa.',
   'Raman Award, twice': 'Raman Award, kahdesti',
   'For research and innovation at VIT': 'Tutkimuksesta ja innovoinnista VIT:ssä',
   'Full list on Google Scholar': 'Koko luettelo Google Scholarissa',
@@ -145,9 +145,9 @@ export const words = {
   '2% faster': '2 % nopeampi',
   '5% faster': '5 % nopeampi',
   '10% faster': '10 % nopeampi',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Se havaitsee putoamisen korkealta ja laukaisee suojan itse. Rekisteröity malli.',
-  'Own project': 'Oma projekti',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Se on suunniteltu havaitsemaan putoaminen korkealta ja laukaisemaan suojan itse. Rekisteröity malli.',
+  'Personal project': 'Oma projekti',
   'Research intern': 'Tutkimusharjoittelija',
   'Jun 2026 to now': 'Kesäkuu 2026 – nyt',
   'Simulation engineer in a student rocket team': 'Simulointi-insinööri opiskelijoiden rakettitiimissä',
@@ -200,10 +200,10 @@ export const words = {
   '24 of 65, 37%': '24/65, 37 %',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Yksi viiva on yksi testikysymys. Tekoälymallin kanssa se myös kieltäytyi vastaamasta kaikkiin 5 kysymykseen, joihin data ei anna vastausta. Tämä on yksi ainoa ajo, 24. joulukuuta 2026, joten todellinen tulos on luultavasti 76 ja 93 prosentin välillä. Tässä testissä tarkistajan ei tarvinnut estää yhtään kyselyä.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Testi vertaa todellisia tuloksia odotettuihin. Tekoälymalli toimi agenttina tässä käsittelyketjussa suoran API-kutsun sijaan, eikä se nähnyt esimerkkejä, jotka olivat liian lähellä testikysymystä. Useimmissa virheissä tiedot olivat oikein mutta eri muodossa, esimerkiksi mukana oli ylimääräinen sarake. Oletusmallia, Geminiä, ei ole pisteytetty. Tässä näkyvät kolme ensimmäistä vastausta on tallennettu sääntöpohjaisesta versiosta.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Tulos on mAP@0.5, ilmaisimien vakiomittari, ja se on saatu tavallisella YOLOv11s-mallilla. Testileikkeet kattavat kolme neljästä syöpätyypistä, ja niissä voi olla potilaita, jotka olivat mukana koulutusdatassa. Artikkelin hybridimalli, joka rakennettiin myöhemmin uudelleen, jää alemmas: 75 % validointileikkeillä.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Testi vertaa todellisia tuloksia odotettuihin. Tekoälymalli toimi agenttina tässä käsittelyketjussa suoran API-kutsun sijaan, eikä se nähnyt esimerkkejä, jotka olivat liian lähellä testikysymystä. Useimmissa virheissä tiedot olivat oikein mutta eri muodossa, esimerkiksi mukana oli ylimääräinen sarake. Oletusmallia, Geminiä, ei ole pisteytetty.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Tulos on mAP@0.5, ilmaisimien vakiomittari, ja se on saatu tavallisella YOLOv11s-mallilla. Testileikkeet kattavat kolme neljästä syöpätyypistä, ja niissä voi olla potilaita, jotka olivat mukana koulutusdatassa. Artikkelin hybridimalli, joka rakennettiin myöhemmin uudelleen, jää alemmas: 75 % validointileikkeillä. Ne kattavat kaksi neljästä syöpätyypistä.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Tässä on Harshit. Hän opiskelee KTH:ssa ja tekee tutkimusta Karolinska Institutetissa.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -248,7 +248,7 @@ export const words = {
   'Here is the CV.': 'Tässä on CV.',
   'Here is LinkedIn.': 'Tässä on LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Tässä on GitHub ja projektien koodi.',
-  'Here is Google Scholar, with all papers.': 'Tässä on Google Scholar ja kaikki artikkelit.',
+  'Here is Google Scholar, with all his papers.': 'Tässä on Google Scholar ja kaikki artikkelit.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Katso: se kirjoittaa kyselyn, ja tarkistaja lukee sen. Vain turvallinen kysely ajetaan.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -363,8 +363,8 @@ export const words = {
   'Agentic systems engineer': 'Agenttijärjestelmien insinööri',
   'Applied scientist': 'Applied Scientist',
   'In Stockholm or anywhere in Europe.': 'Tukholmassa tai missä tahansa Euroopassa.',
-  Publications: 'Julkaisut',
-  '188 citations, first author on eight': '188 viittausta, kahdeksassa ensimmäinen kirjoittaja',
+  Publications: 'Julkaisua',
+  '190 citations, first author on eight': '190 viittausta, kahdeksassa ensimmäinen kirjoittaja',
   Inventions: 'Keksinnöt',
   '1 design patent registered, 1 patent filed': '1 rekisteröity malli, 1 patenttihakemus',
   Roles: 'Tehtävää',
@@ -387,12 +387,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Silmämme tekevät pikkuruisia liikkeitä, vaikka katsomme yhtä pistettä. Hyviä tallenteita on vähän, joten mallien kouluttamiseen ei ole tarpeeksi dataa.',
   How: 'Miten',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Simuloin silmänliikkeitä ja koulutin sitten tila-avaruusmallin flow matching -menetelmällä PyTorchissa. Vertasin sitä kahteen muuhun generatiivisen mallin tyyppiin: diffuusioon ja GANiin.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Koulutan tila-avaruusmallia flow matching -menetelmällä PyTorchissa oikeilla katseenseurantatallenteilla. Vertasin sitä kahteen muuhun generatiivisen mallin tyyppiin: diffuusioon ja GANiin.',
   Outcome: 'Tulos',
-  'simulated sequences': 'simuloitua sarjaa',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Yksi käsittelyketju simulaatiosta koulutettuun malliin ja vertailuun. Työ jatkuu, joten julkisia tuloksia ei vielä ole.',
+  'In progress': 'Käynnissä',
+  'The work is still in progress, so there are no results to show yet.':
+    'Työ on vielä kesken, joten näytettäviä tuloksia ei vielä ole.',
   'What it was about, and how': 'Mistä oli kyse ja miten',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Tietoturvakäytännöt tehtiin käsin, vaihe vaiheelta. Rakensin pienessä tiimissä tekoälyn kahteen kyberturvallisuustuotteeseen: O-⁠LISTIC ja KIOKU.',
@@ -421,9 +421,9 @@ export const words = {
     'Lääkärit tutkivat kudoksen solujen tumia arvioidakseen kasvainta. Mikä malli rajaa ne parhaiten?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Vertasin U-Netiä ja YOLOv8:aa 37 kudosleikelasilla seitsemästä elimestä. Näytin Grad-CAMin ja SHAPin avulla lääkäreille, mitä mallit katsovat.',
-  'recall: the share of nuclei that U-Net found': 'saanti: kuinka suuren osan tumista U-Net löysi',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net piirsi siistimmät ääriviivat: saanti 0,82 ja IoU 0,63. YOLOv8 oli noin 24 % nopeampi samankaltaisella tarkkuudella.',
+  'recall: how much of the nuclei U-Net found': 'saanti: kuinka suuren osan tumista U-Net löysi',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net piirsi siistimmät ääriviivat: saanti 0,82 ja IoU 0,63 (kuinka hyvin ääriviivat menevät päällekkäin). YOLOv8 tarvitsi noin 24 % vähemmän aikaa samankaltaisella tarkkuudella.',
   'India’s space agency': 'Intian avaruustutkimusjärjestö',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Pelastussatelliitit vastaanottavat hätäkutsuja. Niiden signaalit ovat maahan saapuessaan hyvin heikkoja.',
@@ -496,13 +496,13 @@ export const words = {
   'Team project at VIT': 'Tiimiprojekti VIT:ssä',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Kun joku loukkaantuu yksin vaarallisella työmaalla, apu voi tulla liian myöhään.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Puettava laite, joka lähettää tiedot kaasusta, sijainnista ja sykkeestä, sekä laite, joka havaitsee putoamisen ja reagoi siihen.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Puettava laite, joka lähettää tiedot kaasusta, sijainnista ja sykkeestä, sekä suunnitelma laitteesta, joka havaitsee putoamisen ja reagoi siihen.',
   '1 patent filed': '1 patenttihakemus',
   'and one design patent registered, with teams at VIT.': 'ja yksi rekisteröity malli, tiimeissä VIT:ssä.',
   'Switch between the two devices.': 'Vaihda laitteiden välillä.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Yksinkertainen piirros ideasta. Oikeat suunnitelmat löytyvät Tutkimus-osiosta.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Yksinkertainen piirros ideasta. Lisää molemmista laitteista on Tutkimus-osiossa.',
   'Next project:': 'Seuraava projekti:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Valitse taito, niin näet, missä olen käyttänyt sitä. Jokainen pieni merkki on yksi paikka.',
@@ -522,14 +522,12 @@ export const words = {
   Swedish: 'Ruotsi',
   'Beginner, learning now': 'Alkeet, opiskelen nyt',
   citations: 'viittausta',
-  'Co-author. Scientific Reports, 2024': 'Kanssakirjoittaja. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Kanssakirjoittaja. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Kanssakirjoittaja',
   'First author': 'Ensimmäinen kirjoittaja',
   'Design patent registered': 'Rekisteröity malli',
   'Fall protection device': 'Putoamissuojalaite',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Parvekkeen alle kiinnitettävä laatikko. Sen kamerat havaitsevat putoavan ihmisen, ja vahva verkko laukeaa ulos. Työskentelin putoamisen havaitsevan mallin parissa.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Laatikko jokaisen parvekkeen alla. Kamera havaitsee putoavan ihmisen, ja alempana oleva laatikko laukaisee vahvan verkon. Työskentelin putoamisen havaitsevan mallin parissa.',
   'Design number': 'Mallin numero',
   Registered: 'Rekisteröity',
   '28 October 2024': '28. lokakuuta 2024',
@@ -556,8 +554,8 @@ export const words = {
     'Harshit etsii kokoaikaista työtä koneoppimisen tai agenttijärjestelmien parissa kesästä 2027 alkaen, Tukholmasta tai muualta Euroopasta.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit on tutkimusharjoittelija Karolinska Institutetissa Tukholmassa. Joulukuuhun 2026 asti hän oli myös osa-aikainen tekoälyinsinööri Massive Dynamic Sweden -yrityksessä.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit suorittaa maisterin tutkintonsa loppuun kesäkuussa 2027. Hän on ollut tutkimusharjoittelijana Karolinska Institutetissa kesäkuusta 2026, oli osa-aikaisena tekoälyinsinöörinä heinäkuusta joulukuuhun 2026 ja teki sitä ennen neljä lyhyttä harjoittelua.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit suorittaa maisterin tutkintonsa loppuun kesäkuussa 2027. Hän on ollut tutkimusharjoittelijana Karolinska Institutetissa kesäkuusta 2026, oli osa-aikaisena tekoälyinsinöörinä heinäkuusta joulukuuhun 2026 ja teki sitä ennen kolme lyhyttä harjoittelua.',
   'What kind of job is he looking for?': 'Millaista työtä hän etsii?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'Massive Dynamic Sweden -yrityksessä Harshit rakensi pienen tiimin kanssa tekoälyn kahteen oikeaan kyberturvallisuustuotteeseen. Kysy häneltä, kuinka pitkälle kumpikin eteni.',
@@ -569,6 +567,8 @@ export const words = {
     'Jokainen viiva kulkee taidosta paikkaan, jossa Harshit on käyttänyt sitä. Valitse yksi ja katso.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Putoamissuojalaite on Intian patenttiviraston rekisteröimä malli. Kamerat havaitsevat putoavan ihmisen, ja verkko laukeaa ulos. Harshit työskenteli putoamisen havaitsevan mallin parissa.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit on rekisteröinyt yhden mallin ja hakenut yhtä patenttia. Putoamissuojalaite on Intian patenttiviraston rekisteröimä malli. Kamerat havaitsevat putoavan ihmisen, ja verkko laukeaa ulos. Harshit työskenteli putoamisen havaitsevan mallin parissa.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Agentteihin Harshit käyttää näitä: LangGraph, työkalukutsut, RAG ja hybridihaku, text-to-SQL, suojakaiteet ja evaluointi.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -583,8 +583,8 @@ export const words = {
     'Vuonna 2026 Harshit rakensi myös Massive Dynamic Sweden -yrityksessä tekoälyagentteja, jotka luonnostelevat ja tarkastavat tietoturvakäytäntöjä, ja ihminen hyväksyy jokaisen muutoksen. Hänen omissa projekteissaan yksi agentti korjaa koodia ja toinen järjestelmä vastaa kysymyksiin miljoonan rivin tietokannasta.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Sitä ennen Harshit työskenteli syövän kuvantamisen parissa Tata Memorial Hospitalissa sekä antennien ja tutkan parissa Intian avaruus- ja puolustusalan tutkimuslaitoksissa. Niissä hän työskenteli kudosleikelasien ja antennisimulaatioiden kanssa.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshitilla on 16 artikkelia ja kirjan lukua, ja kahdeksassa hän on ensimmäinen kirjoittaja. Niihin on viitattu 188 kertaa.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshitilla on 16 artikkelia ja kirjan lukua, ja kahdeksassa hän on ensimmäinen kirjoittaja. Niihin on viitattu 190 kertaa.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshitilla on ollut seitsemän tehtävää tutkimuksessa, teollisuudessa ja opiskelijoiden rakettitiimissä, Ruotsissa ja Intiassa.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -615,6 +615,33 @@ export const words = {
   '5,000+': '5 000+',
   0.82: '0,82',
   '99.9%': '99,9 %',
+  Citations: 'Viittaukset',
+  'Papers and chapters': 'Artikkelit ja luvut',
+  'h-index': 'h-indeksi',
+  'i10-index': 'i10-indeksi',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Jokainen piste on yksi viittaus: toinen artikkeli, joka viittaa työhöni.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Jokainen ympyrä on artikkeli tai kirjan luku. Mitä suurempi se on, sitä enemmän siihen viitataan.',
+  'I am the first author of these eight.': 'Olen näiden kahdeksan ensimmäinen kirjoittaja.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Kuudella artikkelilla on vähintään kuusi viittausta kullakin. Siitä tulee h-indeksi 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Viidellä artikkelilla on vähintään kymmenen viittausta kullakin. Siitä tulee i10-indeksi 5.',
+  'By topic': 'Aiheen mukaan',
+  'By year': 'Vuoden mukaan',
+  'Medical imaging': 'Lääketieteellinen kuvantaminen',
+  'Internet of Things': 'Esineiden internet',
+  'Materials and electronics': 'Materiaalit ja elektroniikka',
+  'Book chapter': 'Kirjan luku',
+  Preprint: 'Ennakkojulkaisu',
+  'Show all 17': 'Näytä kaikki 17',
+  'Show fewer': 'Näytä vähemmän',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Jokainen piste on yksi viittaus. Harshitin h-indeksi on 6: kuudella artikkelilla on vähintään kuusi viittausta kullakin. Hänen i10-indeksinsä on 5.',
+  'Done. The page speaks your language now.': 'Valmis. Sivu puhuu nyt kieltäsi.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit on opiskellut KTH:ssa elokuusta 2025. Sitä ennen hän opiskeli VIT:ssä Intiassa vuosina 2021–2025.',
 };
 
 export const drawnWords = {

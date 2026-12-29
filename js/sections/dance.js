@@ -4,7 +4,7 @@ import { byId, calm, whenSeen } from '../core/helpers.js';
 
 const TEMPOS = [
   { text: '10% slower', speed: 0.9, rhythm: 23.26, timbre: 46.5, tempo: 21.99 },
-  { text: '5% slower', speed: 0.95, rhythm: 46.69, timbre: 46.5, tempo: 33.26 },
+  { text: '5% slower', speed: 0.95, rhythm: 46.69, timbre: 46.47, tempo: 33.26 },
   { text: '2% slower', speed: 0.98, rhythm: 63.44, timbre: 45.8, tempo: 47.76 },
   { text: 'Original tempo', speed: 1, rhythm: 81.76, timbre: 48.05, tempo: 64.8 },
   { text: '2% faster', speed: 1.02, rhythm: 66.32, timbre: 46.4, tempo: 49.41 },

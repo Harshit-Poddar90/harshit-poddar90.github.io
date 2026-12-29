@@ -88,12 +88,12 @@ export function startBank(stage) {
     showProgress(item, 0);
     timers = STEP_ENDS.map((ms, i) => setTimeout(() => showProgress(item, i + 1), ms));
     let shown = 0;
-    timers.push(
-      setInterval(() => {
-        shown += 3;
-        sql.textContent = item.sql.slice(0, shown);
-      }, 30),
-    );
+    const typing = setInterval(() => {
+      shown += 3;
+      sql.textContent = item.sql.slice(0, shown);
+      if (shown >= item.sql.length) clearInterval(typing);
+    }, 30);
+    timers.push(typing);
   }
 
   showResult(FIRST_QUESTION);

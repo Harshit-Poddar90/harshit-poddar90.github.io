@@ -49,13 +49,13 @@ export const ORDERS = [
   },
 
   {
-    words: /\b(faster|speed up)\b/i,
+    words: /^(?!.*\bhow\b).*\b(faster|speed up)\b/i,
     slide: { control: '#tempo', to: 10 },
     watch: ['#dance-chart circle.rhythm'],
     say: 'The music is 10% faster now. Look at the red line.',
   },
   {
-    words: /\b(slower|slow down)\b/i,
+    words: /^(?!.*\bhow\b).*\b(slower|slow down)\b/i,
     slide: { control: '#tempo', to: -10 },
     watch: ['#dance-chart circle.rhythm'],
     say: 'The music is 10% slower now. Look at the red line.',
@@ -88,7 +88,7 @@ export const ORDERS = [
     show: '.hero-actions a:nth-child(3)',
     say: 'Here is GitHub, with the code of the projects.',
   },
-  { words: /scholar/i, show: '.hero-actions a:nth-child(4)', say: 'Here is Google Scholar, with all papers.' },
+  { words: /scholar/i, show: '.hero-actions a:nth-child(4)', say: 'Here is Google Scholar, with all his papers.' },
 ];
 
 export const GO_WORDS = /\b(show me|show|go to|go|take me to|take|open|scroll|see|find|bring|jump|where is)\b/i;

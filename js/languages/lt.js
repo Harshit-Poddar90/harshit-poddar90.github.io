@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Taiso kodą',
   'English to SQL': 'Iš anglų į SQL',
   'Car paths': 'Mašinų keliai',
-  'Guesses driving': 'Spėja, kur važiuos',
+  'Guesses car routes': 'Spėja, kur važiuos',
   'Dance or tempo': 'Šokis ar tempas',
   'Tests a music model': 'Tikrina muzikos modelį',
   'Finds tumours': 'Randa navikus',
@@ -115,7 +115,7 @@ export const words = {
   'M.Sc. Machine Learning': 'M.Sc. mašininis mokymasis',
   'KTH Royal Institute of Technology, Stockholm': 'KTH Karališkasis technologijos institutas, Stokholmas',
   'B.Tech. Electronics and Communication': 'B.Tech. elektronika ir ryšiai',
-  'Vellore Institute of Technology, India': 'Vellore Institute of Technology, Indija',
+  'Vellore Institute of Technology (VIT), India': 'Vellore Institute of Technology (VIT), Indija',
   'Signal processing, embedded systems and antennas. Ran events for the IEEE Student Chapter.':
     'Signalų apdorojimas, įterptinės sistemos ir antenos. Organizavau IEEE studentų skyriaus renginius.',
   'International Student Ambassador': 'Tarptautinių studentų ambasadorius',
@@ -126,8 +126,8 @@ export const words = {
   'Machine learning': 'Mašininis mokymasis',
   Engineering: 'Inžinerija',
   Languages: 'Kalbos',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 straipsnių ir knygų skyrių, aštuoniuose esu pirmasis autorius. Cituota 188 kartus.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 straipsnių ir knygų skyrių, aštuoniuose esu pirmasis autorius. Cituota 190 kartų.',
   'Raman Award, twice': 'Raman Award, du kartus',
   'For research and innovation at VIT': 'Už mokslinius tyrimus ir inovacijas VIT universitete',
   'Full list on Google Scholar': 'Visas sąrašas Google Scholar svetainėje',
@@ -148,9 +148,9 @@ export const words = {
   '2% faster': '2 % greičiau',
   '5% faster': '5 % greičiau',
   '10% faster': '10 % greičiau',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Sistema aptinka kritimą iš aukščio ir pati įjungia apsaugą. Registruotas dizainas.',
-  'Own project': 'Asmeninis projektas',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Sistema sukurta taip, kad aptiktų kritimą iš aukščio ir pati įjungtų apsaugą. Registruotas dizainas.',
+  'Personal project': 'Asmeninis projektas',
   'Research intern': 'Tyrėjas praktikantas',
   'Jun 2026 to now': '2026 m. birželis – dabar',
   'Simulation engineer in a student rocket team': 'Simuliacijų inžinierius studentų raketų komandoje',
@@ -203,10 +203,10 @@ export const words = {
   '24 of 65, 37%': '24 iš 65, 37 %',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Vienas brūkšnys – vienas testo klausimas. Su DI modeliu sistema taip pat atsisakė atsakyti į visus 5 klausimus, į kuriuos duomenys neatsako. Tai vienas bandymas, atliktas 2026 m. gruodžio 24 d., todėl tikrasis rezultatas tikriausiai yra nuo 76 % iki 93 %. Šiame teste tikrintuvui neprireikė užblokuoti nė vienos užklausos.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Testas lygina tikrus rezultatus su laukiamais. DI modelis veikė kaip agentas šioje grandinėje vietoj tiesioginio API iškvietimo ir negalėjo matyti pavyzdžių, pernelyg panašių į testo klausimą. Daugumoje nesėkmių faktai buvo teisingi, tik kitokia forma, pavyzdžiui, su papildomu stulpeliu. Numatytasis modelis Gemini neįvertintas. Pirmieji trys čia rodomi atsakymai išsaugoti iš taisyklėmis pagrįstos versijos.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Rezultatas – mAP@0.5, standartinis detektorių matas, kurį pasiekia paprastas YOLOv11s modelis. Testiniai pjūviai apima tris iš keturių vėžio tipų ir gali įtraukti pacientus iš mokymo duomenų. Straipsnyje aprašyta hibridinė architektūra, vėliau sukurta iš naujo, pasiekia mažiau: 75 % validacijos pjūviuose.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Testas lygina tikrus rezultatus su laukiamais. DI modelis veikė kaip agentas šioje grandinėje vietoj tiesioginio API iškvietimo ir negalėjo matyti pavyzdžių, pernelyg panašių į testo klausimą. Daugumoje nesėkmių faktai buvo teisingi, tik kitokia forma, pavyzdžiui, su papildomu stulpeliu. Numatytasis modelis Gemini neįvertintas.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Rezultatas – mAP@0.5, standartinis detektorių matas, kurį pasiekia paprastas YOLOv11s modelis. Testiniai pjūviai apima tris iš keturių vėžio tipų ir gali įtraukti pacientus iš mokymo duomenų. Straipsnyje aprašyta hibridinė architektūra, vėliau sukurta iš naujo, pasiekia mažiau: 75 % validacijos pjūviuose. Jie apima du iš keturių vėžio tipų.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Tai Harshit. Jis studijuoja KTH universitete ir atlieka tyrimus Karolinska Institutet universitete.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -250,7 +250,7 @@ export const words = {
   'Here is the CV.': 'Štai CV.',
   'Here is LinkedIn.': 'Štai LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Štai GitHub su projektų kodu.',
-  'Here is Google Scholar, with all papers.': 'Štai Google Scholar su visais straipsniais.',
+  'Here is Google Scholar, with all his papers.': 'Štai Google Scholar su visais straipsniais.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Žiūrėkite: sistema parašo užklausą, o tikrintuvas ją perskaito. Vykdoma tik saugi užklausa.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -365,11 +365,11 @@ export const words = {
   'Agentic systems engineer': 'Agentinių sistemų inžinierius',
   'Applied scientist': 'Taikomųjų tyrimų mokslininkas',
   'In Stockholm or anywhere in Europe.': 'Stokholme arba bet kur Europoje.',
-  Publications: 'Publikacijos',
-  '188 citations, first author on eight': '188 citavimai, aštuoniose pirmasis autorius',
+  Publications: 'Publikacijų',
+  '190 citations, first author on eight': '190 citavimų, aštuoniose pirmasis autorius',
   Inventions: 'Išradimai',
   '1 design patent registered, 1 patent filed': '1 registruotas dizainas, 1 patento paraiška',
-  Roles: 'pareigos',
+  Roles: 'Pareigos',
   'Research, industry and a rocket team, in Sweden and India':
     'Moksliniai tyrimai, pramonė ir raketų komanda Švedijoje ir Indijoje',
   'Studying now': 'Dabartinės studijos',
@@ -389,12 +389,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Mūsų akys smulkiai juda net tada, kai žiūrime į vieną tašką. Gerų įrašų yra mažai, todėl modeliams apmokyti trūksta duomenų.',
   How: 'Kaip',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Sumodeliavau akių judesius, tada PyTorch aplinkoje apmokiau būsenų erdvės modelį taikydamas flow matching. Palyginau jį su dviejų kitų tipų generatyviniais modeliais: difuzijos ir GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'PyTorch aplinkoje mokau būsenų erdvės modelį, taikydamas flow matching ir tikrus akių sekimo įrašus. Palyginau jį su dviejų kitų tipų generatyviniais modeliais: difuzijos ir GAN.',
   Outcome: 'Rezultatas',
-  'simulated sequences': 'sumodeliuotų sekų',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Viena grandinė nuo simuliacijos iki apmokyto modelio ir palyginimo. Darbas tęsiamas, todėl viešų rezultatų dar nėra.',
+  'In progress': 'Vykdoma',
+  'The work is still in progress, so there are no results to show yet.':
+    'Darbas dar vyksta, todėl rezultatų, kuriuos būtų galima parodyti, dar nėra.',
   'What it was about, and how': 'Apie ką buvo darbas ir kaip',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Saugumo politikos buvo rengiamos rankomis, žingsnis po žingsnio. Su nedidele komanda sukūriau DI dviem kibernetinio saugumo produktams: O-⁠LISTIC ir KIOKU.',
@@ -423,9 +423,9 @@ export const words = {
     'Gydytojai, vertindami naviką, tiria ląstelių branduolius audinyje. Kuris modelis juos apibrėžia geriausiai?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Palyginau U-Net ir YOLOv8 su 37 septynių organų audinių preparatais. Su Grad-CAM ir SHAP parodžiau gydytojams, į ką žiūri modeliai.',
-  'recall: the share of nuclei that U-Net found': 'atkūrimas (recall): U-Net rastų branduolių dalis',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net nubrėžė švaresnius kontūrus: atkūrimas 0,82, IoU 0,63. YOLOv8 buvo apie 24 % greitesnis esant panašiam tikslumui.',
+  'recall: how much of the nuclei U-Net found': 'atkūrimas (recall): U-Net rastų branduolių dalis',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net nubrėžė švaresnius kontūrus: atkūrimas 0,82, IoU 0,63 (kaip gerai sutampa kontūrai). YOLOv8 prireikė apie 24 % mažiau laiko esant panašiam tikslumui.',
   'India’s space agency': 'Indijos kosmoso agentūra',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Gelbėjimo palydovai priima pagalbos signalus. Pasiekę žemę, jų signalai yra labai silpni.',
@@ -499,13 +499,13 @@ export const words = {
   'Team project at VIT': 'VIT komandinis projektas',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Kai žmogus susižeidžia būdamas vienas pavojingame objekte, pagalba gali atvykti per vėlai.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Nešiojamas įrenginys, siunčiantis dujų, buvimo vietos ir pulso rodmenis, ir įrenginys, kuris pastebi kritimą ir sureaguoja.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Nešiojamas įrenginys, siunčiantis dujų, buvimo vietos ir pulso rodmenis, ir kritimą pastebinčio bei į jį reaguojančio įrenginio dizainas.',
   '1 patent filed': '1 patento paraiška',
   'and one design patent registered, with teams at VIT.': 'ir vienas registruotas dizainas, su VIT komandomis.',
   'Switch between the two devices.': 'Perjunkite tarp dviejų įrenginių.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Paprastas idėjos piešinys. Tikrieji dizainai pateikti skiltyje „Tyrimai“.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Paprastas idėjos piešinys. Daugiau apie abu įrenginius rasite skiltyje „Tyrimai“.',
   'Next project:': 'Kitas projektas:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Pasirinkite įgūdį ir pamatykite, kur jį naudojau. Kiekvienas mažas ženklelis – viena vieta.',
@@ -524,15 +524,13 @@ export const words = {
   Native: 'Gimtoji',
   Swedish: 'Švedų',
   'Beginner, learning now': 'Pradedantysis, mokausi',
-  citations: 'citavimai',
-  'Co-author. Scientific Reports, 2024': 'Bendraautoris. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Bendraautoris. Biomedical Physics & Engineering Express, 2024',
+  citations: 'cit.',
+  'Co-author': 'Bendraautoris',
   'First author': 'Pirmasis autorius',
   'Design patent registered': 'Registruotas dizainas',
   'Fall protection device': 'Apsaugos krintant įrenginys',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Dėžė po balkonu. Jos kameros pastebi krintantį žmogų, ir iššaunamas tvirtas tinklas. Aš dirbau su modeliu, kuris pamato kritimą.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Dėžė po kiekvienu balkonu. Kamera pastebi krintantį žmogų, o žemiau esanti dėžė iššauna tvirtą tinklą. Aš dirbau su modeliu, kuris pamato kritimą.',
   'Design number': 'Dizaino numeris',
   Registered: 'Įregistruota',
   '28 October 2024': '2024 m. spalio 28 d.',
@@ -559,8 +557,8 @@ export const words = {
     'Harshit ieško darbo visu etatu mašininio mokymosi arba agentinių sistemų srityje nuo 2027 m. vasaros Stokholme ar bet kur kitur Europoje.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit atlieka mokslinę praktiką Karolinska Institutet universitete Stokholme. Iki 2026 m. gruodžio jis taip pat ne visu etatu dirbo DI inžinieriumi bendrovėje Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit baigia magistrantūrą 2027 m. birželį. Nuo 2026 m. birželio jis atlieka mokslinę praktiką Karolinska universitete, 2026 m. liepą–gruodį ne visu etatu dirbo DI inžinieriumi, o prieš tai atliko keturias trumpas praktikas.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit baigia magistrantūrą 2027 m. birželį. Nuo 2026 m. birželio jis atlieka mokslinę praktiką Karolinska universitete, 2026 m. liepą–gruodį ne visu etatu dirbo DI inžinieriumi, o prieš tai atliko tris trumpas praktikas.',
   'What kind of job is he looking for?': 'Kokio darbo jis ieško?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'Bendrovėje Massive Dynamic Sweden Harshit su nedidele komanda sukūrė DI dviem tikriems kibernetinio saugumo produktams. Paklauskite jo, kiek toli pažengė kiekvienas.',
@@ -572,6 +570,8 @@ export const words = {
     'Kiekviena linija veda nuo įgūdžio į vietą, kur Harshit jį naudojo. Pasirinkite ir pamatykite.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Apsaugos krintant įrenginys yra Indijos patentų biure registruotas dizainas. Kameros pastebi krintantį žmogų, ir iššaunamas tinklas. Harshit dirbo su modeliu, kuris pamato kritimą.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit įregistravo vieną dizainą ir pateikė vieną patento paraišką. Apsaugos krintant įrenginys yra Indijos patentų biure registruotas dizainas. Kameros pastebi krintantį žmogų, ir iššaunamas tinklas. Harshit dirbo su modeliu, kuris pamato kritimą.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Agentams Harshit naudoja LangGraph, įrankių iškvietimą, RAG su hibridine paieška, text-to-SQL, apsaugos priemones ir vertinimą.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -586,8 +586,8 @@ export const words = {
     '2026 m. bendrovėje Massive Dynamic Sweden Harshit taip pat kūrė DI agentus, kurie rengia ir peržiūri saugumo politikas, o kiekvieną pakeitimą patvirtina žmogus. Jo asmeniniuose projektuose vienas agentas taiso kodą, o kita sistema atsako į klausimus iš duomenų bazės su milijonu eilučių.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Prieš tai Harshit dirbo su vėžio vaizdinių tyrimų analize Tata Memorial Hospital ligoninėje, taip pat su antenomis ir radarais Indijos kosmoso ir gynybos tyrimų agentūrose. Ten jis dirbo su audinių preparatais ir antenų simuliacijomis.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshit yra paskelbęs 16 straipsnių ir knygų skyrių, aštuoniuose iš jų jis pirmasis autorius. Jie cituoti 188 kartus.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshit yra paskelbęs 16 straipsnių ir knygų skyrių, aštuoniuose iš jų jis pirmasis autorius. Jie cituoti 190 kartų.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshit ėjo septynias pareigas moksliniuose tyrimuose, pramonėje ir studentų raketų komandoje, Švedijoje ir Indijoje.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -618,6 +618,33 @@ export const words = {
   '5,000+': '5 000+',
   0.82: '0,82',
   '99.9%': '99,9 %',
+  Citations: 'Citavimai',
+  'Papers and chapters': 'Straipsniai ir skyriai',
+  'h-index': 'h indeksas',
+  'i10-index': 'i10 indeksas',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Kiekvienas taškas yra vienas citavimas: kitas straipsnis, kuriame remiamasi mano darbu.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Kiekvienas apskritimas yra straipsnis arba knygos skyrius. Kuo jis didesnis, tuo dažniau cituojamas.',
+  'I am the first author of these eight.': 'Šiuose aštuoniuose esu pirmasis autorius.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Šeši straipsniai turi bent po šešis citavimus. Tai h indeksas 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Penki straipsniai turi bent po dešimt citavimų. Tai i10 indeksas 5.',
+  'By topic': 'Pagal temą',
+  'By year': 'Pagal metus',
+  'Medical imaging': 'Medicininis vaizdinimas',
+  'Internet of Things': 'Daiktų internetas',
+  'Materials and electronics': 'Medžiagos ir elektronika',
+  'Book chapter': 'Knygos skyrius',
+  Preprint: 'Preprintas',
+  'Show all 17': 'Rodyti visus 17',
+  'Show fewer': 'Rodyti mažiau',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Kiekvienas taškas yra vienas citavimas. Harshit h indeksas yra 6: šeši straipsniai turi bent po šešis citavimus. Jo i10 indeksas yra 5.',
+  'Done. The page speaks your language now.': 'Atlikta. Puslapis dabar kalba jūsų kalba.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit studijuoja KTH nuo 2025 m. rugpjūčio. Prieš tai, 2021–2025 m., jis studijavo VIT Indijoje.',
 };
 
 export const drawnWords = {

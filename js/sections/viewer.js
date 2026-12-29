@@ -123,6 +123,7 @@ export function startViewer(box, canvas, scene) {
     slider.style.setProperty('--done', `${((slider.value - begin) / (end - begin)) * 100}%`);
     box.classList.toggle('is-playing', scene.playing);
   };
+  showTime(scene.story);
   return showTime;
 }
 

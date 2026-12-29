@@ -29,7 +29,7 @@ export const words = {
   'Repairs code': 'Deisíonn cód',
   'English to SQL': 'Béarla go SQL',
   'Car paths': 'Conairí cairr',
-  'Guesses driving': 'Tuarann tiomáint',
+  'Guesses car routes': 'Tuarann tiomáint',
   'Dance or tempo': 'Damhsa nó luas',
   'Tests a music model': 'Tástálann samhail cheoil',
   'Finds tumours': 'Aimsíonn siadaí',
@@ -116,7 +116,7 @@ export const words = {
   'M.Sc. Machine Learning': 'M.Sc. sa mheaisínfhoghlaim',
   'KTH Royal Institute of Technology, Stockholm': 'KTH Royal Institute of Technology, Stócólm',
   'B.Tech. Electronics and Communication': 'B.Tech. sa leictreonaic agus sa chumarsáid',
-  'Vellore Institute of Technology, India': 'Vellore Institute of Technology, an India',
+  'Vellore Institute of Technology (VIT), India': 'Vellore Institute of Technology (VIT), an India',
   'Signal processing, embedded systems and antennas. Ran events for the IEEE Student Chapter.':
     'Próiseáil comharthaí, córais leabaithe agus aeróga. Reáchtáil mé imeachtaí do chraobh mac léinn an IEEE.',
   'International Student Ambassador': 'Ambasadóir do mhic léinn idirnáisiúnta',
@@ -127,8 +127,8 @@ export const words = {
   'Machine learning': 'Meaisínfhoghlaim',
   Engineering: 'Innealtóireacht',
   Languages: 'Teangacha',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 shaothar, idir pháipéir agus chaibidlí leabhar. Is príomhúdar mé ar ocht gcinn acu. Luadh 188 uair iad.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 shaothar, idir pháipéir agus chaibidlí leabhar. Is príomhúdar mé ar ocht gcinn acu. Luadh 190 uair iad.',
   'Raman Award, twice': 'Raman Award, faoi dhó',
   'For research and innovation at VIT': 'As taighde agus nuálaíocht ag VIT',
   'Full list on Google Scholar': 'Liosta iomlán ar Google Scholar',
@@ -148,9 +148,9 @@ export const words = {
   '2% faster': '2% níos tapúla',
   '5% faster': '5% níos tapúla',
   '10% faster': '10% níos tapúla',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Braitheann sé titim ó airde agus cuireann sé an chosaint i bhfeidhm uaidh féin. Dearadh cláraithe.',
-  'Own project': 'Tionscadal pearsanta',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Tá sé deartha chun titim ó airde a bhrath agus an chosaint a chur i bhfeidhm uaidh féin. Dearadh cláraithe.',
+  'Personal project': 'Tionscadal pearsanta',
   'Research intern': 'Intéirneach taighde',
   'Jun 2026 to now': 'Meitheamh 2026 go dtí anois',
   'Simulation engineer in a student rocket team': 'Innealtóir ionsamhlúcháin i bhfoireann roicéad mac léinn',
@@ -204,10 +204,10 @@ export const words = {
   '24 of 65, 37%': '24 as 65, 37%',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Seasann gach líne do cheist tástála amháin. Leis an tsamhail intleachta saorga, dhiúltaigh sé freisin do na 5 cheist go léir nach bhfuil freagra orthu sna sonraí. Is rith amháin é seo, ón 24 Nollaig 2026, mar sin is dócha go bhfuil an fíorscór idir 76% agus 93%. Sa tástáil seo, níor ghá don seiceálaí aon iarratas a bhlocáil.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Cuireann an tástáil fíorthorthaí i gcomparáid leis na torthaí a rabhthas ag súil leo. Rith an tsamhail intleachta saorga mar ghníomhaire laistigh den phíblíne seo, in áit glao bheo API, agus níorbh fhéidir léi samplaí a bhí róchosúil le ceist tástála a fheiceáil. I bhformhór na gcásanna a chuaigh amú, bhí na fíricí cearta ann i gcruth eile, mar shampla le colún breise. Níor tugadh scór don tsamhail réamhshocraithe, Gemini. Sábháladh na chéad trí fhreagra a thaispeántar anseo ón leagan atá bunaithe ar rialacha.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Is é an scór ná mAP@0.5, tomhas caighdeánach do bhrathadóirí, ó shamhail shimplí YOLOv11s. Clúdaíonn na slisní tástála trí cinn de na ceithre chineál ailse, agus d’fhéadfadh othair ó na sonraí traenála a bheith iontu. Tá scór níos ísle ag dearadh hibrideach an pháipéir, a tógadh arís níos déanaí: 75% ar shlisní bailíochtaithe.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Cuireann an tástáil fíorthorthaí i gcomparáid leis na torthaí a rabhthas ag súil leo. Rith an tsamhail intleachta saorga mar ghníomhaire laistigh den phíblíne seo, in áit glao bheo API, agus níorbh fhéidir léi samplaí a bhí róchosúil le ceist tástála a fheiceáil. I bhformhór na gcásanna a chuaigh amú, bhí na fíricí cearta ann i gcruth eile, mar shampla le colún breise. Níor tugadh scór don tsamhail réamhshocraithe, Gemini.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Is é an scór ná mAP@0.5, tomhas caighdeánach do bhrathadóirí, ó shamhail shimplí YOLOv11s. Clúdaíonn na slisní tástála trí cinn de na ceithre chineál ailse, agus d’fhéadfadh othair ó na sonraí traenála a bheith iontu. Tá scór níos ísle ag dearadh hibrideach an pháipéir, a tógadh arís níos déanaí: 75% ar shlisní bailíochtaithe. Clúdaíonn siad dhá cheann de na ceithre chineál ailse.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Seo é Harshit. Tá sé ag staidéar ag KTH agus déanann sé taighde ag Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -252,7 +252,7 @@ export const words = {
   'Here is the CV.': 'Seo é an CV.',
   'Here is LinkedIn.': 'Seo é LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Seo é GitHub, le cód na dtionscadal.',
-  'Here is Google Scholar, with all papers.': 'Seo é Google Scholar, leis na páipéir go léir.',
+  'Here is Google Scholar, with all his papers.': 'Seo é Google Scholar, leis na páipéir go léir.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Féach: scríobhann sé an t-iarratas agus léann seiceálaí é. Ní ritear ach iarratas sábháilte.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -369,7 +369,7 @@ export const words = {
   'Applied scientist': 'Eolaí feidhmeach',
   'In Stockholm or anywhere in Europe.': 'I Stócólm nó áit ar bith san Eoraip.',
   Publications: 'Foilseacháin',
-  '188 citations, first author on eight': 'Luaite 188 uair, príomhúdar ar ocht gcinn',
+  '190 citations, first author on eight': 'Luaite 190 uair, príomhúdar ar ocht gcinn',
   Inventions: 'Aireagáin',
   '1 design patent registered, 1 patent filed': '1 dearadh cláraithe, 1 iarratas ar phaitinn',
   Roles: 'Ról',
@@ -392,12 +392,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Déanann ár súile gluaiseachtaí bídeacha fiú agus muid ag féachaint ar phointe amháin. Is annamh a bhíonn taifeadtaí maithe ann, mar sin níl go leor sonraí ann chun samhlacha a thraenáil.',
   How: 'Conas',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Rinne mé ionsamhlú ar ghluaiseachtaí súl, ansin thraenáil mé samhail spáis staide le flow matching in PyTorch. Chuir mé i gcomparáid í le dhá chineál eile samhla giniúnaí: diffusion agus GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Tá mé ag traenáil samhla spáis staide le flow matching in PyTorch, ar fhíorthaifeadtaí de ghluaiseachtaí súl. Chuir mé i gcomparáid í le dhá chineál eile samhla giniúnaí: diffusion agus GAN.',
   Outcome: 'Toradh',
-  'simulated sequences': 'seicheamh ionsamhlaithe',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Píblíne amháin, ón ionsamhlúchán go dtí an tsamhail thraenáilte agus an chomparáid. Tá an obair ar siúl fós, mar sin níl aon torthaí poiblí ann go fóill.',
+  'In progress': 'Ar siúl',
+  'The work is still in progress, so there are no results to show yet.':
+    'Tá an obair ar siúl fós, mar sin níl aon torthaí le taispeáint go fóill.',
   'What it was about, and how': 'Cad faoi a bhí sé, agus conas',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Dhéantaí beartais slándála de láimh, céim ar chéim. Le foireann bheag, thóg mé an intleacht shaorga do dhá tháirge cibearshlándála: O-⁠LISTIC agus KIOKU.',
@@ -426,9 +426,9 @@ export const words = {
     'Déanann dochtúirí staidéar ar núicléis na gceall i bhfíochán chun meas a dhéanamh ar shiad. Cén tsamhail is fearr a imlíníonn iad?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Chuir mé U-Net agus YOLOv8 i gcomparáid lena chéile ar 37 sleamhnán fíocháin ó sheacht n-orgán. D’úsáid mé Grad-CAM agus SHAP chun a thaispeáint do chliniceoirí cad air a bhfuil na samhlacha ag féachaint.',
-  'recall: the share of nuclei that U-Net found': 'athghairm: an sciar de na núicléis a d’aimsigh U-Net',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'Tharraing U-Net na himlínte ba ghlaine, le hathghairm 0.82 agus IoU 0.63. Bhí YOLOv8 thart ar 24% níos tapúla agus an beachtas mórán mar a chéile.',
+  'recall: how much of the nuclei U-Net found': 'athghairm: an sciar de na núicléis a d’aimsigh U-Net',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'Tharraing U-Net na himlínte ba ghlaine, le hathghairm 0.82 agus IoU 0.63 (cé chomh maith is a luíonn na himlínte ar a chéile). Theastaigh thart ar 24% níos lú ama ó YOLOv8 agus an beachtas mórán mar a chéile.',
   'India’s space agency': 'Gníomhaireacht spáis na hIndia',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Piocann satailítí tarrthála suas glaonna éigeandála. Bíonn a gcuid comharthaí an-lag nuair a shroicheann siad an talamh.',
@@ -503,13 +503,13 @@ export const words = {
   'Team project at VIT': 'Tionscadal foirne ag VIT',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Nuair a ghortaítear duine agus é ina aonar ar láithreán contúirteach, is féidir le cabhair teacht rómhall.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Gléas inchaite a sheolann léamha gáis, suímh agus cuisle, agus gléas a bhraitheann titim agus a fhreagraíonn di.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Gléas inchaite a sheolann léamha gáis, suímh agus cuisle, agus dearadh gléis a bhraitheann titim agus a fhreagraíonn di.',
   '1 patent filed': '1 iarratas ar phaitinn',
   'and one design patent registered, with teams at VIT.': 'agus dearadh amháin cláraithe, le foirne ag VIT.',
   'Switch between the two devices.': 'Athraigh idir an dá ghléas.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Líníocht shimplí den smaoineamh. Tá na fíordhearthaí faoi Thaighde.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Líníocht shimplí den smaoineamh. Tá tuilleadh eolais faoin dá ghléas faoi Thaighde.',
   'Next project:': 'Ina dhiaidh seo:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Roghnaigh scil chun a fheiceáil cár úsáid mé í. Is áit amháin é gach marc beag.',
@@ -527,14 +527,12 @@ export const words = {
   Swedish: 'Sualainnis',
   'Beginner, learning now': 'Tosaitheoir, ag foghlaim anois',
   citations: 'lua',
-  'Co-author. Scientific Reports, 2024': 'Comhúdar. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Comhúdar. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Comhúdar',
   'First author': 'Príomhúdar',
   'Design patent registered': 'Dearadh cláraithe',
   'Fall protection device': 'Gléas cosanta ar thitim',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Bosca faoi bhalcóin. Braitheann a chuid ceamaraí duine ag titim, agus scaoiltear líon láidir amach. D’oibrigh mé ar an tsamhail a fheiceann an titim.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Bosca faoi gach balcóin. Braitheann ceamara duine ag titim, agus scaoileann bosca níos faide síos líon láidir amach. D’oibrigh mé ar an tsamhail a fheiceann an titim.',
   'Design number': 'Uimhir an deartha',
   Registered: 'Cláraithe',
   '28 October 2024': '28 Deireadh Fómhair 2024',
@@ -561,8 +559,8 @@ export const words = {
     'Tá Harshit ag lorg poist lánaimseartha sa mheaisínfhoghlaim nó i gcórais ghníomhaire ó shamhradh 2027, i Stócólm nó áit ar bith eile san Eoraip.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Is intéirneach taighde é Harshit ag Karolinska Institutet i Stócólm. Go dtí mí na Nollag 2026, bhí sé ina innealtóir intleachta saorga páirtaimseartha ag Massive Dynamic Sweden freisin.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Críochnóidh Harshit a mháistreacht i mí an Mheithimh 2027. Tá sé ina intéirneach taighde ag Karolinska ó mhí an Mheithimh 2026, bhí sé ina innealtóir intleachta saorga páirtaimseartha ó mhí Iúil go mí na Nollag 2026, agus rinne sé ceithre intéirneacht ghearra roimhe sin.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Críochnóidh Harshit a mháistreacht i mí an Mheithimh 2027. Tá sé ina intéirneach taighde ag Karolinska ó mhí an Mheithimh 2026, bhí sé ina innealtóir intleachta saorga páirtaimseartha ó mhí Iúil go mí na Nollag 2026, agus rinne sé trí intéirneacht ghearra roimhe sin.',
   'What kind of job is he looking for?': 'Cén cineál poist atá á lorg aige?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'Ag Massive Dynamic Sweden, thóg Harshit agus foireann bheag an intleacht shaorga do dhá fhíortháirge cibearshlándála. Fiafraigh de cé chomh fada is a chuaigh gach ceann acu.',
@@ -574,6 +572,8 @@ export const words = {
     'Téann gach líne ó scil go dtí an áit ar úsáid Harshit í. Roghnaigh ceann amháin agus féach.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Is dearadh cláraithe ag Oifig na bPaitinní san India é an gléas cosanta ar thitim. Braitheann ceamaraí duine ag titim, agus scaoiltear líon amach. D’oibrigh Harshit ar an tsamhail a fheiceann an titim.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Chláraigh Harshit dearadh amháin agus chuir sé iarratas ar phaitinn amháin isteach. Is dearadh cláraithe ag Oifig na bPaitinní san India é an gléas cosanta ar thitim. Braitheann ceamaraí duine ag titim, agus scaoiltear líon amach. D’oibrigh Harshit ar an tsamhail a fheiceann an titim.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Le haghaidh gníomhairí, úsáideann Harshit LangGraph, tool calling, RAG le cuardach hibrideach, text-to-SQL, guardrails agus measúnú.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -588,8 +588,8 @@ export const words = {
     'In 2026, thóg Harshit gníomhairí intleachta saorga ag Massive Dynamic Sweden freisin, a dhréachtaíonn agus a athbhreithníonn beartais slándála, agus ceadaíonn duine gach athrú. Ina thionscadail féin, deisíonn gníomhaire cód, agus freagraíonn córas eile ceisteanna ó bhunachar sonraí ina bhfuil milliún ró.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Roimhe sin, d’oibrigh Harshit ar íomháú ailse ag Tata Memorial Hospital, agus ar aeróga agus radar ag gníomhaireachtaí taighde spáis agus cosanta na hIndia. Sna háiteanna sin, d’oibrigh sé le sleamhnáin fíocháin agus le hionsamhlúcháin aeróg.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Tá 16 shaothar foilsithe ag Harshit, idir pháipéir agus chaibidlí leabhar, agus is príomhúdar é ar ocht gcinn acu. Luadh 188 uair iad.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Tá 16 shaothar foilsithe ag Harshit, idir pháipéir agus chaibidlí leabhar, agus is príomhúdar é ar ocht gcinn acu. Luadh 190 uair iad.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Bhí seacht ról ag Harshit sa taighde, sa tionsclaíocht agus i bhfoireann roicéad mac léinn, sa tSualainn agus san India.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -616,6 +616,33 @@ export const words = {
   'It is a fall: open the net': 'Titim atá ann: oscail an líon',
   'A simulation. The design uses a YOLO model.': 'Is ionsamhlúchán é seo. Úsáideann an dearadh samhail YOLO.',
   'Finding this weak spot was the goal.': 'Ba é an aidhm an laige seo a aimsiú.',
+  Citations: 'Lua',
+  'Papers and chapters': 'Páipéir agus caibidlí',
+  'h-index': 'h-innéacs',
+  'i10-index': 'i10-innéacs',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Is lua amháin gach ponc: páipéar eile a thagraíonn do mo chuid oibre.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Is páipéar nó caibidil leabhair gach ciorcal. Dá mhéad é, is ea is mó a luaitear é.',
+  'I am the first author of these eight.': 'Is mise príomhúdar na n-ocht gcinn seo.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Tá sé lua ar a laghad ag gach ceann de shé pháipéar. Is ionann sin agus h-innéacs 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Tá deich lua ar a laghad ag gach ceann de chúig pháipéar. Is ionann sin agus i10-innéacs 5.',
+  'By topic': 'De réir topaice',
+  'By year': 'De réir bliana',
+  'Medical imaging': 'Íomháú leighis',
+  'Internet of Things': 'Idirlíon na Rudaí',
+  'Materials and electronics': 'Ábhair agus leictreonaic',
+  'Book chapter': 'Caibidil leabhair',
+  Preprint: 'Réamhchló',
+  'Show all 17': 'Taispeáin na 17 go léir',
+  'Show fewer': 'Taispeáin níos lú',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Is lua amháin gach ponc. Is é 6 h-innéacs Harshit: tá sé lua ar a laghad ag gach ceann de shé pháipéar. Is é 5 a i10-innéacs.',
+  'Done. The page speaks your language now.': 'Déanta. Labhraíonn an leathanach do theanga anois.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Tá Harshit ag staidéar in KTH ó Lúnasa 2025. Roimhe sin, bhí sé ag staidéar in VIT san India, ó 2021 go 2025.',
 };
 
 export const drawnWords = {

@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Opravuje kód',
   'English to SQL': 'Z angličtiny do SQL',
   'Car paths': 'Trasy áut',
-  'Guesses driving': 'Predpovedá jazdu',
+  'Guesses car routes': 'Predpovedá jazdu',
   'Dance or tempo': 'Tanec či tempo',
   'Tests a music model': 'Testuje hudobný model',
   'Finds tumours': 'Hľadá nádory',
@@ -124,8 +124,8 @@ export const words = {
   'Machine learning': 'Strojové učenie',
   Engineering: 'Vývoj',
   Languages: 'Jazyky',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 článkov a kapitol v knihách, v ôsmich som prvý autor. 188 citácií.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 článkov a kapitol v knihách, v ôsmich som prvý autor. 190 citácií.',
   'Raman Award, twice': 'Raman Award, dvakrát',
   'For research and innovation at VIT': 'Za výskum a inovácie na VIT',
   'Full list on Google Scholar': 'Celý zoznam na Google Scholar',
@@ -145,9 +145,9 @@ export const words = {
   '2% faster': 'o 2 % rýchlejšie',
   '5% faster': 'o 5 % rýchlejšie',
   '10% faster': 'o 10 % rýchlejšie',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Rozpozná pád z výšky a sám spustí ochranu. Zapísaný dizajn.',
-  'Own project': 'Vlastný projekt',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Má rozpoznať pád z výšky a samo spustiť ochranu. Zapísaný dizajn.',
+  'Personal project': 'Vlastný projekt',
   'Research intern': 'Výskumný stážista',
   'Jun 2026 to now': 'jún 2026 – súčasnosť',
   'Simulation engineer in a student rocket team': 'Simulačný inžinier v študentskom raketovom tíme',
@@ -199,10 +199,10 @@ export const words = {
   '24 of 65, 37%': '24 zo 65, 37 %',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Jedna čiarka je jedna testovacia otázka. S AI modelom navyše odmietol všetkých 5 otázok, na ktoré sa z dát nedá odpovedať. Ide o jediný beh z 24. decembra 2026, takže skutočné skóre je pravdepodobne medzi 76 % a 93 %. V tomto teste overovač nemusel zablokovať žiadny dopyt.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Test porovnáva skutočné výsledky s očakávanými. AI model bežal ako agent v rámci tohto systému namiesto živého volania API a nevidel príklady, ktoré sa príliš podobali testovacej otázke. Väčšina chýb obsahovala správne fakty v inej podobe, napríklad so stĺpcom navyše. Predvolený model Gemini zatiaľ nebol vyhodnotený. Prvé tri odpovede zobrazené na tejto stránke sú uložené z verzie založenej na pravidlách.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Skóre je mAP@0.5, štandardná miera pre detektory, a dosiahol ho obyčajný model YOLOv11s. Testovacie rezy pokrývajú tri zo štyroch typov rakoviny a môžu zahŕňať pacientov z trénovacích dát. Hybridný návrh z článku, neskôr postavený znova, dosahuje menej: 75 % na validačných rezoch.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Test porovnáva skutočné výsledky s očakávanými. AI model bežal ako agent v rámci tohto systému namiesto živého volania API a nevidel príklady, ktoré sa príliš podobali testovacej otázke. Väčšina chýb obsahovala správne fakty v inej podobe, napríklad so stĺpcom navyše. Predvolený model Gemini zatiaľ nebol vyhodnotený.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Skóre je mAP@0.5, štandardná miera pre detektory, a dosiahol ho obyčajný model YOLOv11s. Testovacie rezy pokrývajú tri zo štyroch typov rakoviny a môžu zahŕňať pacientov z trénovacích dát. Hybridný návrh z článku, neskôr postavený znova, dosahuje menej: 75 % na validačných rezoch. Pokrývajú dva zo štyroch typov rakoviny.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Toto je Harshit. Študuje na KTH a venuje sa výskumu na Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -248,7 +248,7 @@ export const words = {
   'Here is the CV.': 'Tu je životopis.',
   'Here is LinkedIn.': 'Tu je LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Tu je GitHub s kódom projektov.',
-  'Here is Google Scholar, with all papers.': 'Tu je Google Scholar so všetkými článkami.',
+  'Here is Google Scholar, with all his papers.': 'Tu je Google Scholar so všetkými článkami.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Sledujte: napíše dopyt a overovač si ho prečíta. Spustí sa len bezpečný dopyt.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -363,7 +363,7 @@ export const words = {
   'Agentic systems engineer': 'Inžinier agentových systémov',
   'In Stockholm or anywhere in Europe.': 'V Štokholme alebo kdekoľvek v Európe.',
   Publications: 'Publikácií',
-  '188 citations, first author on eight': '188 citácií, v ôsmich prvý autor',
+  '190 citations, first author on eight': '190 citácií, v ôsmich prvý autor',
   Inventions: 'Vynálezy',
   '1 design patent registered, 1 patent filed': '1 zapísaný dizajn, 1 patentová prihláška',
   Roles: 'Pozícií',
@@ -385,12 +385,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Naše oči robia drobné pohyby, aj keď sa pozeráme na jeden bod. Dobrých záznamov je málo, takže na trénovanie modelov chýbajú dáta.',
   How: 'Ako',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Nasimuloval som pohyby očí a potom v PyTorch natrénoval stavový model metódou flow matching. Porovnal som ho s dvoma inými typmi generatívnych modelov: difúznym a GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Trénujem v PyTorch stavový model metódou flow matching na skutočných záznamoch zo sledovania očí. Porovnal som ho s dvoma inými typmi generatívnych modelov: difúznym a GAN.',
   Outcome: 'Výsledok',
-  'simulated sequences': 'nasimulovaných sekvencií',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Jedna pipeline od simulácie po natrénovaný model a porovnanie. Práca pokračuje, takže zatiaľ nie sú žiadne verejné výsledky.',
+  'In progress': 'Prebieha',
+  'The work is still in progress, so there are no results to show yet.':
+    'Práca stále prebieha, takže zatiaľ nie sú žiadne výsledky na ukázanie.',
   'What it was about, and how': 'O čo išlo a ako',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Bezpečnostné politiky vznikali ručne, krok za krokom. V malom tíme som vytvoril AI pre dva produkty kybernetickej bezpečnosti: O-⁠LISTIC a KIOKU.',
@@ -419,9 +419,9 @@ export const words = {
     'Lekári skúmajú bunkové jadrá v tkanive, aby posúdili nádor. Ktorý model ich obkreslí najlepšie?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Porovnal som U-Net a YOLOv8 na 37 tkanivových preparátoch zo siedmich orgánov. Pomocou Grad-CAM a SHAP som lekárom ukázal, na čo sa modely pozerajú.',
-  'recall: the share of nuclei that U-Net found': 'recall: podiel jadier, ktoré U-Net našiel',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net kreslil čistejšie obrysy, s recall 0,82 a IoU 0,63. YOLOv8 bol pri podobnej presnosti asi o 24 % rýchlejší.',
+  'recall: how much of the nuclei U-Net found': 'recall: podiel jadier, ktoré U-Net našiel',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net kreslil čistejšie obrysy, s recall 0,82 a IoU 0,63 (ako dobre sa obrysy prekrývajú). YOLOv8 potreboval pri podobnej presnosti asi o 24 % menej času.',
   'India’s space agency': 'Indická vesmírna agentúra',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Záchranné družice zachytávajú tiesňové volania. Keď ich signály dorazia na zem, sú veľmi slabé.',
@@ -493,13 +493,13 @@ export const words = {
   'Team project at VIT': 'Tímový projekt na VIT',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Keď sa niekto zraní sám na nebezpečnom pracovisku, pomoc môže prísť príliš neskoro.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Nositeľný senzor, ktorý posiela údaje o plyne, polohe a pulze, a zariadenie, ktoré zaznamená pád a zareaguje.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Nositeľný senzor, ktorý posiela údaje o plyne, polohe a pulze, a návrh zariadenia, ktoré zaznamená pád a zareaguje.',
   '1 patent filed': '1 patentová prihláška',
   'and one design patent registered, with teams at VIT.': 'a jeden zapísaný dizajn, v tímoch na VIT.',
   'Switch between the two devices.': 'Prepínajte medzi oboma zariadeniami.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Jednoduchá kresba nápadu. Skutočné návrhy nájdete v časti Výskum.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Jednoduchá kresba nápadu. Viac o oboch zariadeniach nájdete v časti Výskum.',
   'Next project:': 'Ďalší projekt:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Vyberte zručnosť a uvidíte, kde som ju použil. Každá malá značka je jedno miesto.',
@@ -519,14 +519,12 @@ export const words = {
   Swedish: 'Švédčina',
   'Beginner, learning now': 'Začiatočník, stále sa učím',
   citations: 'citácií',
-  'Co-author. Scientific Reports, 2024': 'Spoluautor. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Spoluautor. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Spoluautor',
   'First author': 'Prvý autor',
   'Design patent registered': 'Zapísaný dizajn',
   'Fall protection device': 'Zariadenie na ochranu pri páde',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Skrinka pod balkónom. Jej kamery zaznamenajú padajúceho človeka a vystrelí sa pevná sieť. Pracoval som na modeli, ktorý pád vidí.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Skrinka pod každým balkónom. Kamera zaznamená padajúceho človeka a skrinka nižšie vystrelí pevnú sieť. Pracoval som na modeli, ktorý pád vidí.',
   'Design number': 'Číslo dizajnu',
   Registered: 'Zapísané',
   '28 October 2024': '28. októbra 2024',
@@ -553,8 +551,8 @@ export const words = {
     'Harshit hľadá prácu na plný úväzok od leta 2027 v oblasti strojového učenia alebo agentových systémov, v Štokholme alebo kdekoľvek v Európe.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit je výskumný stážista na Karolinska Institutet v Štokholme. Do decembra 2026 bol aj AI inžinierom na čiastočný úväzok v Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit dokončí magisterské štúdium v júni 2027. Od júna 2026 je výskumným stážistom na Karolinska, od júla do decembra 2026 bol AI inžinierom na čiastočný úväzok a predtým absolvoval štyri krátke stáže.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit dokončí magisterské štúdium v júni 2027. Od júna 2026 je výskumným stážistom na Karolinska, od júla do decembra 2026 bol AI inžinierom na čiastočný úväzok a predtým absolvoval tri krátke stáže.',
   'What kind of job is he looking for?': 'Akú prácu hľadá?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'V Massive Dynamic Sweden vytvoril Harshit s malým tímom AI pre dva skutočné produkty kybernetickej bezpečnosti. Opýtajte sa ho, kam sa ktorý z nich dostal.',
@@ -566,6 +564,8 @@ export const words = {
     'Každá čiara vedie od zručnosti k miestu, kde ju Harshit použil. Jednu si vyberte a uvidíte.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Zariadenie na ochranu pri páde je dizajn zapísaný na Patentovom úrade v Indii. Kamery zaznamenajú padajúceho človeka a vystrelí sa sieť. Harshit pracoval na modeli, ktorý pád vidí.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit má jeden zapísaný dizajn a podal jednu patentovú prihlášku. Zariadenie na ochranu pri páde je dizajn zapísaný na Patentovom úrade v Indii. Kamery zaznamenajú padajúceho človeka a vystrelí sa sieť. Harshit pracoval na modeli, ktorý pád vidí.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Pri agentoch Harshit používa LangGraph, volanie nástrojov, RAG s hybridným vyhľadávaním, text-to-SQL, guardrails a evaluáciu.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -580,8 +580,8 @@ export const words = {
     'V roku 2026 Harshit v Massive Dynamic Sweden vytváral aj AI agentov, ktorí navrhujú a kontrolujú bezpečnostné politiky, a každú zmenu schvaľuje človek. V jeho vlastných projektoch agent opravuje kód a iný systém odpovedá na otázky z databázy s miliónom riadkov.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Predtým sa Harshit venoval zobrazovaniu nádorov v Tata Memorial Hospital a anténam a radarom v indických agentúrach pre vesmírny a obranný výskum. Pracoval tam s tkanivovými preparátmi a simuláciami antén.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshit má 16 článkov a kapitol v knihách a v ôsmich z nich je prvým autorom. Majú 188 citácií.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshit má 16 článkov a kapitol v knihách a v ôsmich z nich je prvým autorom. Majú 190 citácií.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshit zastával sedem pozícií vo výskume, v priemysle a v študentskom raketovom tíme, vo Švédsku a v Indii.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -612,6 +612,33 @@ export const words = {
   '5,000+': '5 000+',
   0.82: '0,82',
   '99.9%': '99,9 %',
+  Citations: 'Citácie',
+  'Papers and chapters': 'Články a kapitoly',
+  'h-index': 'h-index',
+  'i10-index': 'i10-index',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Každá bodka je jedna citácia: iný článok, ktorý odkazuje na moju prácu.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Každý kruh je článok alebo kapitola v knihe. Čím je väčší, tým je citovanejší.',
+  'I am the first author of these eight.': 'Pri týchto ôsmich som prvý autor.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Šesť článkov má každý aspoň šesť citácií. To dáva h-index 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Päť článkov má každý aspoň desať citácií. To dáva i10-index 5.',
+  'By topic': 'Podľa témy',
+  'By year': 'Podľa roka',
+  'Medical imaging': 'Medicínske zobrazovanie',
+  'Internet of Things': 'Internet vecí',
+  'Materials and electronics': 'Materiály a elektronika',
+  'Book chapter': 'Kapitola v knihe',
+  Preprint: 'Preprint',
+  'Show all 17': 'Zobraziť všetkých 17',
+  'Show fewer': 'Zobraziť menej',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Každá bodka je jedna citácia. Harshitov h-index je 6: šesť článkov má každý aspoň šesť citácií. Jeho i10-index je 5.',
+  'Done. The page speaks your language now.': 'Hotovo. Stránka teraz hovorí vaším jazykom.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit študuje na KTH od augusta 2025. Predtým študoval v rokoch 2021 až 2025 na VIT v Indii.',
 };
 
 export const drawnWords = {

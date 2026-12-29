@@ -85,14 +85,14 @@ export const TOUR = {
     short: 'Harshit has 16 papers and book chapters, and is first author on eight.',
     more: {
       text: 'Two examples: LungMate, about lung cancer, and a study of quasicrystals in Optical Materials. The full list is on Google Scholar.',
-      words: '#research .two-columns',
+      words: '#papers',
     },
   },
   patents: {
     at: '#patents .registered',
     path: ['#patents .registered h4', '#camera-view', '#patents .design-number'],
     short:
-      'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.',
+      'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.',
   },
   contact: {
     at: '#contact-form',

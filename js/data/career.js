@@ -8,10 +8,9 @@ export const CAREER = [
     isNow: true,
     picture: 'eye',
     what: 'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.',
-    how: 'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.',
-    outcome:
-      'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.',
-    big: ['5,000+', 'simulated sequences'],
+    how: 'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.',
+    outcome: 'The work is still in progress, so there are no results to show yet.',
+    big: ['In progress', ''],
     tools: ['Python', 'PyTorch', 'State-space models', 'Flow matching'],
   },
   {
@@ -61,8 +60,8 @@ export const CAREER = [
     what: 'Doctors study cell nuclei in tissue to judge a tumour. Which model outlines them best?',
     how: 'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.',
     outcome:
-      'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.',
-    big: ['0.82', 'recall: the share of nuclei that U-Net found'],
+      'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.',
+    big: ['0.82', 'recall: how much of the nuclei U-Net found'],
     tools: ['Python', 'U-Net', 'YOLOv8', 'Grad-CAM', 'SHAP'],
   },
   {

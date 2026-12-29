@@ -1,20 +1,151 @@
-/* Research: a quiet index of papers. The patents below it have their own file, patents.css */
+/* Research: the citations as dots, and a quiet index of papers. The patents below it have their own file, patents.css */
 #research .section-head .text-link {
   margin-left: auto;
 }
 
-/* papers */
+/* the picture: every dot is one citation */
+.citations {
+  --ink: #ffffff;
+  --muted: #cbd7e6;
+  --soft: #a3b2c5;
+  --line: #3d5070;
+  --link: #ffffff;
+  --button: #ffffff;
+  --button-text: #0e1a2e;
+  margin-bottom: var(--space-l);
+  padding: var(--space-m) clamp(18px, 3vw, 40px);
+  color: var(--ink);
+  background: var(--night);
+  border: 1px solid #22314c;
+  border-radius: 4px;
+}
+.figures {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-inline: -14px;
+}
+.figures button {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding: 12px 14px 14px;
+  font-size: 16px;
+  line-height: 1.25;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  border-radius: 4px;
+}
+.figures strong {
+  font-size: clamp(40px, 4.4vw, 60px);
+  font-variant-numeric: tabular-nums;
+  line-height: 0.8;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.figures button:first-child strong {
+  min-width: 1.75em;
+}
+.figures button:hover {
+  background: #1a2942;
+}
+.figures [aria-pressed='true'] {
+  font-weight: 600;
+  color: var(--ink);
+  box-shadow: inset 0 -3px var(--yellow);
+}
+.figures [aria-pressed='true'] strong {
+  color: var(--yellow);
+}
+.figures-say {
+  display: grid;
+  margin-top: 18px;
+}
+.figures-say p {
+  grid-area: 1 / 1;
+  margin: 0;
+  text-align: start;
+  color: var(--muted);
+  visibility: hidden;
+}
+.figures-say .shown {
+  visibility: visible;
+}
+#citation-dots {
+  height: clamp(320px, 27vw, 360px);
+  margin-block: 8px 12px;
+  touch-action: pan-y;
+}
+.citations-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 28px;
+  margin-bottom: var(--space-s);
+}
+.citations-bar .choice {
+  flex: 0 1 300px;
+}
+.author-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  margin: 0;
+  color: var(--muted);
+}
+.author-key span::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 9px;
+  background: #7fb0ff;
+  border-radius: 50%;
+}
+.author-key .is-first::before {
+  background: var(--yellow);
+}
+#paper-shown {
+  align-content: start;
+  padding: 0;
+  border: 0;
+}
+#paper-shown-text {
+  min-height: 190px;
+}
+@media (min-width: 1000px) {
+  .citations {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(290px, 25vw, 350px);
+    column-gap: clamp(28px, 3vw, 48px);
+  }
+  .figures,
+  .figures-say {
+    grid-column: 1 / -1;
+  }
+  #paper-shown {
+    grid-area: 3 / 2 / span 2 / auto;
+    margin-top: 28px;
+  }
+}
+
+/* papers: a card with a small picture for every one */
 .papers {
-  gap: 0 clamp(28px, 5vw, 80px);
-  align-items: stretch;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-l) clamp(18px, 2vw, 28px);
 }
 .paper {
   display: grid;
-  grid-template-columns: clamp(116px, 9vw, 136px) minmax(0, 1fr);
   align-content: start;
-  gap: 0 24px;
-  padding: 28px 0 32px;
-  border-top: 1px solid var(--line);
+  gap: 14px;
+}
+.paper-picture {
+  aspect-ratio: 16/9;
+  border-radius: 4px;
 }
 .paper p {
   margin: 0;
@@ -23,52 +154,129 @@
   color: var(--muted);
 }
 .paper .source {
-  text-wrap: balance;
+  font-size: 15px;
+  text-wrap: pretty;
 }
-.paper :is(a, div > strong) {
+.paper cite {
+  font-style: normal;
+}
+.paper :is(a, .first) {
   display: block;
   margin-bottom: 8px;
   font-size: 17px;
   font-weight: 700;
-  line-height: 1.4;
+  line-height: 1.38;
   letter-spacing: -0.006em;
-  text-wrap: pretty;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
 .paper .mark {
-  line-height: 1.2;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-height: 36px;
   text-align: start;
 }
+.paper div .mark {
+  color: var(--ink);
+}
 .paper .mark strong {
-  display: block;
-  margin: 2px 0 6px -0.03em;
-  font-size: var(--figure);
-  line-height: 0.8;
+  font-size: 32px;
+  line-height: 1;
   letter-spacing: -0.027em;
 }
-.paper .first {
-  font-size: 17px;
+.paper .role {
+  align-items: center;
   font-weight: 700;
-  line-height: 1.28;
-  letter-spacing: -0.006em;
-  -webkit-hyphens: auto;
-  hyphens: auto;
 }
-@media (max-width: 480px) {
-  .paper {
+#paper-shown-text > .mark {
+  margin-bottom: 10px;
+}
+#papers:not(.whole) > :nth-child(n + 9) {
+  display: none;
+}
+#more-papers {
+  margin-top: var(--space-m);
+}
+.awards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: var(--space-l);
+  padding-top: var(--space-m);
+  border-top: 1px solid var(--line);
+}
+.awards .paper {
+  gap: 0;
+}
+@media (max-width: 1100px) {
+  #papers {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #papers:not(.whole) > :nth-child(9) {
+    display: grid;
+  }
+}
+@media (max-width: 999px) {
+  #paper-shown {
+    grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+    gap: 24px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+  }
+  #paper-shown-text {
+    min-height: 150px;
+  }
+}
+@media (max-width: 760px) {
+  #papers {
     grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
+    gap: 26px;
   }
-  .paper .mark:not(.first) {
+  #papers:not(.whole) > :nth-child(n + 7) {
+    display: none;
+  }
+  #papers .paper {
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 4px 16px;
+  }
+  #papers .paper-picture {
+    grid-row: 1 / span 2;
+    aspect-ratio: 1;
+  }
+  #papers .mark strong {
+    font-size: 26px;
+  }
+}
+@media (max-width: 720px) {
+  .figures {
     display: flex;
-    align-items: baseline;
-    gap: 8px;
+    flex-wrap: wrap;
+    gap: 8px 4px;
+    margin-inline: -8px;
   }
-  .paper .mark strong {
-    margin-block: 6px 0;
+  .figures button {
+    flex: 1 1 26%;
+    min-width: min-content;
+    padding-inline: 8px;
   }
-  .paper .first:has(+ div > strong) {
-    color: var(--soft);
+  .figures button:nth-child(-n + 2) {
+    flex-basis: 40%;
+  }
+  #citation-dots {
+    height: 460px;
+  }
+  .citations-bar .choice {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+}
+@media (max-width: 560px) {
+  #paper-shown {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #paper-shown-text {
+    min-height: 214px;
+  }
+  .awards {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

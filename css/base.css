@@ -78,7 +78,7 @@
   color-scheme: dark;
 }
 
-html {
+html:not(.opening-soon) {
   scroll-behavior: smooth;
 }
 body {
@@ -105,6 +105,18 @@ figure {
 canvas {
   display: block;
   width: 100%;
+}
+canvas.is-loading {
+  background: var(--night) linear-gradient(100deg, transparent 35%, #22385c 50%, transparent 65%) 0 0 / 300% 100%;
+  animation: loading 1.6s linear infinite;
+}
+@keyframes loading {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -20% 0;
+  }
 }
 [hidden] {
   display: none !important;
@@ -402,7 +414,7 @@ input[type='range'] {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  html {
+  html:not(.opening-soon) {
     scroll-behavior: auto;
   }
   * {
@@ -439,4 +451,23 @@ input[type='range'] {
 :is(.step-title, .school) > .logo-sign:is([style], :has(img)) :is(svg, img) {
   width: 82%;
   height: 82%;
+}
+
+/* paper: a printed page or a PDF needs no menu, no moving parts and no dark bands */
+@media print {
+  .skip-link,
+  .guide,
+  .menu,
+  .dots,
+  #backdrop,
+  .hero-earth,
+  .contact-form {
+    display: none !important;
+  }
+  *,
+  *::before {
+    color: #000000 !important;
+    background: none !important;
+    box-shadow: none !important;
+  }
 }

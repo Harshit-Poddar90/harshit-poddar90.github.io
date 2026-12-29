@@ -27,7 +27,7 @@ export const words = {
   'Repairs code': 'Διορθώνει κώδικα',
   'English to SQL': 'Από αγγλικά σε SQL',
   'Car paths': 'Διαδρομές',
-  'Guesses driving': 'Προβλέπει διαδρομές',
+  'Guesses car routes': 'Προβλέπει διαδρομές',
   'Dance or tempo': 'Χορός ή τέμπο',
   'Tests a music model': 'Ελέγχει μοντέλο μουσικής',
   'Finds tumours': 'Βρίσκει όγκους',
@@ -112,7 +112,7 @@ export const words = {
   'Machine learning in Sweden, electronics in India.': 'Μηχανική μάθηση στη Σουηδία, ηλεκτρονική στην Ινδία.',
   'KTH Royal Institute of Technology, Stockholm': 'KTH Royal Institute of Technology, Στοκχόλμη',
   'B.Tech. Electronics and Communication': 'B.Tech. Ηλεκτρονική και Επικοινωνίες',
-  'Vellore Institute of Technology, India': 'Vellore Institute of Technology, Ινδία',
+  'Vellore Institute of Technology (VIT), India': 'Vellore Institute of Technology (VIT), Ινδία',
   'Signal processing, embedded systems and antennas. Ran events for the IEEE Student Chapter.':
     'Επεξεργασία σήματος, ενσωματωμένα συστήματα και κεραίες. Διοργάνωσα εκδηλώσεις για το IEEE Student Chapter.',
   "I help future international students get to know KTH's Machine Learning programme.":
@@ -122,8 +122,8 @@ export const words = {
   'Machine learning': 'Μηχανική μάθηση',
   Engineering: 'Ανάπτυξη',
   Languages: 'Γλώσσες',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 άρθρα και κεφάλαια βιβλίων, πρώτος συγγραφέας στα οκτώ. 188 αναφορές.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 άρθρα και κεφάλαια βιβλίων, πρώτος συγγραφέας στα οκτώ. 190 αναφορές.',
   'Raman Award, twice': 'Raman Award, δύο φορές',
   'For research and innovation at VIT': 'Για έρευνα και καινοτομία στο VIT',
   'Full list on Google Scholar': 'Όλη η λίστα στο Google Scholar',
@@ -143,9 +143,9 @@ export const words = {
   '2% faster': '2% πιο γρήγορα',
   '5% faster': '5% πιο γρήγορα',
   '10% faster': '10% πιο γρήγορα',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Ανιχνεύει πτώση από ύψος και ενεργοποιεί μόνη της την προστασία. Κατοχυρωμένο σχέδιο.',
-  'Own project': 'Προσωπικό έργο',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Είναι σχεδιασμένη να ανιχνεύει πτώση από ύψος και να ενεργοποιεί μόνη της την προστασία. Κατοχυρωμένο σχέδιο.',
+  'Personal project': 'Προσωπικό έργο',
   'Research intern': 'Ερευνητής σε πρακτική',
   'Jun 2026 to now': 'Ιούν. 2026 έως σήμερα',
   'Simulation engineer in a student rocket team': 'Μηχανικός προσομοίωσης σε φοιτητική ομάδα πυραύλων',
@@ -200,10 +200,10 @@ export const words = {
   '24 of 65, 37%': '24 από 65, 37%',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Κάθε γραμμή είναι μία ερώτηση δοκιμής. Με το μοντέλο AI, το σύστημα αρνήθηκε επίσης και τις 5 ερωτήσεις που δεν μπορούν να απαντηθούν από τα δεδομένα. Πρόκειται για μία μόνο εκτέλεση, στις 24 Δεκεμβρίου 2026, οπότε το πραγματικό σκορ είναι πιθανότατα μεταξύ 76% και 93%. Σε αυτή τη δοκιμή, ο ελεγκτής δεν χρειάστηκε να αποκλείσει κανένα ερώτημα.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Η δοκιμή συγκρίνει τα πραγματικά αποτελέσματα με τα αναμενόμενα. Το μοντέλο AI έτρεξε ως agent μέσα σε αυτό το pipeline, στη θέση μιας ζωντανής κλήσης API, και δεν μπορούσε να δει παραδείγματα πολύ κοντινά σε ερώτηση δοκιμής. Οι περισσότερες αστοχίες είχαν τα σωστά στοιχεία σε άλλη μορφή, για παράδειγμα με μια επιπλέον στήλη. Το προεπιλεγμένο μοντέλο, το Gemini, δεν έχει αξιολογηθεί. Οι τρεις πρώτες απαντήσεις εδώ είναι αποθηκευμένες από την έκδοση που βασίζεται σε κανόνες.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Το σκορ είναι το mAP@0.5, ένα καθιερωμένο μέτρο για μοντέλα ανίχνευσης, από ένα απλό μοντέλο YOLOv11s. Οι τομές δοκιμής καλύπτουν τρεις από τους τέσσερις τύπους καρκίνου και ίσως περιλαμβάνουν ασθενείς από τα δεδομένα εκπαίδευσης. Ο υβριδικός σχεδιασμός του άρθρου, που ξαναφτιάχτηκε αργότερα, έχει χαμηλότερο σκορ: 75% σε τομές επικύρωσης.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Η δοκιμή συγκρίνει τα πραγματικά αποτελέσματα με τα αναμενόμενα. Το μοντέλο AI έτρεξε ως agent μέσα σε αυτό το pipeline, στη θέση μιας ζωντανής κλήσης API, και δεν μπορούσε να δει παραδείγματα πολύ κοντινά σε ερώτηση δοκιμής. Οι περισσότερες αστοχίες είχαν τα σωστά στοιχεία σε άλλη μορφή, για παράδειγμα με μια επιπλέον στήλη. Το προεπιλεγμένο μοντέλο, το Gemini, δεν έχει αξιολογηθεί.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Το σκορ είναι το mAP@0.5, ένα καθιερωμένο μέτρο για μοντέλα ανίχνευσης, από ένα απλό μοντέλο YOLOv11s. Οι τομές δοκιμής καλύπτουν τρεις από τους τέσσερις τύπους καρκίνου και ίσως περιλαμβάνουν ασθενείς από τα δεδομένα εκπαίδευσης. Ο υβριδικός σχεδιασμός του άρθρου, που ξαναφτιάχτηκε αργότερα, έχει χαμηλότερο σκορ: 75% σε τομές επικύρωσης. Καλύπτουν δύο από τους τέσσερις τύπους καρκίνου.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Αυτός είναι ο Harshit. Σπουδάζει στο KTH και κάνει έρευνα στο Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -250,7 +250,7 @@ export const words = {
   'Here is the CV.': 'Ορίστε το CV.',
   'Here is LinkedIn.': 'Ορίστε το LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Ορίστε το GitHub, με τον κώδικα των έργων.',
-  'Here is Google Scholar, with all papers.': 'Ορίστε το Google Scholar, με όλα τα άρθρα.',
+  'Here is Google Scholar, with all his papers.': 'Ορίστε το Google Scholar, με όλα τα άρθρα.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Δείτε: γράφει το ερώτημα και ένας ελεγκτής το διαβάζει. Εκτελείται μόνο ένα ασφαλές ερώτημα.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -367,7 +367,7 @@ export const words = {
   'Applied scientist': 'Applied Scientist',
   'In Stockholm or anywhere in Europe.': 'Στη Στοκχόλμη ή οπουδήποτε στην Ευρώπη.',
   Publications: 'Δημοσιεύσεις',
-  '188 citations, first author on eight': '188 αναφορές, πρώτος συγγραφέας στα οκτώ',
+  '190 citations, first author on eight': '190 αναφορές, πρώτος συγγραφέας στα οκτώ',
   Inventions: 'Εφευρέσεις',
   '1 design patent registered, 1 patent filed': '1 κατοχυρωμένο σχέδιο, 1 αίτηση ευρεσιτεχνίας',
   Roles: 'Θέσεις',
@@ -390,12 +390,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Τα μάτια μας κάνουν μικροσκοπικές κινήσεις ακόμη και όταν κοιτάμε ένα σημείο. Οι καλές καταγραφές είναι σπάνιες, οπότε τα δεδομένα δεν αρκούν για την εκπαίδευση μοντέλων.',
   How: 'Πώς',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Προσομοίωσα κινήσεις των ματιών και μετά εκπαίδευσα ένα state-space μοντέλο με flow matching σε PyTorch. Το σύγκρινα με δύο άλλους τύπους παραγωγικών μοντέλων: diffusion και GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Εκπαιδεύω ένα state-space μοντέλο με flow matching σε PyTorch, με πραγματικές καταγραφές παρακολούθησης ματιών. Το σύγκρινα με δύο άλλους τύπους παραγωγικών μοντέλων: diffusion και GAN.',
   Outcome: 'Αποτέλεσμα',
-  'simulated sequences': 'προσομοιωμένες ακολουθίες',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    "Ένα ενιαίο pipeline, από την προσομοίωση έως το εκπαιδευμένο μοντέλο και τη σύγκριση. Η εργασία συνεχίζεται, γι' αυτό δεν υπάρχουν ακόμη δημόσια αποτελέσματα.",
+  'In progress': 'Σε εξέλιξη',
+  'The work is still in progress, so there are no results to show yet.':
+    'Η εργασία είναι ακόμη σε εξέλιξη, γι’ αυτό δεν υπάρχουν ακόμη αποτελέσματα προς παρουσίαση.',
   'What it was about, and how': 'Τι αφορούσε και πώς',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Οι πολιτικές ασφαλείας φτιάχνονταν με το χέρι, βήμα προς βήμα. Με μια μικρή ομάδα, έφτιαξα τα συστήματα AI για δύο προϊόντα κυβερνοασφάλειας: το O-⁠LISTIC και το KIOKU.',
@@ -424,9 +424,9 @@ export const words = {
     'Οι γιατροί μελετούν τους κυτταρικούς πυρήνες στον ιστό για να αξιολογήσουν έναν όγκο. Ποιο μοντέλο τους περιγράφει καλύτερα;',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Σύγκρινα το U-Net με το YOLOv8 σε 37 πλακίδια ιστού από επτά όργανα. Χρησιμοποίησα Grad-CAM και SHAP για να δείξω στους κλινικούς γιατρούς τι κοιτούν τα μοντέλα.',
-  'recall: the share of nuclei that U-Net found': 'recall: το ποσοστό των πυρήνων που βρήκε το U-Net',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'Το U-Net σχεδίασε πιο καθαρά περιγράμματα, με recall 0,82 και IoU 0,63. Το YOLOv8 ήταν περίπου 24% πιο γρήγορο, με παρόμοια ακρίβεια (precision).',
+  'recall: how much of the nuclei U-Net found': 'recall: το ποσοστό των πυρήνων που βρήκε το U-Net',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'Το U-Net σχεδίασε πιο καθαρά περιγράμματα, με recall 0,82 και IoU 0,63 (πόσο καλά επικαλύπτονται τα περιγράμματα). Το YOLOv8 χρειάστηκε περίπου 24% λιγότερο χρόνο, με παρόμοια ακρίβεια (precision).',
   'India’s space agency': 'Διαστημική υπηρεσία της Ινδίας',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Οι δορυφόροι διάσωσης λαμβάνουν σήματα κινδύνου. Τα σήματα αυτά είναι πολύ αδύναμα όταν φτάνουν στο έδαφος.',
@@ -500,13 +500,13 @@ export const words = {
   'Team project at VIT': 'Ομαδικό έργο στο VIT',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Όταν κάποιος τραυματίζεται μόνος του σε έναν επικίνδυνο χώρο, η βοήθεια μπορεί να έρθει πολύ αργά.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Μια φορετή συσκευή που στέλνει μετρήσεις αερίων, θέσης και σφυγμού, και μια συσκευή που αντιλαμβάνεται μια πτώση και αντιδρά.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Μια φορετή συσκευή που στέλνει μετρήσεις αερίων, θέσης και σφυγμού, και ο σχεδιασμός μιας συσκευής που αντιλαμβάνεται μια πτώση και αντιδρά.',
   '1 patent filed': '1 αίτηση ευρεσιτεχνίας',
   'and one design patent registered, with teams at VIT.': 'και ένα κατοχυρωμένο σχέδιο, με ομάδες στο VIT.',
   'Switch between the two devices.': 'Εναλλαγή ανάμεσα στις δύο συσκευές.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Ένα απλό σκίτσο της ιδέας. Τα πραγματικά σχέδια βρίσκονται στην ενότητα Έρευνα.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Ένα απλό σκίτσο της ιδέας. Περισσότερα για τις δύο συσκευές βρίσκονται στην ενότητα Έρευνα.',
   'Next project:': 'Επόμενο έργο:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Διαλέξτε μια δεξιότητα για να δείτε πού τη χρησιμοποίησα. Κάθε μικρό σημάδι είναι ένα μέρος.',
@@ -522,14 +522,12 @@ export const words = {
   Swedish: 'Σουηδικά',
   'Beginner, learning now': 'Αρχάριο επίπεδο, μαθαίνω τώρα',
   citations: 'αναφορές',
-  'Co-author. Scientific Reports, 2024': 'Συνσυγγραφέας. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Συνσυγγραφέας. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Συνσυγγραφέας',
   'First author': 'Πρώτος συγγραφέας',
   'Design patent registered': 'Κατοχυρωμένο σχέδιο',
   'Fall protection device': 'Διάταξη προστασίας από πτώση',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Ένα κουτί κάτω από ένα μπαλκόνι. Οι κάμερές του αντιλαμβάνονται έναν άνθρωπο που πέφτει και εκτοξεύεται ένα γερό δίχτυ. Δούλεψα στο μοντέλο που βλέπει την πτώση.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Ένα κουτί κάτω από κάθε μπαλκόνι. Μια κάμερα αντιλαμβάνεται έναν άνθρωπο που πέφτει και ένα κουτί πιο κάτω εκτοξεύει ένα γερό δίχτυ. Δούλεψα στο μοντέλο που βλέπει την πτώση.',
   'Design number': 'Αριθμός σχεδίου',
   Registered: 'Κατοχυρώθηκε',
   '28 October 2024': '28 Οκτωβρίου 2024',
@@ -556,8 +554,8 @@ export const words = {
     'Ο Harshit αναζητά θέση πλήρους απασχόλησης στη μηχανική μάθηση ή σε agentic συστήματα από το καλοκαίρι του 2027, στη Στοκχόλμη ή οπουδήποτε στην Ευρώπη.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Ο Harshit κάνει την πρακτική του ως ερευνητής στο Karolinska Institutet στη Στοκχόλμη. Έως τον Δεκέμβριο του 2026 ήταν επίσης AI Engineer μερικής απασχόλησης στη Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Ο Harshit ολοκληρώνει το μεταπτυχιακό του τον Ιούνιο του 2027. Είναι ερευνητής σε πρακτική άσκηση στο Karolinska από τον Ιούνιο του 2026, ήταν AI Engineer μερικής απασχόλησης από τον Ιούλιο έως τον Δεκέμβριο του 2026 και πριν από αυτό έκανε τέσσερις σύντομες πρακτικές ασκήσεις.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Ο Harshit ολοκληρώνει το μεταπτυχιακό του τον Ιούνιο του 2027. Είναι ερευνητής σε πρακτική άσκηση στο Karolinska από τον Ιούνιο του 2026, ήταν AI Engineer μερικής απασχόλησης από τον Ιούλιο έως τον Δεκέμβριο του 2026 και πριν από αυτό έκανε τρεις σύντομες πρακτικές ασκήσεις.',
   'What kind of job is he looking for?': 'Τι είδους θέση αναζητά;',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'Στη Massive Dynamic Sweden, ο Harshit και μια μικρή ομάδα έφτιαξαν τα συστήματα AI για δύο πραγματικά προϊόντα κυβερνοασφάλειας. Ρωτήστε τον πόσο προχώρησε το καθένα.',
@@ -569,6 +567,8 @@ export const words = {
     'Κάθε γραμμή πηγαίνει από μια δεξιότητα στο μέρος όπου τη χρησιμοποίησε ο Harshit. Διαλέξτε μία και δείτε.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Η διάταξη προστασίας από πτώση είναι κατοχυρωμένο σχέδιο στο Γραφείο Διπλωμάτων Ευρεσιτεχνίας της Ινδίας. Οι κάμερες αντιλαμβάνονται έναν άνθρωπο που πέφτει και εκτοξεύεται ένα δίχτυ. Ο Harshit δούλεψε στο μοντέλο που βλέπει την πτώση.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Ο Harshit κατοχύρωσε ένα σχέδιο και υπέβαλε αίτηση για ένα δίπλωμα ευρεσιτεχνίας. Η διάταξη προστασίας από πτώση είναι κατοχυρωμένο σχέδιο στο Γραφείο Διπλωμάτων Ευρεσιτεχνίας της Ινδίας. Οι κάμερες αντιλαμβάνονται έναν άνθρωπο που πέφτει και εκτοξεύεται ένα δίχτυ. Ο Harshit δούλεψε στο μοντέλο που βλέπει την πτώση.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Για agents, ο Harshit χρησιμοποιεί LangGraph, tool calling, RAG με υβριδική αναζήτηση, text-to-SQL, guardrails και αξιολόγηση.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -583,8 +583,8 @@ export const words = {
     'Το 2026 ο Harshit έφτιαξε επίσης AI agents στη Massive Dynamic Sweden που συντάσσουν και ελέγχουν πολιτικές ασφαλείας, και κάθε αλλαγή την εγκρίνει άνθρωπος. Στα δικά του έργα, ένας agent διορθώνει κώδικα και ένα άλλο σύστημα απαντά σε ερωτήσεις από μια βάση δεδομένων με ένα εκατομμύριο γραμμές.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Πριν από αυτό, ο Harshit δούλεψε στην απεικόνιση του καρκίνου στο Tata Memorial Hospital, και σε κεραίες και ραντάρ στους ερευνητικούς οργανισμούς διαστήματος και άμυνας της Ινδίας. Εκεί δούλεψε με πλακίδια ιστού και προσομοιώσεις κεραιών.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Ο Harshit έχει 16 άρθρα και κεφάλαια βιβλίων και είναι πρώτος συγγραφέας στα οκτώ. Έχουν λάβει 188 αναφορές.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Ο Harshit έχει 16 άρθρα και κεφάλαια βιβλίων και είναι πρώτος συγγραφέας στα οκτώ. Έχουν λάβει 190 αναφορές.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Ο Harshit είχε επτά θέσεις στην έρευνα, στη βιομηχανία και σε μια φοιτητική ομάδα πυραύλων, σε Σουηδία και Ινδία.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -615,6 +615,33 @@ export const words = {
   '5,000+': '5.000+',
   0.82: '0,82',
   '99.9%': '99,9%',
+  Citations: 'Αναφορές',
+  'Papers and chapters': 'Άρθρα και κεφάλαια',
+  'h-index': 'Δείκτης h',
+  'i10-index': 'Δείκτης i10',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Κάθε κουκκίδα είναι μία αναφορά: ένα άλλο άρθρο που παραπέμπει στη δουλειά μου.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Κάθε κύκλος είναι ένα άρθρο ή ένα κεφάλαιο βιβλίου. Όσο μεγαλύτερος είναι, τόσο περισσότερες αναφορές έχει.',
+  'I am the first author of these eight.': 'Είμαι ο πρώτος συγγραφέας σε αυτά τα οκτώ.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Έξι άρθρα έχουν τουλάχιστον έξι αναφορές το καθένα. Αυτό δίνει δείκτη h 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Πέντε άρθρα έχουν τουλάχιστον δέκα αναφορές το καθένα. Αυτό δίνει δείκτη i10 5.',
+  'By topic': 'Ανά θέμα',
+  'By year': 'Ανά έτος',
+  'Medical imaging': 'Ιατρική απεικόνιση',
+  'Internet of Things': 'Διαδίκτυο των πραγμάτων',
+  'Materials and electronics': 'Υλικά και ηλεκτρονική',
+  'Book chapter': 'Κεφάλαιο βιβλίου',
+  Preprint: 'Προδημοσίευση',
+  'Show all 17': 'Εμφάνιση και των 17',
+  'Show fewer': 'Εμφάνιση λιγότερων',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Κάθε κουκκίδα είναι μία αναφορά. Ο δείκτης h του Harshit είναι 6: έξι άρθρα έχουν τουλάχιστον έξι αναφορές το καθένα. Ο δείκτης i10 του είναι 5.',
+  'Done. The page speaks your language now.': 'Έτοιμο. Η σελίδα μιλά πλέον τη γλώσσα σας.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Ο Harshit σπουδάζει στο KTH από τον Αύγουστο του 2025. Πριν από αυτό σπούδασε στο VIT στην Ινδία, από το 2021 έως το 2025.',
 };
 
 export const drawnWords = {

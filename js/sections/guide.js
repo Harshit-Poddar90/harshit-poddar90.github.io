@@ -27,7 +27,7 @@ export function startGuide(stage) {
   const guide = byId('guide');
   const voice = new Voice();
   const hand = new Hand(stage, { voice, onStatus: (word) => bar.showStatus(word) });
-  if (!hand.cursor) return { appear() {}, changeLanguage() {} };
+  if (!hand.cursor) return { changeLanguage() {} };
   const bar = startBar({
     voice,
     onWish: obey,
@@ -246,13 +246,12 @@ export function startGuide(stage) {
     if (place.startsWith('projects')) place = openProject();
   });
 
+  guide.hidden = false;
+  const home = byId('guide-mark').getBoundingClientRect();
+  hand.cursor.startAt(home.left, home.top);
+  bar.start();
+
   return {
-    appear() {
-      guide.hidden = false;
-      const home = byId('guide-mark').getBoundingClientRect();
-      hand.cursor.startAt(home.left, home.top);
-      bar.start();
-    },
     changeLanguage(list) {
       language = list;
       search = null;

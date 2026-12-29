@@ -2,6 +2,7 @@
 import { ease } from '../core/maths.js';
 
 const OPENING_NIGHT = '#0B1322';
+const WIDE = 1100;
 
 class Opening {
   constructor(canvas, globe) {
@@ -39,9 +40,9 @@ class Opening {
 }
 
 class NoiseToPage extends Opening {
-  static SECONDS = 1.5;
-  static FLOW = [0.15, 1.05];
-  static FADE = [1.05, 1.5];
+  static SECONDS = 0.95;
+  static FLOW = [0, 0.7];
+  static FADE = [0.62, 0.95];
   static EARTH_DOTS = 2600;
   static WORD_DOTS = 2400;
   static COLORS = ['#FFD23F', '#FFFFFF', '#8FB2EE', '#FF6B57'];
@@ -50,10 +51,11 @@ class NoiseToPage extends Opening {
     super(canvas, globe);
     globe.bornAt = -99;
     globe.updateAngles();
+    const share = Math.min(1, this.w / WIDE);
     const land = globe.dots.filter((dot) => globe.project(dot.dir).depth > 0.3);
     const goals = [
-      ...this.some(land, NoiseToPage.EARTH_DOTS).map(({ dir }) => ({ dir, final: '#8FB2EE' })),
-      ...this.some(this.headline(), NoiseToPage.WORD_DOTS).map((at) => ({ at, final: '#FFFFFF' })),
+      ...this.some(land, NoiseToPage.EARTH_DOTS * share).map(({ dir }) => ({ dir, final: '#8FB2EE' })),
+      ...this.some(this.headline(), NoiseToPage.WORD_DOTS * share).map((at) => ({ at, final: '#FFFFFF' })),
     ];
     this.dots = goals.map((goal, i) => ({
       ...goal,
@@ -67,7 +69,10 @@ class NoiseToPage extends Opening {
 
   some(list, count) {
     if (list.length <= count) return list;
-    return Array.from({ length: count }, (_, i) => list[Math.floor(((i + Math.random()) * list.length) / count)]);
+    return Array.from(
+      { length: Math.floor(count) },
+      (_, i) => list[Math.floor(((i + Math.random()) * list.length) / count)],
+    );
   }
 
   headline() {
@@ -159,7 +164,7 @@ export function playOpening(canvas, globe, whenDone) {
   let last = performance.now(),
     frame = 0;
   const tick = (now) => {
-    opening.step(Math.min(now - last, 50) / 1000);
+    opening.step(Math.max(0, now - last) / 1000);
     last = now;
     if (opening.done) return whenDone();
     opening.draw();

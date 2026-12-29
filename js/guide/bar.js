@@ -59,17 +59,19 @@ export function startBar({ voice, onWish, onStop, onHide }) {
 
   let scrolledTo = window.scrollY;
   let comeBack = 0;
+  const isSmall = window.matchMedia('(max-width: 600px) and (max-height: 760px)');
   const makeRoom = () => {
     const isReadingOn = window.scrollY > scrolledTo;
     const isTalking = !byId('guide-bubble').hidden;
     scrolledTo = window.scrollY;
     if (Math.abs(scrolledTo - openedAt) > READS_ON) ideas.hidden = true;
-    form.classList.toggle('reading', scrolledTo > window.innerHeight * 0.6);
+    form.classList.toggle('reading', isSmall.matches || scrolledTo > window.innerHeight * 0.6);
     guide.classList.toggle('away', isReadingOn && !isTalking);
     clearTimeout(comeBack);
     comeBack = setTimeout(() => guide.classList.remove('away'), QUIET_MS);
   };
   window.addEventListener('scroll', makeRoom, { passive: true });
+  form.classList.toggle('reading', isSmall.matches);
 
   const phone = window.visualViewport;
   const stayAboveKeyboard = () => {

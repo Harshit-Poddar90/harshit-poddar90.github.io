@@ -26,10 +26,10 @@ export function startProjectTabs(onOpen = () => {}) {
   tabs.forEach((tab, i) => {
     tab.addEventListener('click', () => open(i));
     tab.addEventListener('keydown', (event) => {
-      const move = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-      if (!move) return;
+      const last = tabs.length - 1;
+      const next = { ArrowRight: i < last ? i + 1 : 0, ArrowLeft: i ? i - 1 : last, Home: 0, End: last }[event.key];
+      if (next === undefined) return;
       event.preventDefault();
-      const next = (i + move + tabs.length) % tabs.length;
       open(next);
       tabs[next].focus();
     });

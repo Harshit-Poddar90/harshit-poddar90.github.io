@@ -27,7 +27,7 @@ export const words = {
   'Repairs code': 'Repară cod',
   'English to SQL': 'Din engleză în SQL',
   'Car paths': 'Trasee auto',
-  'Guesses driving': 'Ghicește traseul',
+  'Guesses car routes': 'Ghicește traseul',
   'Dance or tempo': 'Dans sau tempo',
   'Tests a music model': 'Testează un model muzical',
   'Finds tumours': 'Găsește tumori',
@@ -122,8 +122,8 @@ export const words = {
   'Agents and LLMs': 'Agenți și LLM-uri',
   Engineering: 'Inginerie software',
   Languages: 'Limbi străine',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 articole și capitole de carte, prim autor la opt. Citate de 188 de ori.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 articole și capitole de carte, prim autor la opt. Citate de 190 de ori.',
   'Raman Award, twice': 'Raman Award, de două ori',
   'For research and innovation at VIT': 'Pentru cercetare și inovație la VIT',
   'Full list on Google Scholar': 'Lista completă pe Google Scholar',
@@ -143,9 +143,9 @@ export const words = {
   '2% faster': 'cu 2% mai rapid',
   '5% faster': 'cu 5% mai rapid',
   '10% faster': 'cu 10% mai rapid',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Detectează o cădere de la înălțime și declanșează singur protecția. Design înregistrat.',
-  'Own project': 'Proiect propriu',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Este conceput să detecteze o cădere de la înălțime și să declanșeze singur protecția. Design înregistrat.',
+  'Personal project': 'Proiect propriu',
   'Research intern': 'Stagiar în cercetare',
   'Jun 2026 to now': 'iun. 2026 – prezent',
   'Simulation engineer in a student rocket team': 'Inginer de simulare într-o echipă studențească de rachete',
@@ -199,10 +199,10 @@ export const words = {
   '24 of 65, 37%': '24 din 65, 37%',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'O linie reprezintă o întrebare de test. Cu modelul AI, sistemul a și refuzat toate cele 5 întrebări la care datele nu pot răspunde. Aceasta este o singură rulare, din 24 decembrie 2026, deci scorul real este probabil între 76% și 93%. În acest test, verificatorul nu a trebuit să blocheze nicio interogare.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Testul compară rezultatele reale cu cele așteptate. Modelul AI a rulat ca agent în acest flux, în locul unui apel API direct, și nu a putut vedea exemple prea apropiate de o întrebare de test. Cele mai multe greșeli conțineau datele corecte într-o altă formă, de exemplu cu o coloană în plus. Modelul implicit, Gemini, nu a fost evaluat. Primele trei răspunsuri afișate aici sunt salvate din versiunea bazată pe reguli.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Scorul este mAP@0.5, o măsură standard pentru detectoare, obținut de un model YOLOv11s simplu. Secțiunile de test acoperă trei dintre cele patru tipuri de cancer și pot include pacienți din datele de antrenare. Arhitectura hibridă din articol, reconstruită ulterior, obține un scor mai mic: 75% pe secțiunile de validare.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Testul compară rezultatele reale cu cele așteptate. Modelul AI a rulat ca agent în acest flux, în locul unui apel API direct, și nu a putut vedea exemple prea apropiate de o întrebare de test. Cele mai multe greșeli conțineau datele corecte într-o altă formă, de exemplu cu o coloană în plus. Modelul implicit, Gemini, nu a fost evaluat.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Scorul este mAP@0.5, o măsură standard pentru detectoare, obținut de un model YOLOv11s simplu. Secțiunile de test acoperă trei dintre cele patru tipuri de cancer și pot include pacienți din datele de antrenare. Arhitectura hibridă din articol, reconstruită ulterior, obține un scor mai mic: 75% pe secțiunile de validare. Ele acoperă două dintre cele patru tipuri de cancer.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'El este Harshit. Studiază la KTH și face cercetare la Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -247,7 +247,7 @@ export const words = {
   'Here is the CV.': 'Iată CV-ul.',
   'Here is LinkedIn.': 'Iată LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Iată GitHub, cu codul proiectelor.',
-  'Here is Google Scholar, with all papers.': 'Iată Google Scholar, cu toate articolele.',
+  'Here is Google Scholar, with all his papers.': 'Iată Google Scholar, cu toate articolele.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Priviți: sistemul scrie interogarea, iar un verificator o citește. Se execută doar o interogare sigură.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -323,8 +323,8 @@ export const words = {
   Searching: 'Caută',
   Reading: 'Citește',
   Writing: 'Scrie',
-  'best of': 'cel mai bun din:',
-  passages: 'pasaje',
+  'best of': 'cel mai bun din',
+  passages: 'de pasaje',
   'Jul to Dec 2026': 'iul. – dec. 2026',
   'Harshit builds AI agents, then tries to break them.':
     'Harshit construiește agenți AI, apoi încearcă să-i facă să greșească.',
@@ -363,7 +363,7 @@ export const words = {
   'Agentic systems engineer': 'Inginer sisteme agentice',
   'In Stockholm or anywhere in Europe.': 'În Stockholm sau oriunde în Europa.',
   Publications: 'Publicații',
-  '188 citations, first author on eight': '188 de citări, prim autor la opt',
+  '190 citations, first author on eight': '190 de citări, prim autor la opt',
   Inventions: 'Invenții',
   '1 design patent registered, 1 patent filed': '1 design înregistrat, 1 cerere de brevet',
   Roles: 'Posturi',
@@ -385,12 +385,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Ochii noștri fac mișcări minuscule chiar și când privim un singur punct. Înregistrările bune sunt rare, așa că datele nu ajung pentru antrenarea modelelor.',
   How: 'Cum',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Am simulat mișcări oculare, apoi am antrenat un model state-space cu flow matching în PyTorch. L-am comparat cu alte două tipuri de modele generative: de difuzie și GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Antrenez un model state-space cu flow matching în PyTorch, pe înregistrări reale de urmărire a privirii. L-am comparat cu alte două tipuri de modele generative: de difuzie și GAN.',
   Outcome: 'Rezultat',
-  'simulated sequences': 'de secvențe simulate',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Un singur pipeline, de la simulare la modelul antrenat și la comparație. Lucrarea continuă, deci încă nu există rezultate publice.',
+  'In progress': 'În curs',
+  'The work is still in progress, so there are no results to show yet.':
+    'Lucrarea este încă în curs, deci încă nu există rezultate de arătat.',
   'What it was about, and how': 'Despre ce a fost și cum',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Politicile de securitate erau făcute manual, pas cu pas. Alături de o echipă mică, am construit componenta AI pentru două produse de securitate cibernetică: O-⁠LISTIC și KIOKU.',
@@ -419,9 +419,9 @@ export const words = {
     'Medicii studiază nucleele celulelor din țesut ca să evalueze o tumoră. Care model le conturează cel mai bine?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Am comparat U-Net cu YOLOv8 pe 37 de lame de țesut din șapte organe. Am folosit Grad-CAM și SHAP ca să le arăt clinicienilor la ce se uită modelele.',
-  'recall: the share of nuclei that U-Net found': 'recall: proporția nucleelor găsite de U-Net',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net a trasat contururi mai curate, cu un recall de 0,82 și un IoU de 0,63. YOLOv8 a fost cu aproximativ 24% mai rapid, la o precizie similară.',
+  'recall: how much of the nuclei U-Net found': 'recall: proporția nucleelor găsite de U-Net',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net a trasat contururi mai curate, cu un recall de 0,82 și un IoU de 0,63 (cât de bine se suprapun contururile). YOLOv8 a avut nevoie de cu aproximativ 24% mai puțin timp, la o precizie similară.',
   'India’s space agency': 'Agenția spațială a Indiei',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Sateliții de salvare captează apeluri de urgență. Semnalele lor sunt foarte slabe când ajung la sol.',
@@ -495,13 +495,13 @@ export const words = {
   'Team project at VIT': 'Proiect de echipă la VIT',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Când cineva se rănește singur pe un șantier periculos, ajutorul poate veni prea târziu.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Un dispozitiv purtabil care transmite date despre gaze, locație și puls și un aparat care sesizează o cădere și reacționează.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Un dispozitiv purtabil care transmite date despre gaze, locație și puls și proiectul unui aparat care sesizează o cădere și reacționează.',
   '1 patent filed': '1 cerere de brevet depusă',
   'and one design patent registered, with teams at VIT.': 'și un design înregistrat, în echipă la VIT.',
   'Switch between the two devices.': 'Comutați între cele două dispozitive.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Un desen simplu al ideii. Designurile reale se găsesc la secțiunea Cercetare.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Un desen simplu al ideii. Mai multe despre ambele dispozitive se găsesc la secțiunea Cercetare.',
   'Next project:': 'Următorul proiect:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Alegeți o competență ca să vedeți unde am folosit-o. Fiecare semn mic reprezintă un loc.',
@@ -518,14 +518,12 @@ export const words = {
   Swedish: 'Suedeză',
   'Beginner, learning now': 'Începător, în curs de învățare',
   citations: 'de citări',
-  'Co-author. Scientific Reports, 2024': 'Coautor. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Coautor. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Coautor',
   'First author': 'Prim autor',
   'Design patent registered': 'Design înregistrat',
   'Fall protection device': 'Dispozitiv de protecție la cădere',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'O cutie sub un balcon. Camerele ei observă o persoană în cădere și o plasă rezistentă este lansată. Am lucrat la modelul care vede căderea.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'O cutie sub fiecare balcon. O cameră observă o persoană în cădere, iar o cutie aflată mai jos lansează o plasă rezistentă. Am lucrat la modelul care vede căderea.',
   'Design number': 'Numărul designului',
   Registered: 'Înregistrat',
   '28 October 2024': '28 octombrie 2024',
@@ -552,8 +550,8 @@ export const words = {
     'Harshit caută un post cu normă întreagă în machine learning sau sisteme agentice din vara lui 2027, în Stockholm sau oriunde în Europa.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit este stagiar în cercetare la Karolinska Institutet, în Stockholm. Până în decembrie 2026 a fost și inginer AI cu timp parțial la Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit își termină masteratul în iunie 2027. Este stagiar în cercetare la Karolinska din iunie 2026, a fost inginer AI cu timp parțial din iulie până în decembrie 2026, iar înainte a făcut patru stagii scurte.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit își termină masteratul în iunie 2027. Este stagiar în cercetare la Karolinska din iunie 2026, a fost inginer AI cu timp parțial din iulie până în decembrie 2026, iar înainte a făcut trei stagii scurte.',
   'What kind of job is he looking for?': 'Ce fel de post caută?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'La Massive Dynamic Sweden, Harshit și o echipă mică au construit componenta AI pentru două produse reale de securitate cibernetică. Întrebați-l cât de departe a ajuns fiecare.',
@@ -565,6 +563,8 @@ export const words = {
     'Fiecare linie duce de la o competență la locul unde Harshit a folosit-o. Alegeți una și vedeți.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Dispozitivul de protecție la cădere este un design înregistrat la Oficiul de Brevete din India. Camerele observă o persoană în cădere și o plasă este lansată. Harshit a lucrat la modelul care vede căderea.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit a înregistrat un design și a depus o cerere de brevet. Dispozitivul de protecție la cădere este un design înregistrat la Oficiul de Brevete din India. Camerele observă o persoană în cădere și o plasă este lansată. Harshit a lucrat la modelul care vede căderea.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Pentru agenți, Harshit folosește LangGraph, tool calling, RAG cu căutare hibridă, text-to-SQL, guardrails și evaluare.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -579,8 +579,8 @@ export const words = {
     'În 2026 Harshit a construit și agenți AI la Massive Dynamic Sweden, care redactează și revizuiesc politici de securitate, iar fiecare modificare este aprobată de un om. În proiectele lui, un agent repară cod, iar un alt sistem răspunde la întrebări dintr-o bază de date cu un milion de rânduri.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Înainte, Harshit a lucrat în imagistica oncologică la Tata Memorial Hospital și la antene și radare în agențiile de cercetare spațială și de apărare ale Indiei. Acolo a lucrat cu lame de țesut și simulări de antene.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshit are 16 articole și capitole de carte și este prim autor la opt dintre ele. Acestea au fost citate de 188 de ori.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshit are 16 articole și capitole de carte și este prim autor la opt dintre ele. Acestea au fost citate de 190 de ori.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshit a avut șapte posturi în cercetare, în industrie și într-o echipă studențească de rachete, în Suedia și India.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -611,6 +611,33 @@ export const words = {
   '5,000+': '5.000+',
   0.82: '0,82',
   '99.9%': '99,9 %',
+  Citations: 'Citări',
+  'Papers and chapters': 'Articole și capitole',
+  'h-index': 'Indicele h',
+  'i10-index': 'Indicele i10',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Fiecare punct este o citare: un alt articol care face trimitere la munca mea.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Fiecare cerc este un articol sau un capitol de carte. Cu cât este mai mare, cu atât este mai citat.',
+  'I am the first author of these eight.': 'Sunt primul autor la aceste opt.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Șase articole au cel puțin șase citări fiecare. Rezultă un indice h de 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Cinci articole au cel puțin zece citări fiecare. Rezultă un indice i10 de 5.',
+  'By topic': 'După temă',
+  'By year': 'După an',
+  'Medical imaging': 'Imagistică medicală',
+  'Internet of Things': 'Internetul lucrurilor',
+  'Materials and electronics': 'Materiale și electronică',
+  'Book chapter': 'Capitol de carte',
+  Preprint: 'Preprint',
+  'Show all 17': 'Arată toate cele 17',
+  'Show fewer': 'Arată mai puține',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Fiecare punct este o citare. Indicele h al lui Harshit este 6: șase articole au cel puțin șase citări fiecare. Indicele său i10 este 5.',
+  'Done. The page speaks your language now.': 'Gata. Pagina vorbește acum limba dumneavoastră.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit studiază la KTH din august 2025. Înainte a studiat la VIT, în India, din 2021 până în 2025.',
 };
 
 export const drawnWords = {

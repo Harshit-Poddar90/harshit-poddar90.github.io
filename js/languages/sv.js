@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Lagar kod',
   'English to SQL': 'Engelska till SQL',
   'Car paths': 'Bilars vägval',
-  'Guesses driving': 'Gissar körning',
+  'Guesses car routes': 'Gissar körning',
   'Dance or tempo': 'Dans eller tempo',
   'Tests a music model': 'Testar en musikmodell',
   'Finds tumours': 'Hittar tumörer',
@@ -115,7 +115,7 @@ export const words = {
   'M.Sc. Machine Learning': 'Master i maskininlärning',
   'KTH Royal Institute of Technology, Stockholm': 'KTH, Stockholm',
   'B.Tech. Electronics and Communication': 'B.Tech. i elektronik och kommunikation',
-  'Vellore Institute of Technology, India': 'Vellore Institute of Technology, Indien',
+  'Vellore Institute of Technology (VIT), India': 'Vellore Institute of Technology (VIT), Indien',
   'Signal processing, embedded systems and antennas. Ran events for the IEEE Student Chapter.':
     'Signalbehandling, inbyggda system och antenner. Ordnade evenemang för IEEE:s studentförening.',
   'International Student Ambassador': 'International Student Ambassador',
@@ -126,8 +126,8 @@ export const words = {
   'Machine learning': 'Maskininlärning',
   Engineering: 'Utveckling',
   Languages: 'Språk',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 artiklar och bokkapitel, förstaförfattare till åtta. Citerade 188 gånger.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 artiklar och bokkapitel, förstaförfattare till åtta. Citerade 190 gånger.',
   'Raman Award, twice': 'Raman Award, två gånger',
   'For research and innovation at VIT': 'För forskning och innovation vid VIT',
   'Full list on Google Scholar': 'Hela listan på Google Scholar',
@@ -148,9 +148,9 @@ export const words = {
   '2% faster': '2 % snabbare',
   '5% faster': '5 % snabbare',
   '10% faster': '10 % snabbare',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Den upptäcker ett fall från höjd och utlöser skyddet på egen hand. Registrerad design.',
-  'Own project': 'Eget projekt',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Den är tänkt att upptäcka ett fall från höjd och utlösa skyddet på egen hand. Registrerad design.',
+  'Personal project': 'Eget projekt',
   'Research intern': 'Forskningspraktikant',
   'Jun 2026 to now': 'juni 2026 till nu',
   'Simulation engineer in a student rocket team': 'Simuleringsingenjör i ett studentlag för raketer',
@@ -203,10 +203,10 @@ export const words = {
   '24 of 65, 37%': '24 av 65, 37 %',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Ett streck är en testfråga. Med AI-modellen sa den också nej till alla 5 frågor som datan inte kan besvara. Det här är en enda körning, från den 24 december 2026, så det sanna värdet ligger troligen mellan 76 % och 93 %. I testet behövde kontrollen inte stoppa någon fråga.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'Testet jämför verkliga resultat med de förväntade. AI-modellen kördes som en agent i den här pipelinen, i stället för via ett direkt API-anrop, och fick inte se exempel som låg för nära en testfråga. De flesta missarna hade rätt fakta i en annan form, till exempel en extra kolumn. Standardmodellen Gemini har inte utvärderats. De tre första svaren här är sparade från den regelbaserade versionen.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'Poängen är mAP@0.5, ett standardmått för detektorer, från en vanlig YOLOv11s-modell. Testbilderna täcker tre av de fyra cancertyperna och kan innehålla patienter från träningsdatan. Artikelns hybridmodell, som byggdes om senare, får lägre poäng: 75 % på valideringsbilder.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'Testet jämför verkliga resultat med de förväntade. AI-modellen kördes som en agent i den här pipelinen, i stället för via ett direkt API-anrop, och fick inte se exempel som låg för nära en testfråga. De flesta missarna hade rätt fakta i en annan form, till exempel en extra kolumn. Standardmodellen Gemini har inte utvärderats.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'Poängen är mAP@0.5, ett standardmått för detektorer, från en vanlig YOLOv11s-modell. Testbilderna täcker tre av de fyra cancertyperna och kan innehålla patienter från träningsdatan. Artikelns hybridmodell, som byggdes om senare, får lägre poäng: 75 % på valideringsbilder. De täcker två av de fyra cancertyperna.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Det här är Harshit. Han studerar på KTH och forskar på Karolinska Institutet.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -250,7 +250,7 @@ export const words = {
   'Here is the CV.': 'Här är CV:t.',
   'Here is LinkedIn.': 'Här är LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Här är GitHub, med koden till projekten.',
-  'Here is Google Scholar, with all papers.': 'Här är Google Scholar, med alla artiklar.',
+  'Here is Google Scholar, with all his papers.': 'Här är Google Scholar, med alla artiklar.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Titta: den skriver frågan och en granskare läser den. Bara en säker fråga körs.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -363,7 +363,7 @@ export const words = {
   'Agentic systems engineer': 'Ingenjör för agentiska system',
   'In Stockholm or anywhere in Europe.': 'I Stockholm eller var som helst i Europa.',
   Publications: 'Publikationer',
-  '188 citations, first author on eight': '188 citeringar, förstaförfattare till åtta',
+  '190 citations, first author on eight': '190 citeringar, förstaförfattare till åtta',
   Inventions: 'Uppfinningar',
   '1 design patent registered, 1 patent filed': '1 design registrerad, 1 patentansökan inlämnad',
   Roles: 'Roller',
@@ -385,12 +385,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'Våra ögon gör små rörelser även när vi tittar på en enda punkt. Bra inspelningar är sällsynta, så det finns för lite data för att träna modeller.',
   How: 'Hur',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Simulerade ögonrörelser och tränade sedan en tillståndsmodell med flow matching i PyTorch. Jämförde den med två andra typer av generativa modeller: diffusion och GAN.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'Tränar en tillståndsmodell med flow matching i PyTorch, på riktiga inspelningar från ögonspårning. Jämförde den med två andra typer av generativa modeller: diffusion och GAN.',
   Outcome: 'Resultat',
-  'simulated sequences': 'simulerade sekvenser',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'En enda pipeline, från simuleringen till den tränade modellen och jämförelsen. Arbetet fortsätter, så det finns inga offentliga resultat än.',
+  'In progress': 'Pågår',
+  'The work is still in progress, so there are no results to show yet.':
+    'Arbetet pågår fortfarande, så det finns inga resultat att visa än.',
   'What it was about, and how': 'Vad det handlade om, och hur',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'Säkerhetspolicyer togs fram för hand, steg för steg. Byggde med ett litet team AI:n i två cybersäkerhetsprodukter: O-⁠LISTIC och KIOKU.',
@@ -419,9 +419,9 @@ export const words = {
     'Läkare studerar cellkärnor i vävnad för att bedöma en tumör. Vilken modell ritar bäst ut deras konturer?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'Jämförde U-Net med YOLOv8 på 37 vävnadssnitt från sju organ. Använde Grad-CAM och SHAP för att visa läkare vad modellerna tittar på.',
-  'recall: the share of nuclei that U-Net found': 'recall: andelen cellkärnor som U-Net hittade',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'U-Net ritade renare konturer, med 0,82 i recall och 0,63 i IoU. YOLOv8 var ungefär 24 % snabbare vid liknande precision.',
+  'recall: how much of the nuclei U-Net found': 'recall: andelen cellkärnor som U-Net hittade',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'U-Net ritade renare konturer, med 0,82 i recall och 0,63 i IoU (hur väl konturerna överlappar). YOLOv8 behövde ungefär 24 % mindre tid vid liknande precision.',
   'India’s space agency': 'Indiens rymdstyrelse',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'Räddningssatelliter fångar upp nödsignaler. Signalerna är mycket svaga när de når marken.',
@@ -465,7 +465,7 @@ export const words = {
   'What we built': 'Det vi byggde',
   'A test that plays the same music a little faster or slower, at the same pitch.':
     'Ett test som spelar samma musik lite snabbare eller långsammare, i samma tonhöjd.',
-  '82% to 18%': '82 % till 18 %',
+  '82% to 18%': 'Från 82 % till 18 %',
   'is how far the score falls when the music plays 10% faster.':
     'så mycket faller poängen när musiken går 10 % snabbare.',
   'Drag the tempo and watch the red number.': 'Dra i tempot och följ den röda siffran.',
@@ -494,13 +494,13 @@ export const words = {
   'Team project at VIT': 'Grupprojekt på VIT',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'När någon skadar sig ensam på en farlig arbetsplats kan hjälpen komma för sent.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'En bärbar sensor som skickar värden för gas, position och puls, och en enhet som upptäcker ett fall och reagerar.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'En bärbar sensor som skickar värden för gas, position och puls, och en design för en enhet som upptäcker ett fall och reagerar.',
   '1 patent filed': '1 patentansökan inlämnad',
   'and one design patent registered, with teams at VIT.': 'och en design registrerad, i grupp på VIT.',
   'Switch between the two devices.': 'Växla mellan de två enheterna.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'En enkel teckning av idén. De riktiga konstruktionerna finns under Forskning.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'En enkel teckning av idén. Mer om båda enheterna finns under Forskning.',
   'Next project:': 'Nästa projekt:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Välj en färdighet för att se var jag har använt den. Varje litet märke är en plats.',
@@ -518,14 +518,12 @@ export const words = {
   Swedish: 'Svenska',
   'Beginner, learning now': 'Nybörjare, lär mig nu',
   citations: 'citeringar',
-  'Co-author. Scientific Reports, 2024': 'Medförfattare. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Medförfattare. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Medförfattare',
   'First author': 'Förstaförfattare',
   'Design patent registered': 'Registrerad design',
   'Fall protection device': 'Fallskyddsanordning',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'En låda under en balkong. Dess kameror upptäcker en person som faller, och ett starkt nät skjuts ut. Jag arbetade med modellen som ser fallet.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'En låda under varje balkong. En kamera upptäcker en person som faller, och en låda längre ner skjuter ut ett starkt nät. Jag arbetade med modellen som ser fallet.',
   'Design number': 'Designnummer',
   Registered: 'Registrerad',
   '28 October 2024': '28 oktober 2024',
@@ -552,8 +550,8 @@ export const words = {
     'Harshit söker ett heltidsjobb inom maskininlärning eller agentiska system från sommaren 2027, i Stockholm eller någon annanstans i Europa.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit är forskningspraktikant på Karolinska Institutet i Stockholm. Till december 2026 var han också AI-ingenjör på deltid på Massive Dynamic Sweden.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit blir klar med sin master i juni 2027. Han har varit forskningspraktikant på Karolinska sedan juni 2026, var AI-ingenjör på deltid från juli till december 2026 och gjorde fyra korta praktikperioder innan dess.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit blir klar med sin master i juni 2027. Han har varit forskningspraktikant på Karolinska sedan juni 2026, var AI-ingenjör på deltid från juli till december 2026 och gjorde tre korta praktikperioder innan dess.',
   'What kind of job is he looking for?': 'Vilken typ av jobb söker han?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'På Massive Dynamic Sweden byggde Harshit och ett litet team AI:n i två riktiga cybersäkerhetsprodukter. Fråga honom hur långt var och en kom.',
@@ -565,6 +563,8 @@ export const words = {
     'Varje linje går från en färdighet till platsen där Harshit har använt den. Välj en och se.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'Fallskyddsanordningen är en registrerad design hos Indiens patentverk. Kameror upptäcker en person som faller, och ett nät skjuts ut. Harshit arbetade med modellen som ser fallet.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit har registrerat en design och ansökt om ett patent. Fallskyddsanordningen är en registrerad design hos Indiens patentverk. Kameror upptäcker en person som faller, och ett nät skjuts ut. Harshit arbetade med modellen som ser fallet.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'För agenter använder Harshit LangGraph, verktygsanrop, RAG med hybridsökning, text-till-SQL, skyddsregler och utvärdering.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -579,8 +579,8 @@ export const words = {
     'Under 2026 byggde Harshit också AI-agenter på Massive Dynamic Sweden som skriver utkast till och granskar säkerhetspolicyer, och en människa godkänner varje ändring. I hans egna projekt lagar en agent kod, och ett annat system svarar på frågor utifrån en databas med en miljon rader.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Innan dess arbetade Harshit med bildanalys av cancer på Tata Memorial Hospital och med antenner och radar vid Indiens myndigheter för rymd- och försvarsforskning. Där arbetade han med vävnadssnitt och antennsimuleringar.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshit har 16 artiklar och bokkapitel och är förstaförfattare till åtta. De har citerats 188 gånger.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshit har 16 artiklar och bokkapitel och är förstaförfattare till åtta. De har citerats 190 gånger.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshit har haft sju roller inom forskning, näringsliv och ett raketlag för studenter, i Sverige och Indien.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -610,6 +610,33 @@ export const words = {
   '5,000+': '5 000+',
   0.82: '0,82',
   '99.9%': '99,9 %',
+  Citations: 'Citeringar',
+  'Papers and chapters': 'Artiklar och kapitel',
+  'h-index': 'h-index',
+  'i10-index': 'i10-index',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Varje prick är en citering: en annan artikel som hänvisar till mitt arbete.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Varje cirkel är en artikel eller ett bokkapitel. Ju större den är, desto oftare citeras den.',
+  'I am the first author of these eight.': 'Jag är förstaförfattare till dessa åtta.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Sex artiklar har minst sex citeringar var. Det ger ett h-index på 6.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Fem artiklar har minst tio citeringar var. Det ger ett i10-index på 5.',
+  'By topic': 'Efter ämne',
+  'By year': 'Efter år',
+  'Medical imaging': 'Medicinsk bildanalys',
+  'Internet of Things': 'Sakernas internet',
+  'Materials and electronics': 'Material och elektronik',
+  'Book chapter': 'Bokkapitel',
+  Preprint: 'Preprint',
+  'Show all 17': 'Visa alla 17',
+  'Show fewer': 'Visa färre',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Varje prick är en citering. Harshits h-index är 6: sex artiklar har minst sex citeringar var. Hans i10-index är 5.',
+  'Done. The page speaks your language now.': 'Klart. Nu talar sidan ditt språk.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit har studerat vid KTH sedan augusti 2025. Dessförinnan studerade han vid VIT i Indien, från 2021 till 2025.',
 };
 
 export const drawnWords = {

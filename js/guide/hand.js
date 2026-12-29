@@ -88,7 +88,9 @@ export class Hand {
     this.light.follow();
     this.placeNote();
     const isIdle = !this.thing && this.bubble.hidden && !this.status;
-    this.isHome = isIdle && (this.isHome || this.cursor.isThere());
+    const isHome = isIdle && (this.isHome || this.cursor.isThere());
+    if (isHome !== this.isHome) setTimeout(() => this.stage.setRunning(byId('guide-canvas'), !this.isHome));
+    this.isHome = isHome;
     byId('guide').classList.toggle('resting', this.isHome);
     this.stage.drawIfPaused(this.cursor);
   }
@@ -137,6 +139,7 @@ export class Hand {
     if (panel?.hidden) byId(panel.getAttribute('aria-labelledby')).click();
     const details = element.closest('details');
     if (details) details.open = true;
+    if (element.closest('#papers:not(.whole)')) byId('more-papers').click();
     element.closest('.step.folded')?.fold(false);
     this.bubble.hidden = true;
     this.light.hide();

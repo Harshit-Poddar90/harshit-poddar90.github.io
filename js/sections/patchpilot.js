@@ -131,9 +131,11 @@ export function startPatchPilot(stage) {
     typeText(step.text);
     byId('loop-note').textContent = step.note ?? '';
     byId('loop-note').hidden = !step.note;
+    const pressed = document.activeElement;
     byId('approve-fix').hidden = !step.asks;
     byId('reject-fix').hidden = !step.asks;
     byId('run-again').hidden = !step.isEnd;
+    if (pressed?.hidden) byId('loop-title').focus({ preventScroll: true });
     if (step === REJECTED) return;
     byId('ai-calls').textContent = knowsBothFixes ? 2 : step.calls;
     byId('fixes-saved').textContent = knowsBothFixes ? 2 : step.saved;

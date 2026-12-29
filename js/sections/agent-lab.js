@@ -40,8 +40,8 @@ export function startAgentLab(stage) {
   );
 
   return {
-    setWords(words) {
-      lab?.setLabels(words ?? AgentLab.LABELS);
+    changeLanguage(list) {
+      lab?.setLabels(list?.drawnWords ?? AgentLab.LABELS);
       stage.drawIfPaused(lab);
     },
   };

@@ -65,6 +65,7 @@ export function readPassages() {
   });
   all('#languages').forEach((box) => add(headingOf('skills'), linesOf(box), box));
   all('#research .section-head p').forEach((p) => add(headingOf('research'), p.textContent, p));
+  add(headingOf('research'), linesOf(byId('figures-say')), byId('citations'));
   all('#research .papers > div').forEach((paper) => add(headingOf('research'), linesOf(paper), paper));
   all('#patents .patent').forEach((patent) => add(patent.querySelector('h4').textContent, linesOf(patent), patent));
   return passages;

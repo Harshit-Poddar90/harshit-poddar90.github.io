@@ -34,6 +34,10 @@ export class CameraView {
   draw() {
     const { canvas, pen, rescue } = this;
     if (!canvas.width || !canvas.height) return;
+    if (rescue.isLoading) {
+      pen.clearRect(0, 0, canvas.width, canvas.height);
+      return;
+    }
     const now = performance.now();
     if (rescue.playing && now - this.drawnAt < 900 / PICTURES_PER_SECOND) return;
     this.drawnAt = now;

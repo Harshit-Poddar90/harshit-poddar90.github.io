@@ -1,8 +1,13 @@
 // Small helpers used all over the page
 
+const NEAR = '900px';
+const WINDOW = window.top === window ? null : document;
+
 export const byId = (id) => document.getElementById(id);
 
 export const calm = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+export const nextTurn = () => new Promise((done) => setTimeout(done));
 
 export function savedChoice(name) {
   try {
@@ -30,6 +35,28 @@ export function whenSeen(element, callback) {
     { threshold: 0.2 },
   );
   watcher.observe(element);
+}
+
+export function whenNear(element, callback) {
+  const watcher = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some(({ isIntersecting }) => isIntersecting)) return;
+      watcher.disconnect();
+      callback();
+    },
+    { root: WINDOW, rootMargin: NEAR },
+  );
+  watcher.observe(element);
+}
+
+export async function showPhoto(image, src, draw) {
+  image.src = src;
+  try {
+    await image.decode();
+    draw();
+  } catch {
+    console.info(`The photo ${src} could not be loaded`);
+  }
 }
 
 export function bringIntoView(element) {

@@ -1,4 +1,6 @@
 // Helmet signals: a photo of a worker, and what the helmet and the wearable would send
+import { showPhoto, whenNear } from '../core/helpers.js';
+
 const NIGHT = '#0e1a2e';
 const YELLOW = '#ffd23f';
 const TURN = Math.PI * 2;
@@ -18,11 +20,7 @@ export class HelmetSignals {
     this.pen = canvas.getContext('2d');
     this.clock = 2.2;
     this.photo = new Image();
-    this.photo.src = 'images/patents/site.webp';
-    this.photo.decode().then(
-      () => this.draw(),
-      () => {},
-    );
+    whenNear(canvas, () => showPhoto(this.photo, 'images/patents/site.webp', () => this.draw()));
     this.resize();
   }
 

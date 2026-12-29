@@ -28,7 +28,7 @@ export const words = {
   'Repairs code': 'Kódot javít',
   'English to SQL': 'Angolból SQL',
   'Car paths': 'Autók útja',
-  'Guesses driving': 'Útvonalat jósol',
+  'Guesses car routes': 'Útvonalat jósol',
   'Dance or tempo': 'Tánc vagy tempó',
   'Tests a music model': 'Zenei modellt tesztel',
   'Finds tumours': 'Daganatot keres',
@@ -125,8 +125,8 @@ export const words = {
   'Machine learning': 'Gépi tanulás',
   Engineering: 'Fejlesztés',
   Languages: 'Nyelvek',
-  '16 papers and book chapters, first author on eight. Cited 188 times.':
-    '16 cikk és könyvfejezet, ebből nyolcban első szerző. 188 hivatkozás.',
+  '16 papers and book chapters, first author on eight. Cited 190 times.':
+    '16 cikk és könyvfejezet, ebből nyolcban első szerző. 190 hivatkozás.',
   'Raman Award, twice': 'Raman Award, kétszer',
   'For research and innovation at VIT': 'Kutatásért és innovációért a VIT-en',
   'Full list on Google Scholar': 'Teljes lista a Google Scholaron',
@@ -146,9 +146,9 @@ export const words = {
   '2% faster': '2%-kal gyorsabb',
   '5% faster': '5%-kal gyorsabb',
   '10% faster': '10%-kal gyorsabb',
-  'It detects a fall from height and triggers protection on its own. Registered design patent.':
-    'Észleli a magasból való zuhanást, és magától bekapcsolja a védelmet. Lajstromozott formatervezési minta.',
-  'Own project': 'Saját projekt',
+  'It is designed to detect a fall from height and trigger protection on its own. Registered design patent.':
+    'Arra tervezték, hogy észlelje a magasból való zuhanást, és magától bekapcsolja a védelmet. Lajstromozott formatervezési minta.',
+  'Personal project': 'Saját projekt',
   'Research intern': 'Kutatógyakornok',
   'Jun 2026 to now': '2026. júniustól máig',
   'Simulation engineer in a student rocket team': 'Szimulációs mérnök egy hallgatói rakétacsapatban',
@@ -201,10 +201,10 @@ export const words = {
   '24 of 65, 37%': '65-ből 24, 37%',
   'One line is one test question. With the AI model, it also refused all 5 questions that the data cannot answer. This is one run, from 24 December 2026, so the true score is probably between 76% and 93%. In this test, the checker did not need to block any query.':
     'Egy vonal egy tesztkérdés. Az AI-modellel a rendszer mind az 5 olyan kérdést is elutasította, amelyre az adatokból nem lehet válaszolni. Ez egyetlen futás 2026. december 24-én, ezért a valódi eredmény valószínűleg 76% és 93% között van. Ebben a tesztben az ellenőrnek egyetlen lekérdezést sem kellett letiltania.',
-  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored. The first three answers shown here are saved from the rule-based version.':
-    'A teszt a valódi eredményeket a várt eredményekkel veti össze. Az AI-modell ügynökként futott ebben a folyamatban, élő API-hívás helyett, és nem láthatott a tesztkérdésekhez túl hasonló példákat. A legtöbb hibás válasz a helyes tényeket tartalmazta más formában, például egy plusz oszloppal. Az alapértelmezett modellt, a Geminit még nem pontoztuk. Az itt látható első három válasz a szabályalapú változatból lett elmentve.',
-  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices.":
-    'A pontszám mAP@0.5, a detektorok szokásos mérőszáma, egy sima YOLOv11s modellel. A tesztszeletek a négy ráktípusból hármat fednek le, és lehetnek köztük a tanítóadatokban szereplő betegek. A cikk hibrid felépítése, később újra megépítve, gyengébben teljesít: 75% a validációs szeleteken.',
+  'The test compares real results with the expected ones. The AI model ran as an agent inside this pipeline, in place of a live API call, and could not see examples too close to a test question. Most misses had the right facts in another shape, such as an extra column. The default model, Gemini, has not been scored.':
+    'A teszt a valódi eredményeket a várt eredményekkel veti össze. Az AI-modell ügynökként futott ebben a folyamatban, élő API-hívás helyett, és nem láthatott a tesztkérdésekhez túl hasonló példákat. A legtöbb hibás válasz a helyes tényeket tartalmazta más formában, például egy plusz oszloppal. Az alapértelmezett modellt, a Geminit még nem pontoztuk.',
+  "The score is mAP@0.5, a standard measure for detectors, from a plain YOLOv11s model. The test slices cover three of the four cancer types and may include patients from the training data. The paper's hybrid design, built again later, scores lower: 75% on validation slices. They cover two of the four cancer types.":
+    'A pontszám mAP@0.5, a detektorok szokásos mérőszáma, egy sima YOLOv11s modellel. A tesztszeletek a négy ráktípusból hármat fednek le, és lehetnek köztük a tanítóadatokban szereplő betegek. A cikk hibrid felépítése, később újra megépítve, gyengébben teljesít: 75% a validációs szeleteken. Ezek a négy ráktípusból kettőt fednek le.',
   'This is Harshit. He studies at KTH and does research at Karolinska Institutet.':
     'Ő Harshit. A KTH-n tanul, és a Karolinska Institutetnél kutat.',
   'PatchPilot repairs crashing Python code, but it asks a person before it changes anything.':
@@ -249,7 +249,7 @@ export const words = {
   'Here is the CV.': 'Itt az önéletrajz.',
   'Here is LinkedIn.': 'Itt a LinkedIn.',
   'Here is GitHub, with the code of the projects.': 'Itt a GitHub, a projektek kódjával.',
-  'Here is Google Scholar, with all papers.': 'Itt a Google Scholar, az összes cikkel.',
+  'Here is Google Scholar, with all his papers.': 'Itt a Google Scholar, az összes cikkel.',
   'Watch: it writes the query and a checker reads it. Only a safe query runs.':
     'Figyeljen: a rendszer megírja a lekérdezést, az ellenőr pedig elolvassa. Csak biztonságos lekérdezés fut le.',
   'I could not find that on this page. You can ask Harshit here.':
@@ -364,10 +364,10 @@ export const words = {
   'Agentic systems engineer': 'Ügynökalapú rendszerek mérnöke',
   'Applied scientist': 'Alkalmazott kutató',
   'In Stockholm or anywhere in Europe.': 'Stockholmban vagy bárhol Európában.',
-  Publications: 'Publikációk',
-  '188 citations, first author on eight': '188 hivatkozás, nyolcban első szerző',
+  Publications: 'Publikáció',
+  '190 citations, first author on eight': '190 hivatkozás, nyolcban első szerző',
   Inventions: 'Találmányok',
-  '1 design patent registered, 1 patent filed': '1 lajstromozott minta, 1 szabadalmi bejelentés',
+  '1 design patent registered, 1 patent filed': '1 lajstromozott formatervezési minta, 1 szabadalmi bejelentés',
   Roles: 'Pozíció',
   'Research, industry and a rocket team, in Sweden and India':
     'Kutatás, ipar és egy rakétacsapat, Svédországban és Indiában',
@@ -387,12 +387,12 @@ export const words = {
   'Our eyes make tiny movements even when we look at one point. Good recordings are rare, so there is too little data to train models.':
     'A szemünk akkor is apró mozgásokat végez, amikor egyetlen pontra nézünk. Jó felvételből kevés van, ezért nincs elég adat a modellek tanításához.',
   How: 'Hogyan',
-  'Simulated eye movements, then trained a state-space model with flow matching in PyTorch. Compared it with two other types of generative model: diffusion and GAN.':
-    'Szemmozgásokat szimuláltam, majd PyTorchban flow matching módszerrel egy állapottér-modellt tanítottam. Összevetettem két másik generatív modelltípussal: diffúziós modellel és GAN-nal.',
+  'Training a state-space model with flow matching in PyTorch, on real eye-tracking recordings. Compared it with two other types of generative model: diffusion and GAN.':
+    'PyTorchban flow matching módszerrel egy állapottér-modellt tanítok, valódi szemkövetéses felvételeken. Összevetettem két másik generatív modelltípussal: diffúziós modellel és GAN-nal.',
   Outcome: 'Eredmény',
-  'simulated sequences': 'szimulált szekvencia',
-  'One pipeline, from the simulation to the trained model and the comparison. The work continues, so there are no public results yet.':
-    'Egyetlen folyamat a szimulációtól a betanított modellig és az összehasonlításig. A munka folytatódik, ezért nyilvános eredmény még nincs.',
+  'In progress': 'Folyamatban',
+  'The work is still in progress, so there are no results to show yet.':
+    'A munka még folyamatban van, ezért még nincs bemutatható eredmény.',
   'What it was about, and how': 'Miről szólt, és hogyan',
   'Security policies were made by hand, step by step. With a small team, built the AI for two cybersecurity products: O-⁠LISTIC and KIOKU.':
     'A biztonsági szabályzatok kézzel, lépésről lépésre készültek. Egy kis csapattal megépítettem a mesterséges intelligenciát két kiberbiztonsági termékhez: ezek az O-⁠LISTIC és a KIOKU.',
@@ -421,9 +421,9 @@ export const words = {
     'Az orvosok a szövet sejtmagjait vizsgálják a daganat megítéléséhez. Melyik modell rajzolja körül őket a legjobban?',
   'Compared U-Net with YOLOv8 on 37 tissue slides from seven organs. Used Grad-CAM and SHAP to show clinicians what the models look at.':
     'A U-Net és a YOLOv8 összehasonlítása hét szervből származó 37 szövettani metszeten. Grad-CAM és SHAP segítségével megmutattam a klinikusoknak, mit néznek a modellek.',
-  'recall: the share of nuclei that U-Net found': 'érzékenység (recall): a U-Net által megtalált sejtmagok aránya',
-  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU. YOLOv8 was about 24% faster at similar precision.':
-    'A U-Net tisztább körvonalakat rajzolt, 0,82 recall és 0,63 IoU értékkel. A YOLOv8 körülbelül 24%-kal gyorsabb volt hasonló pontosság mellett.',
+  'recall: how much of the nuclei U-Net found': 'érzékenység (recall): a U-Net által megtalált sejtmagok aránya',
+  'U-Net drew the cleaner outlines, with 0.82 recall and 0.63 IoU (how well the outlines overlap). YOLOv8 needed about 24% less time at similar precision.':
+    'A U-Net tisztább körvonalakat rajzolt, 0,82 recall és 0,63 IoU értékkel (mennyire fedik egymást a körvonalak). A YOLOv8-nak körülbelül 24%-kal kevesebb időre volt szüksége, hasonló pontosság mellett.',
   'India’s space agency': 'India űrügynöksége',
   'Rescue satellites pick up distress calls. Their signals are very weak when they reach the ground.':
     'A mentőműholdak fogják a vészjelzéseket. Ezek a jelek nagyon gyengék, mire leérnek a földre.',
@@ -498,14 +498,14 @@ export const words = {
   'Team project at VIT': 'Csapatprojekt a VIT-en',
   'When somebody gets hurt alone on a dangerous site, help can come too late.':
     'Ha valaki egyedül sérül meg egy veszélyes munkaterületen, a segítség túl későn érkezhet.',
-  'A wearable that sends gas, location and pulse readings, and a device that notices a fall and reacts.':
-    'Egy viselhető eszköz, amely gáz-, hely- és pulzusadatokat küld, és egy készülék, amely észleli a zuhanást, és reagál.',
+  'A wearable that sends gas, location and pulse readings, and the design of a device that notices a fall and reacts.':
+    'Egy viselhető eszköz, amely gáz-, hely- és pulzusadatokat küld, és egy készülék terve, amely észleli a zuhanást, és reagál.',
   '1 patent filed': '1 szabadalmi bejelentés',
   'and one design patent registered, with teams at VIT.':
     'és egy lajstromozott formatervezési minta, VIT-es csapatokkal.',
   'Switch between the two devices.': 'Váltson a két eszköz között.',
-  'A simple drawing of the idea. The real designs are under Research.':
-    'Egyszerű vázlat az ötletről. A valódi tervek a „Kutatás” részben láthatók.',
+  'A simple drawing of the idea. More about both devices is under Research.':
+    'Egyszerű vázlat az ötletről. A két eszközről több is olvasható a „Kutatás” részben.',
   'Next project:': 'Következő projekt:',
   'Pick a skill to see where I used it. Each small mark is one place.':
     'Válasszon egy készséget, és nézze meg, hol használtam. Minden kis jel egy hely.',
@@ -523,14 +523,12 @@ export const words = {
   Swedish: 'Svéd',
   'Beginner, learning now': 'Kezdő, most tanulom',
   citations: 'hivatkozás',
-  'Co-author. Scientific Reports, 2024': 'Társszerző. Scientific Reports, 2024',
-  'Co-author. Biomedical Physics & Engineering Express, 2024':
-    'Társszerző. Biomedical Physics & Engineering Express, 2024',
+  'Co-author': 'Társszerző',
   'First author': 'Első szerző',
-  'Design patent registered': 'Lajstromozott minta',
+  'Design patent registered': 'Lajstromozott formatervezési minta',
   'Fall protection device': 'Zuhanásvédelmi eszköz',
-  'A box under a balcony. Its cameras notice a falling person, and a strong net shoots out. I worked on the model that sees the fall.':
-    'Egy doboz az erkély alatt. Kamerái észlelik a zuhanó embert, és egy erős háló lövődik ki. Én a zuhanást felismerő modellen dolgoztam.',
+  'A box under every balcony. A camera notices a falling person, and a box further down shoots out a strong net. I worked on the model that sees the fall.':
+    'Minden erkély alatt egy doboz. Egy kamera észleli a zuhanó embert, és egy lejjebb lévő doboz erős hálót lő ki. Én a zuhanást felismerő modellen dolgoztam.',
   'Design number': 'Lajstromszám',
   Registered: 'Lajstromozva',
   '28 October 2024': '2024. október 28.',
@@ -557,8 +555,8 @@ export const words = {
     'Harshit 2027 nyarától teljes munkaidős állást keres a gépi tanulás vagy az ügynökalapú rendszerek területén, Stockholmban vagy bárhol Európában.',
   'Harshit is a research intern at Karolinska Institutet in Stockholm. Until December 2026 he was also a part-time AI engineer at Massive Dynamic Sweden.':
     'Harshit kutatógyakornok a stockholmi Karolinska Institutetnél. 2026 decemberéig részmunkaidős AI-mérnök is volt a Massive Dynamic Swedennél.',
-  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did four short internships before that.':
-    'Harshit 2027 júniusában fejezi be a mesterszakot. 2026 júniusa óta kutatógyakornok a Karolinska Institutetnél, 2026 júliusától decemberéig részmunkaidős AI-mérnök volt, azelőtt pedig négy rövid szakmai gyakorlaton vett részt.',
+  'Harshit finishes his master’s in June 2027. He has been a research intern at Karolinska since June 2026, was a part-time AI engineer from July to December 2026, and did three short internships before that.':
+    'Harshit 2027 júniusában fejezi be a mesterszakot. 2026 júniusa óta kutatógyakornok a Karolinska Institutetnél, 2026 júliusától decemberéig részmunkaidős AI-mérnök volt, azelőtt pedig három rövid szakmai gyakorlaton vett részt.',
   'What kind of job is he looking for?': 'Milyen munkát keres?',
   'At Massive Dynamic Sweden, Harshit and a small team built the AI for two real cybersecurity products. Ask him how far each one got.':
     'A Massive Dynamic Swedennél Harshit egy kis csapattal két valódi kiberbiztonsági termékhez építette meg a mesterséges intelligenciát. Kérdezze meg tőle, meddig jutottak az egyes termékek.',
@@ -570,6 +568,8 @@ export const words = {
     'Minden vonal egy készségtől oda vezet, ahol Harshit használta. Válasszon egyet, és nézze meg.',
   'The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
     'A zuhanásvédelmi eszköz India Szabadalmi Hivatalánál lajstromozott formatervezési minta. A kamerák észlelik a zuhanó embert, és kilövődik egy háló. Harshit a zuhanást felismerő modellen dolgozott.',
+  'Harshit registered one design and filed one patent. The fall protection device is a design registered at The Patent Office, India. Cameras notice a falling person, and a net shoots out. Harshit worked on the model that sees the fall.':
+    'Harshit egy formatervezési mintát lajstromoztatott, és egy szabadalmat jelentett be. A zuhanásvédelmi eszköz India Szabadalmi Hivatalánál lajstromozott formatervezési minta. A kamerák észlelik a zuhanó embert, és kilövődik egy háló. Harshit a zuhanást felismerő modellen dolgozott.',
   'For agents, Harshit uses LangGraph, tool calling, RAG with hybrid search, text-to-SQL, guardrails and evaluation.':
     'Az ügynökökhöz Harshit ezeket használja: LangGraph, tool calling, RAG hibrid kereséssel, text-to-SQL, guardrails és kiértékelés.',
   'For machine learning, Harshit uses PyTorch, flow matching, state-space models, diffusion, transformers, computer vision, Grad-CAM and SHAP.':
@@ -584,8 +584,8 @@ export const words = {
     '2026-ban Harshit a Massive Dynamic Swedennél AI-ügynököket is épített, amelyek biztonsági szabályzatokat fogalmaznak meg és ellenőriznek, és minden módosítást ember hagy jóvá. Saját projektjeiben egy ügynök kódot javít, egy másik rendszer pedig egy egymillió soros adatbázisból válaszol kérdésekre.',
   "Before that, Harshit worked on cancer imaging at Tata Memorial Hospital, and on antennas and radar at India's space and defence research agencies. There he worked with tissue slides and antenna simulations.":
     'Azelőtt Harshit daganatos betegségek képalkotó vizsgálataival foglalkozott a Tata Memorial Hospital kórházban, valamint antennákkal és radarokkal India űr- és védelmi kutatási szervezeteinél. Ezeken a helyeken szövettani metszetekkel és antennaszimulációkkal dolgozott.',
-  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 188 times.':
-    'Harshitnak 16 cikke és könyvfejezete van, ebből nyolcban ő az első szerző. Összesen 188 hivatkozást kaptak.',
+  'Harshit has 16 papers and book chapters, and is first author on eight. They have been cited 190 times.':
+    'Harshitnak 16 cikke és könyvfejezete van, ebből nyolcban ő az első szerző. Összesen 190 hivatkozást kaptak.',
   'Harshit has had seven roles in research, industry and a student rocket team, in Sweden and India.':
     'Harshitnak hét pozíciója volt a kutatásban, az iparban és egy hallgatói rakétacsapatban, Svédországban és Indiában.',
   'The safety helmet and wearable is a filed patent. It measures gas, location and pulse at dangerous workplaces, and sends the readings over long-range radio.':
@@ -616,6 +616,33 @@ export const words = {
   '5,000+': '5 000+',
   0.82: '0,82',
   '99.9%': '99,9%',
+  Citations: 'Hivatkozások',
+  'Papers and chapters': 'Cikkek és fejezetek',
+  'h-index': 'h-index',
+  'i10-index': 'i10-index',
+  'Every dot is one citation: another paper that refers to my work.':
+    'Minden pont egy hivatkozás: egy másik cikk, amely az én munkámra utal.',
+  'Every circle is a paper or a book chapter. The bigger it is, the more it is cited.':
+    'Minden kör egy cikk vagy könyvfejezet. Minél nagyobb, annál többen hivatkoznak rá.',
+  'I am the first author of these eight.': 'Ennek a nyolcnak én vagyok az első szerzője.',
+  'Six papers have at least six citations each. That makes an h-index of 6.':
+    'Hat cikkre egyenként legalább hat hivatkozás érkezett. Ez 6-os h-indexet jelent.',
+  'Five papers have at least ten citations each. That makes an i10-index of 5.':
+    'Öt cikkre egyenként legalább tíz hivatkozás érkezett. Ez 5-ös i10-indexet jelent.',
+  'By topic': 'Téma szerint',
+  'By year': 'Év szerint',
+  'Medical imaging': 'Orvosi képalkotás',
+  'Internet of Things': 'A dolgok internete',
+  'Materials and electronics': 'Anyagok és elektronika',
+  'Book chapter': 'Könyvfejezet',
+  Preprint: 'Preprint',
+  'Show all 17': 'Mind a 17 mutatása',
+  'Show fewer': 'Kevesebb mutatása',
+  'Every dot is one citation. Harshit’s h-index is 6: six papers have at least six citations each. His i10-index is 5.':
+    'Minden pont egy hivatkozás. Harshit h-indexe 6: hat cikkre egyenként legalább hat hivatkozás érkezett. Az i10-indexe 5.',
+  'Done. The page speaks your language now.': 'Kész. Az oldal most már az Ön nyelvén beszél.',
+  'Harshit has studied at KTH since August 2025. Before that, he studied at VIT in India, from 2021 to 2025.':
+    'Harshit 2025 augusztusa óta tanul a KTH-n. Előtte 2021 és 2025 között az indiai VIT-en tanult.',
 };
 
 export const drawnWords = {
