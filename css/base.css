@@ -1,0 +1,442 @@
+/* Base: fonts, colours, type and the few layouts that every section shares */
+
+@font-face {
+  font-family: 'Familjen Grotesk';
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/familjen-grotesk-latin.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Familjen Grotesk';
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/familjen-grotesk-latin-ext.woff2) format('woff2');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/ibm-plex-mono-latin-400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-weight: 500;
+  font-display: swap;
+  src: url(../fonts/ibm-plex-mono-latin-500.woff2) format('woff2');
+}
+
+:root {
+  --night: #0e1a2e;
+  --yellow: #ffd23f;
+  --green: #113a34;
+  --sans: 'Familjen Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'IBM Plex Mono', Menlo, Consolas, monospace;
+  --gutter: clamp(20px, 6vw, 56px);
+  --page-width: 1280px;
+  --section-space: clamp(72px, 4.6vw + 54px, 128px);
+  --space-xl: clamp(40px, 2.6vw + 30px, 72px);
+  --space-l: clamp(28px, 1.6vw + 22px, 48px);
+  --space-m: clamp(20px, 0.8vw + 17px, 30px);
+  --space-s: clamp(12px, 0.4vw + 11px, 18px);
+  --figure: clamp(36px, 2.6vw, 40px);
+  --small: 14px;
+  --menu-height: 56px;
+}
+:root {
+  --paper: #ffffff;
+  --panel: #ffffff;
+  --ink: #0e1a2e;
+  --muted: #26364f;
+  --soft: #45546b;
+  --line: #8795a8;
+  --link: #1b45d7;
+  --sky: #d5e3f0;
+  --button: #0e1a2e;
+  --button-text: #ffffff;
+  --blue: #1b45d7;
+  --tab: #1537b0;
+  --red: #c9281b;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --paper: #0b1322;
+  --panel: #111d33;
+  --ink: #eef3f8;
+  --muted: #c6d2e0;
+  --soft: #a3b2c5;
+  --line: #5c6e88;
+  --link: #9db8ff;
+  --sky: #15233b;
+  --button: #eef3f8;
+  --button-text: #0e1a2e;
+  --blue: #17328f;
+  --tab: #10246b;
+  --red: #ff8172;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  position: relative;
+  margin: 0;
+  font: 400 16px/1.6 var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+}
+a {
+  color: var(--link);
+  text-underline-offset: 5px;
+}
+a:where(:hover) {
+  color: var(--ink);
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+figure {
+  margin: 0;
+}
+canvas {
+  display: block;
+  width: 100%;
+}
+[hidden] {
+  display: none !important;
+}
+.icon {
+  flex: none;
+  width: 1.2em;
+  height: 1.2em;
+  fill: currentColor;
+}
+.skip-link {
+  position: fixed;
+  z-index: 40;
+  top: 8px;
+  left: 8px;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: #0e1a2e;
+  background: #ffd23f;
+  border-radius: 4px;
+  transform: translateY(-80px);
+}
+.skip-link:focus {
+  transform: none;
+}
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--night);
+}
+
+/* type */
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: 700;
+  text-wrap: balance;
+}
+h2 {
+  font-size: clamp(30px, 2.6vw, 40px);
+  line-height: 1.05;
+  letter-spacing: -0.018em;
+}
+h3 {
+  font-size: clamp(24px, 1.9vw, 28px);
+  line-height: 1.15;
+  letter-spacing: -0.0168em;
+}
+h4,
+.small-title {
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.009em;
+}
+.code {
+  margin: 0;
+  font-family: var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.small-note {
+  font-size: var(--small);
+  color: var(--soft);
+}
+.text-link {
+  display: inline-block;
+  padding-block: 8px;
+  font-weight: 600;
+}
+summary {
+  padding: 10px 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+details p {
+  margin: 8px 0 14px;
+}
+figcaption {
+  margin-top: 14px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* running text has two straight edges */
+p,
+dd,
+figcaption {
+  text-align: justify;
+  overflow-wrap: break-word;
+}
+@supports (hyphenate-limit-chars: 9 4 4) {
+  p,
+  dd,
+  figcaption {
+    hyphens: auto;
+    hyphenate-limit-chars: 9 4 4;
+  }
+}
+.ragged,
+.lead,
+.tag,
+.status,
+.try-it,
+.hero p,
+.hero-role,
+.section-head p,
+.patent dl dd,
+.source,
+.loop-body p,
+.scan-result p,
+.guide p,
+[role='status'],
+:is(h1, h2, h3, h4, dt, button, label) {
+  text-align: start;
+}
+:is(.ragged, .lead, .tag, .status, .try-it, .hero p, .source, dl dd > span, h1, h2, h3, h4, button) {
+  hyphens: manual;
+}
+.ragged {
+  text-wrap: pretty;
+}
+@media (max-width: 639px) {
+  p,
+  dd,
+  figcaption {
+    text-align: start;
+    text-wrap: pretty;
+    hyphens: manual;
+  }
+}
+/* sections */
+.section {
+  padding-block: var(--section-space);
+  scroll-margin-top: var(--menu-height);
+}
+.page-width {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+  box-sizing: border-box;
+}
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px 28px;
+  margin-bottom: var(--space-l);
+}
+.section-head p {
+  margin: 0;
+  max-width: 34em;
+  color: var(--muted);
+}
+.on-blue {
+  background: var(--blue);
+  color: #ffffff;
+}
+.on-blue .section-head p {
+  color: #ffffff;
+}
+.on-night {
+  background: var(--night);
+  color: #ffffff;
+}
+.on-night .section-head p {
+  color: #cbd7e6;
+}
+.on-sky {
+  background: var(--sky);
+}
+.on-green {
+  background: var(--green);
+  color: #f1f6f2;
+}
+.on-green .section-head p {
+  color: #cfe3da;
+}
+
+/* layouts */
+.two-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-l) clamp(28px, 5vw, 80px);
+  align-items: start;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+.stack > p,
+.stack details p {
+  margin: 0;
+  max-width: 33em;
+}
+.stack details p {
+  margin-bottom: 8px;
+}
+.stack > .text-link {
+  align-self: flex-start;
+}
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* buttons and sliders */
+.button {
+  min-height: 46px;
+  padding: 0 22px;
+  font-weight: 600;
+  color: var(--button-text);
+  background: var(--button);
+  border: 0;
+  border-radius: 4px;
+}
+.button.outlined {
+  color: var(--ink);
+  background: transparent;
+  border: 2px solid var(--ink);
+}
+.outline-button {
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  background: none;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+}
+.choice {
+  display: flex;
+  max-width: 380px;
+}
+.choice button {
+  flex: 1;
+  min-height: 46px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--ink);
+  background: transparent;
+  border: 2px solid var(--ink);
+}
+.choice button:first-child {
+  border-radius: 4px 0 0 4px;
+}
+.choice button:last-child {
+  border-left: 0;
+  border-radius: 0 4px 4px 0;
+}
+.choice button[aria-pressed='true'] {
+  color: var(--button-text);
+  background: var(--button);
+}
+input[type='range'] {
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  accent-color: var(--ink);
+}
+
+@media (max-width: 1180px) {
+  :root {
+    --menu-height: 98px;
+  }
+  .section-head {
+    display: block;
+  }
+  .section-head p {
+    margin-top: 14px;
+  }
+}
+@media (max-width: 899px) {
+  :root {
+    --small: 15px;
+  }
+  .text-link {
+    padding-block: 11px;
+  }
+}
+@media (min-width: 900px) {
+  .two-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* logos of organisations */
+.logo-sign {
+  --brand: currentcolor;
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+}
+.logo-sign :is(svg, img) {
+  display: block;
+  width: 1.15em;
+  height: 1.15em;
+  fill: var(--brand);
+  object-fit: contain;
+}
+:is(.step-title, .school) > .logo-sign {
+  --brand: #0e1a2e;
+  width: var(--tile, 52px);
+  height: var(--tile, 52px);
+  background: #ffffff;
+  border-radius: 4px;
+}
+:is(.step-title, .school) > .logo-sign :is(svg, img) {
+  width: 62%;
+  height: 62%;
+}
+:is(.step-title, .school) > .logo-sign:is([style], :has(img)) :is(svg, img) {
+  width: 82%;
+  height: 82%;
+}

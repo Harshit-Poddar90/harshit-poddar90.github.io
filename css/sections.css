@@ -1,0 +1,171 @@
+/* The other sections, in the order of the page */
+
+/* Inside an agent */
+.agent-lab {
+  height: clamp(400px, 28vw, 430px);
+}
+.agent-lab-bar {
+  display: grid;
+  gap: 26px;
+}
+#agent-parts.placed {
+  position: relative;
+  height: 44px;
+}
+.placed .switch {
+  position: absolute;
+  left: var(--at);
+  background: var(--night);
+  transform: translateX(-50%);
+}
+.agent-lab-bar p {
+  margin: 0;
+  color: #cbd7e6;
+}
+.agent-lab-bar strong {
+  color: var(--yellow);
+}
+.switch {
+  display: inline-flex;
+  white-space: nowrap;
+  align-items: center;
+  gap: 10px;
+}
+.switch-track {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  box-sizing: border-box;
+  border: 2px solid #ffffff;
+  border-radius: 11px;
+  transition: background 0.15s;
+}
+.switch-track::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  background: #ffffff;
+  border-radius: 50%;
+  transition: transform 0.15s;
+}
+.switch[aria-checked='true'] .switch-track {
+  background: var(--yellow);
+  border-color: var(--yellow);
+}
+.switch[aria-checked='true'] .switch-track::after {
+  background: var(--night);
+  transform: translateX(18px);
+}
+
+/* Contact */
+.contact {
+  color: var(--night);
+  background: var(--yellow);
+  scroll-margin-top: calc(var(--menu-height) - 4px);
+}
+.contact a {
+  color: var(--night);
+}
+.contact-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact-text p {
+  margin: 0;
+  max-width: 24em;
+  font-size: 17px;
+}
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 20px clamp(12px, 3vw, 44px);
+  margin-top: 12px;
+}
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
+  font-weight: 600;
+}
+.contact-links .icon {
+  width: 46px;
+  height: 46px;
+  padding: 12px;
+  box-sizing: border-box;
+  fill: #ffffff;
+  background: var(--night);
+  border-radius: 4px;
+  transition:
+    fill 0.15s,
+    background 0.15s;
+}
+.contact-links a:hover .icon {
+  fill: var(--night);
+  background: #ffffff;
+}
+@media (max-width: 559px) {
+  .contact-links a {
+    gap: 10px;
+    font-size: 15px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  .contact-links .icon {
+    width: 44px;
+    height: 44px;
+    padding: 11px;
+  }
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-weight: 600;
+}
+.contact-form input,
+.contact-form textarea {
+  min-height: 50px;
+  padding: 11px 14px;
+  box-sizing: border-box;
+  font: inherit;
+  font-weight: 400;
+  color: var(--night);
+  background: #ffffff;
+  border: 2px solid var(--night);
+  border-radius: 4px;
+  resize: vertical;
+}
+.contact-form button {
+  align-self: flex-start;
+  min-height: 46px;
+  padding: 0 20px;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--night);
+  border: 0;
+  border-radius: 4px;
+}
+.contact-form p {
+  min-height: 1.5em;
+  margin: 0;
+  font-weight: 600;
+}
+
+@media (max-width: 860px) {
+  .agent-lab {
+    height: 590px;
+  }
+  .agent-lab-bar {
+    margin-top: 24px;
+  }
+}

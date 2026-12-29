@@ -1,0 +1,215 @@
+/* Skills: skills on the left, the places where they were used on the right, lines in between */
+.skill-map {
+  --travel: 0.45s;
+  position: relative;
+}
+.skill-lines {
+  --line-quiet: rgba(27, 69, 215, 0.17);
+  --line-bright: #1b45d7;
+  --dot: #ffd23f;
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  pointer-events: none;
+}
+[data-theme='dark'] .skill-lines {
+  --line-quiet: rgba(157, 184, 255, 0.17);
+  --line-bright: #9db8ff;
+}
+.skill-groups {
+  position: relative;
+  display: grid;
+  align-content: space-between;
+  gap: var(--space-l);
+}
+.skill-map .small-title {
+  margin-bottom: 20px;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 12px;
+}
+.chip,
+.place {
+  min-height: 42px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--panel);
+  border: 0;
+  border-radius: 4px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 15px;
+}
+:is(.chip, .place) > span {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+}
+.place .logo-sign {
+  width: 1.4em;
+}
+.skill-map :is(.lit, [aria-pressed='true']) .logo-sign,
+[data-theme='dark'] .skill-map .logo-sign {
+  --brand: currentcolor !important;
+}
+.chip i {
+  flex: none;
+  width: calc(var(--places) * 6px - 3px);
+  height: 14px;
+  background: repeating-linear-gradient(90deg, var(--link) 0 3px, transparent 0 6px);
+}
+.place {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 15px;
+  text-align: left;
+}
+.place::after {
+  content: '\2192';
+  opacity: 0;
+  translate: -8px 0;
+  transition:
+    opacity 0.2s,
+    translate 0.2s;
+}
+.place-list {
+  display: grid;
+  gap: 6px;
+}
+.skill-map button[aria-pressed='true'] {
+  color: var(--button-text);
+  background: var(--button);
+}
+.chip[aria-pressed='true'] i {
+  background: repeating-linear-gradient(90deg, var(--yellow) 0 3px, transparent 0 6px);
+}
+[data-theme='dark'] .chip[aria-pressed='true'] i {
+  background: repeating-linear-gradient(90deg, #1b45d7 0 3px, transparent 0 6px);
+}
+.skill-map .lit:not([aria-pressed='true']) {
+  color: #0e1a2e;
+  background: var(--yellow);
+  transition:
+    background 0.15s var(--travel),
+    color 0.15s var(--travel);
+}
+.chip.lit:not([aria-pressed='true']) i {
+  background: repeating-linear-gradient(90deg, #0e1a2e 0 3px, transparent 0 6px);
+}
+.place.lit::after,
+.place[aria-pressed='true']::after {
+  opacity: 1;
+  translate: 0 0;
+  transition-delay: var(--travel);
+}
+
+/* languages */
+.languages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 28px clamp(28px, 5vw, 80px);
+  margin-top: var(--space-xl);
+  padding-top: var(--space-m);
+  border-top: 2px solid var(--ink);
+}
+.languages div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 12px;
+}
+.languages strong {
+  font-size: 18px;
+  letter-spacing: -0.009em;
+}
+.languages span:last-child {
+  text-align: right;
+}
+.level {
+  grid-row: 2;
+  grid-column: 1/-1;
+  height: 8px;
+  background: linear-gradient(
+    90deg,
+    var(--ink) calc(var(--level) * 100%),
+    color-mix(in srgb, var(--ink) 18%, transparent) 0
+  );
+}
+.level.learning {
+  background: linear-gradient(
+    90deg,
+    var(--link) calc(var(--level) * 100%),
+    color-mix(in srgb, var(--ink) 18%, transparent) 0
+  );
+}
+
+@media (min-width: 900px) {
+  .skill-map {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(250px, 292px);
+    gap: clamp(80px, 9vw, 140px);
+  }
+  .place {
+    min-height: 40px;
+  }
+  .place-list {
+    gap: 8px;
+  }
+  .skill-places {
+    position: relative;
+  }
+}
+@media (max-width: 899px) {
+  .languages {
+    column-gap: 20px;
+    font-size: 15px;
+  }
+  .skill-lines {
+    display: none;
+  }
+  .skill-map {
+    --travel: 0.05s;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+  }
+  .chip,
+  .place {
+    min-height: 44px;
+  }
+  .skill-places {
+    position: sticky;
+    top: var(--menu-height);
+    z-index: 2;
+    order: -1;
+    margin-inline: calc(-1 * var(--gutter));
+    padding: 12px 0;
+    background: var(--sky);
+    border-bottom: 2px solid var(--ink);
+  }
+  .skill-places .small-title {
+    margin: 0 var(--gutter) 8px;
+  }
+  .place-list {
+    display: flex;
+    min-height: 44px;
+    padding-inline: var(--gutter);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .place {
+    flex: none;
+    white-space: nowrap;
+  }
+  .place:not(.lit, [aria-pressed='true']) {
+    display: none;
+  }
+}
